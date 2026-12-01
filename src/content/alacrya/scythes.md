@@ -48,7 +48,7 @@ Scythe of the Central Dominion: ash-grey, red eyes, black armour.
 
 ## Cadell
 
-The strongest of them, in Taegrin Caelum: black skin and plate, a serpentine face, serrated horns, two swords.
+The strongest of them, in Taegrin Caelum: skin grey as ash, long paler hair, two great dark horns in the shape of an S, black armour, two swords.
 
 **Soulfire**: crescents of black fire; Void Wind; Blood Iron<br>**Wings**: (two thirds) wings of soulfire: he fights from the air and dives on you<br>**Black Rain**: (one third) soulfire falls round you
 

@@ -1,6 +1,6 @@
 ---
 title: "Alacrya"
-description: "Across the sea from Dicathen lies Alacrya, the continent the Vritra clan rules: basilisk asura, exiled there long ago, under the High Sovereign Agrona in his spire, Taegrin Caelum."
+description: "Across the sea from Dicathen lies Alacrya, the continent the Vritra clan rules: basilisk asura, exiled there long ago, under the High Sovereign Agrona in his spire, Taegrin…"
 order: "1"
 icon: "/img/item/minecraft/filled_map.png"
 ---
@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/filled_map.png"
 
 ## The Continent
 
-Across the sea from Dicathen lies <span class="thing">Alacrya</span>, the continent the Vritra clan rules: basilisk asura, exiled there long ago, under the High Sovereign <span class="thing">Agrona</span> in his spire, Taegrin Caelum.
+Across the sea from Dicathen lies <span class="thing">Alacrya</span>, the continent the Vritra clan rules: basilisk asura, exiled there long ago, under the High Sovereign <span class="thing">Agrona</span> in his spire, Taegrin Caelum, in the <span class="thing">Basilisk Fang Mountains</span>.
 
 In the game it is a land of its own (a dimension, like Epheotus): a continent some 5,500 blocks from north to south and 4,700 across, with two great gulfs and a ragged west, ringed by deep ocean. Its shores, hills and borders follow the world's seed; its cities always stand in the same places.
 

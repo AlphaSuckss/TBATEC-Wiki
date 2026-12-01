@@ -10,7 +10,7 @@ A <span class="thing">deviant art</span> is an element pushed past itself. Arts 
 
 ## Awakening an Art
 
-Your race decides which arts can awaken, and how much practice each takes:<br>**Humans**: Ice, Lightning 5,000; Sound 8,000; Metal 12,000; Gravity 15,000<br>**Elves**: Plant 4,000; Sound 7,000<br>**Dwarves**: Metal 1,500; Magma 9,000; Gravity 15,000<br>You also need a parent element. Magma is earth and fire fused, so it needs both; a dwarf can always bend metal.
+Your race decides which arts can awaken, and how much practice each takes:<br>**Humans**: Ice, Lightning 5,000; Sound 8,000; Gravity 15,000<br>**Elves**: Plant 4,000; Sound 7,000<br>**Dwarves**: Metal 1,500; Magma 9,000; Gravity 15,000<br>You also need a parent element. Magma is earth and fire fused, so it needs both; a dwarf can always bend metal.
 
 ## Using an Art
 
