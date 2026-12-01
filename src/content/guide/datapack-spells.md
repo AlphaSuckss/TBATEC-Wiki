@@ -5,7 +5,7 @@ description: "Make your own spells with a datapack: every field, action, conditi
 order: 3
 ---
 
-Since 1.29.0 a datapack can add spells to TBATEC. A spell is one JSON file. Drop it into a datapack, `/reload`, and players can learn it, put it on their spell bar and cast it with the cast key like any other spell. Spells can be thrown, channelled, charged, toggled or passive. They can damage, heal, shield, summon, teleport, build, break, call lightning, run commands and functions, use any of the mod's own spell visuals, and cast the mod's built-in spells.
+Since 1.30.0 a datapack can add spells to TBATEC. A spell is one JSON file. Drop it into a datapack, `/reload`, and players can learn it, put it on their spell bar and cast it with the cast key like any other spell. Spells can be thrown, channelled, charged, toggled or passive. They can damage, heal, shield, summon, teleport, build, break, call lightning, run commands and functions, use any of the mod's own spell visuals, and cast the mod's built-in spells.
 
 Everything below is checked when the pack loads. A typo or an unknown field stops that one spell from loading and says why: run `/tbatec packspell errors`.
 

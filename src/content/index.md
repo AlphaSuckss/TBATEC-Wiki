@@ -10,7 +10,7 @@ order: 1
 This wiki holds everything the mod's in-game guidebook, <em>The Mage's Codex</em>, holds: every system, creature, place, item and person, with recipes and the keys you press. It is kept in step with the Codex, so what you read here is what the game tells you.
 
 > [!NOTE]
-> This wiki describes TBATEC **1.29.0** for Minecraft **1.21.1** on **NeoForge**.
+> This wiki describes TBATEC **1.30.0** for Minecraft **1.21.1** on **NeoForge**.
 
 ## Where to start
 
