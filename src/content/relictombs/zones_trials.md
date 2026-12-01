@@ -18,7 +18,7 @@ Trials test the head more than the hand.
 
 ## The Black Platform
 
-The top row is black: wires seal its edge and the Shadow Golem rises from the centre. Beat it the first time and you are given the <span class="thing">Destruction keystone</span> (its trial gives the godrune). The portal at the top leads to a convergence.
+The top row is black: wires seal its edge and the Shadow Golem rises from the centre: draw out its slam and strike its open seams. Beat it the first time and you are given the <span class="thing">Destruction keystone</span> (its trial gives the godrune). The portal at the top leads to a convergence.
 
 ## The Bridge of Faces
 

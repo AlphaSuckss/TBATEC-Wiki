@@ -10,13 +10,13 @@ A core is judged by its colour. From weakest to strongest:
 
 **Black** - <code>Red</code> - Orange - Yellow - <span class="dim">Silver</span> - White
 
-Black to Yellow are refined through three shades each, <span class="thing">dark</span>, <span class="thing">solid</span> and <span class="thing">light</span>. Silver climbs <span class="thing">initial</span>, <span class="thing">mid</span> and <span class="thing">high</span>; White is <span class="thing">pure</span>. Past White lies [integration](/mana_core/integration).
+Black has no shades: it breaks straight through to dark Red. Red to Yellow are refined through three each, <span class="thing">dark</span>, <span class="thing">solid</span> and <span class="thing">light</span>. Silver climbs <span class="thing">initial</span>, <span class="thing">mid</span> and <span class="thing">high</span>; White is <span class="thing">pure</span>. Past White lies [integration](/mana_core/integration).
 
 ## Mana Pool
 
 Mana held at each shade, and refilled each second:
 
-**Black**: 50 / 58 / 66, 1-1.3<br>**Red**: 150 / 175 / 200, 2.25-2.9<br>**Orange**: 300 / 350 / 400, 4-5.2<br>**Yellow**: 750 / 875 / 1,000, 8.5-11<br>**Silver**: 5,000 / 7,500 / 10,000, 22-29<br>**White**: 25,000, 68 (an asura: 400,000 grown, its recovery in proportion)<br>**Integration**: 54,000, 136
+**Black**: 66, 1<br>**Red**: 150 / 175 / 200, 2.25-2.9<br>**Orange**: 300 / 350 / 400, 4-5.2<br>**Yellow**: 750 / 875 / 1,000, 8.5-11<br>**Silver**: 5,000 / 7,500 / 10,000, 22-29<br>**White**: 25,000, 68 (an asura: 400,000 grown, its recovery in proportion)<br>**Integration**: 54,000, 136
 
 Use and meditation grow a pool further, up to a cap set by its rank: see [Meditation and Capacity](/mana_core/meditation).
 

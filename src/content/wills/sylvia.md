@@ -30,9 +30,11 @@ Time stops in a sphere that moves with you. Creatures, missiles, falling blocks,
 
 You move freely, but you cannot strike, cast, use or pick up anything, and the frozen mana gives you none back. Players freeze too if the server allows it (on by default); dragons, and anyone in their own Static Void, do not. The world goes grey and turns toward its negative.
 
-## Mastery
+## Mastery and Insight
 
 Its Mastery comes from use: 15 points for each Static Void that froze a creature hunting you, and 5 more for each other one, up to 40 more.
+
+Its Insight comes from the fight it is used in: for 45 seconds after it lifts, your blows, your kills and the dangers you live through count as if it were up.
 
 ## Realmheart
 

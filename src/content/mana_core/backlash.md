@@ -42,6 +42,6 @@ Up to 3 hearts more for a surge far past the limit, through armour. Four in a ro
 
 ## Big Spells, Small Cores
 
-A small core feels this soonest: its spells cost a larger share of it. A Black core overfills past about 30 mana at once, a Yellow past about 500, a Silver past 3,000 or more. A spell pushed to its limits just after your core changes colour can cost more than that; a longer cooldown makes it cheaper.
+A small core feels this soonest: its spells cost a larger share of it. A Black core overfills past about 40 mana at once, a Yellow past about 500, a Silver past 3,000 or more. A spell pushed to its limits just after your core changes colour can cost more than that; a longer cooldown makes it cheaper.
 
 *Notes: in the books conjurers backlash by overfilling and augmenters by running dry (Vol. 1 ch. 3); here every mage can suffer both. The 60% limit, the settling, the warnings and the escalation are ours (invented).*
