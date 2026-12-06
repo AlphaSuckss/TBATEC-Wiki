@@ -18,7 +18,7 @@ It is never lost in a fight. Brought down, it withdraws exhausted and comes back
 
 It speaks into your mind: it warns of danger you can't see (and outlines it for you), worries when you're hurt, feels your pain, and says what it thinks.
 
-Use it to open the <span class="thing">ask wheel</span>, or type <span class="thing">/tbatecbond</span> for chat buttons: Come, Wait here, Scout ahead, Stay out of this. You ask; it answers, and it may refuse (it won't stay out of a fight you are losing).
+Use it to open the <span class="thing">ask wheel</span>, or type <span class="thing">/tbatecbond</span> for chat buttons: Come, Wait here, Scout ahead, Stay out of this. You ask; it answers, and it may refuse (it won't stay out of a fight you are losing). Grown, it can also pass you its race's [will](/wills/getting), once (not a dragon). \[invented\]
 
 ## Growing Up
 

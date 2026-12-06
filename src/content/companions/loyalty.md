@@ -15,3 +15,7 @@ It rises a point for every minute you keep it within 32 blocks, for kills it mak
 A loyal beast (80 or more) calls its moves faster when you ride it (x0.8 the wait); a distrustful one (below 20) slower (x1.5).
 
 A servant with less than 20 loyalty may refuse to let you mount.
+
+## Its Will
+
+A companion of a kind that carries a will (a Shadow Panther, a Phoenix Wyrm, or one of the asuran beasts that bear one, such as a Guardian Bear) shows <span class="thing">Its will</span> on its screen. Grown, at full loyalty and level 20, it passes you its own [will](/wills/getting) if you hold none, once in its life. \[invented\]

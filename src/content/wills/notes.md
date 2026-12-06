@@ -1,7 +1,7 @@
 ---
 title: "Notes"
 description: "From the novels: what a will is and how it passes (one person, in the core, usually to offspring, mostly destroyed at death), forged and legacy tamers, the burning pain of a…"
-order: "21"
+order: "32"
 icon: "/img/item/minecraft/writable_book.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
