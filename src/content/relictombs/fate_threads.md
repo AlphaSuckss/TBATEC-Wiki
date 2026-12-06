@@ -26,6 +26,14 @@ Here: the first time you stand in Epheotus holding the Fate insight, you are nam
 
 Your friends, your pets and those you may not fight are never touched.
 
+## The Golden Threads
+
+**The threads**: while you hold Fate, **sneak** and you see them, gold, from you to every creature in sight, and from a boss to its minions, a pet to its owner. Only you see them.
+
+**A cut wounds**: 50 to 130 aetheric harm by Fate's level, and **seals** one of the target's arts for 2 to 3 minutes: a boss's art, a beast's ability, a player's spell. The lords are only staggered.
+
+Invented: the sight, the wound and the seal.
+
 ## The Lords
 
 &#8203;<span class="thing">Kezess Indrath</span> and <span class="thing">Agrona Vritra</span>: once a fight, and only once they fight in earnest (their second phase).

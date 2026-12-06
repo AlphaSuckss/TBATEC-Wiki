@@ -27,3 +27,17 @@ He swings <span class="item">Suncrusher</span>, its blows burning with phoenix f
 **From the books**: his parents, his hair and eyes, his weapon, his wish to fight the Legacy, his hiding from the dragons, calling Arthur a brother in vengeance after a spar.
 
 **Invented**: the ring as a meeting place, the numbers.
+
+## Chul, a True Phoenix
+
+<div class="portrait-row"><img class="portrait" src="/img/entity/chul_asclepius.png" alt="Chul, a True Phoenix" loading="lazy"><div>
+
+Rekindled: his hair a mane of living flame.
+
+</div></div>
+
+## Rekindled
+
+When he has fallen and lies <span class="thing">burnt out</span>, resting, use a <span class="item">Mourning Pearl</span> on him (one who has won him over). It rekindles him, for good, a <span class="thing">true phoenix</span>: half again his health and his blows, fire on every blow, no harm from fire, and once every ten minutes a fall he rises from at half health, throwing the flames off round him.
+
+**From the books**: a pearl saved him from the backlash that was killing him. **Invented**: that it makes him a true phoenix, and all it does.
