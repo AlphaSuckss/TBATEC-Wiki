@@ -24,4 +24,4 @@ Every weapon and armour piece grows with its holder's mana core, along the same 
 
 ## Making Them
 
-A few things can be made: Gideon's fire-salt inventions, Ellie's bows, a dimension ring, the exoform, runed leather, and a handful of beast-crafted arms. The rest must be found.
+A few things can be made: Gideon's fire-salt inventions and his exoform, Ellie's bows, a dimension ring, runed leather, and a handful of beast-crafted arms. The rest must be found.
