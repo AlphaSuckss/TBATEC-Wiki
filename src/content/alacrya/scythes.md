@@ -113,3 +113,23 @@ Scythe of the Central Dominion: black clothes, no horns.
 The only Scythe without Vritra blood (no horn to take), in Taegrin Caelum with his Charwood staff. Volleys of stone missiles, lines of earth spikes bursting toward you, and from two thirds metal spikes and two sentinels he makes on the spot.
 
 2,400 health; Nico's Staff.
+
+## Becoming a Retainer
+
+Raised in Alacrya, a Scythe whose trial you have won (and their retainer's) will speak with you of more: being named their <span class="thing">Retainer</span>.
+
+**Core**: Silver or better (or reborn)<br>**Vritra**: Honoured standing or better<br>**Not**: an asura, a wraith, or a rebel (Seris alone takes a rebel)
+
+One Scythe only: one named stays theirs.
+
+## The Sigil
+
+A Retainer gains an <span class="thing">emblem slot</span>, a title, Vritra standing, and their Scythe's <span class="item">Sigil</span>. Used, once a day, it gives the Scythe's boon for two minutes:
+
+**Melzri**: Speed II, Strength<br>**Cadell**: Strength II, Fire Resistance<br>**Dragoth**: Resistance II, Health Boost II<br>**Viessa**: Invisibility, Night Vision<br>**Seris**: Absorption IV, Regeneration<br>**Nico**: Haste II, Strength
+
+## Errands
+
+Your Scythe also has <span class="thing">errands</span> (one at a time, from the same daily count as the Council's): strike Dicathen's guards and knights, hunt the Glades' strong beasts for the war's kennels, or clear Alacrya's wilds. Each is paid in gold to your runecard.
+
+**From the books**: each Scythe has a Retainer. **Invented**: that you may be one, and all of the above.
