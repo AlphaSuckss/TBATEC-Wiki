@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/taci_spear.png"
 
 &#8203;<span class="thing">Blood red, winged, and hungry for mana</span><br>12.5 damage, 1.2 a second; x4 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in pantheon spoils (dungeons and strongholds and deeper); asuran treasuries (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Taci Thyestes. Found in pantheon spoils: Battle's End.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow drains 3.5% of a mage's greatest mana into you (from anything else, r
 
 &#8203;<span class="thing">A morningstar three times its wielder's size</span><br>13.5 damage, 0.8 a second; x3.5 at a White core.
 
-**How to get it**: Found in dwarven vaults (the towns and cities and deeper); armouries (dungeons and strongholds and deeper).
+**How to get it**: Found in dwarven vaults and treasuries: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Every blow hurls foes back and crushes them for 20% of the hit.
 
 &#8203;<span class="thing">Ice as clear as glass, colder than winter</span><br>10 damage, 1.9 a second; x3.5 at a White core.
 
-**How to get it**: Found in armouries and treasuries (dungeons and strongholds and deeper).
+**How to get it**: Found in Sapin's royal rooms and treasuries: the towns and strongholds of Dicathen.
 
 </div></div>
 

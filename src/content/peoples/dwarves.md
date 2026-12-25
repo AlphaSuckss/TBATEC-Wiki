@@ -32,8 +32,6 @@ Stout guards in plate and clan colours, with axe or mace and shield.
 
 </div></div>
 
-## Dwarven Guard
-
 40 health, heavy armour, hard to knock down.
 
 Guards are found in the wastes, and kept at their posts in the desert holds, the Magma Forge, Vildorial, the Flying Castle and the dwarven gate shrines.

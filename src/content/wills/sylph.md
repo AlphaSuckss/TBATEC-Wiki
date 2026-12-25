@@ -10,7 +10,7 @@ A sylph's will, given by a <span class="thing">sylph</span> bond. The books' syl
 
 ## How It Is Got
 
-Raise your sylph bond until it is <span class="thing">grown</span>, then ask it for its will from its <span class="thing">ask wheel</span>. It gives it once: a bond that has given its will cannot give another. It never drops from anything.
+Raise your sylph bond until it is <span class="thing">grown</span>, then ask it for its will from its <span class="thing">page</span>. It gives it once: a bond that has given its will cannot give another. It never drops from anything.
 
 Given willingly, it is a <span class="thing">legacy</span> will: Insight comes half again as easily. Five hours of meditation; it carries no taint.
 
@@ -26,4 +26,4 @@ Given willingly, it is a <span class="thing">legacy</span> will: Insight comes h
 
 Hold jump while falling to drift down slowly. <span class="thing">Cloudburst</span> (sneak and attack): a gale in a cone 7 blocks ahead strikes as wind and hurls foes away and up; +8% Strain.
 
-Your skin takes a pale blue cast, wind runs over you in thin streaks, your eyes turn wind-green and your hair goes cloud-white and drifts. Wisps of cloud trail off you. Speed never passes +100% with Body Augmentation.
+Your skin takes a pale blue cast, wind runs over you in thin streaks, your eyes turn a misty blue-grey and cloud lies on your shoulders and back. Wisps of cloud trail off you. Speed never passes +100% with Body Augmentation.

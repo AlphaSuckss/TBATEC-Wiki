@@ -20,11 +20,11 @@ It starts out loyal (65, a cub 85), waiting where it stands.
 
 Earned by force. Beat any beast down to a fifth of its health or less, then use a core on it: one class below its own at most. It obeys at once, waiting where it stands, but its loyalty starts low (25) and must be earned.
 
-Asuran beasts accept only an <span class="item">asuran core</span>. Never bound: mirror phantoms, black-horned mutants, shadow golems, aether millipedes, three-headed serpents, aether titans, demon leeches, questing beasts and questing monstrosities.
+Asuran beasts accept only an <span class="item">asuran core</span>. Never bound: blood slugs, sand sharks, spear beaks, terror leeches, shadow claws, four fists, ghost bears, mirror phantoms, black-horned mutants, shadow golems, hydra worms, aether millipedes, three-headed serpents, aether titans, demon leeches, questing beasts and questing monstrosities.
 
 ## Who Accepts What
 
-**By food**: the 23 kinds under Favourite Foods, some only as cubs.
+**By food**: the 20 kinds under Favourite Foods, some only as cubs.
 
 **By a core**: any of those, adults too, and nightmare fox, thunder hawk, black-fanged wolf, wyvern, shadow panther and phoenix wyrm.
 
@@ -32,4 +32,4 @@ Asuran beasts accept only an <span class="item">asuran core</span>. Never bound:
 
 ## Favourite Foods
 
-**Sweet or glow berries**: forest hound<br>**Wheat or hay**: moon ox, blood-red ox and aurochs<br>**Wheat**: wogart and fanged bull<br>**Glow or sweet berries, or aether fruit**: two-tailed monkey<br>**Any meat**: skitter and clawed equine<br>**Meat or bones**: fanged hound<br>**Fish**: spear beak and bladewing<br>**Raw chicken or rabbit**: flare hawk<br>**Sweet berries, honey or salmon**: iron-bite bear cubs<br>**Salmon, cod, sweet berries or honey**: silver coat bear cubs<br>**Beef, mutton or pork**: world lion cubs<br>**Salmon, cod or sweet berries**: frost-claw bear cubs<br>**Raw beef, mutton, rabbit or chicken**: griffon<br>**Glow or sweet berries**: charwood glider<br>**Honey, sweet berries or salmon**: guardian bear cubs<br>**Raw fish**: sky swimmer and flutter drake<br>**Glow berries or dried kelp**: skyray
+**Sweet or glow berries**: forest hound<br>**Wheat or hay**: moon ox, blood-red ox and aurochs<br>**Wheat**: wogart and fanged bull<br>**Glow or sweet berries, or aether fruit**: two-tailed monkey<br>**Any meat**: skitter and clawed equine<br>**Meat or bones**: fanged hound<br>**Raw chicken or rabbit**: flare hawk<br>**Fish**: bladewing<br>**Salmon, cod, sweet berries or honey**: silver coat bear cubs<br>**Beef, mutton or pork**: world lion cubs<br>**Raw beef, mutton, rabbit or chicken**: griffon<br>**Glow or sweet berries**: charwood glider<br>**Honey, sweet berries or salmon**: guardian bear cubs<br>**Raw fish**: sky swimmer and flutter drake<br>**Glow berries or dried kelp**: skyray

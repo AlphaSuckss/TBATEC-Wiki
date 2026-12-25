@@ -1,7 +1,7 @@
 ---
 title: "Befriending a Child"
 description: "A child is never tamed. It has to come to trust you, and then it chooses."
-order: "10"
+order: "11"
 icon: "/img/item/minecraft/amethyst_shard.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -22,12 +22,12 @@ Food is refused: it is no beast to be fed by your hand. No core or contract bind
 
 ## Gifts They Value
 
-**Dragons**: enchanted and written books, amethyst, ender pearls, echo shards, dragon breath, glow lotus.<br>**Basilisks**: wither roses, obsidian, netherite scrap, echo shards, a sculk catalyst.<br>**Pantheons**: good weapons, shields, a spyglass, beast cores.<br>**Phoenixes**: blaze rods, fire charges, magma cream, torchflowers, a nether star.
+**Dragons**: enchanted and written books, amethyst, ender pearls, echo shards, dragon breath, glow lotus, beast cores.<br>**Basilisks**: wither roses, obsidian, netherite scrap, echo shards, a sculk catalyst.<br>**Pantheons**: good weapons, shields, a spyglass, beast cores.<br>**Phoenixes**: blaze rods, fire charges, magma cream, torchflowers, a nether star.
 
 **Titans**: diamonds, emeralds, gold, netherite, an anvil, beast cores.<br>**Hamadryads**: saplings and flowers, spore blossoms, aura fern, glowbark.<br>**Leviathans**: nautilus shells, coral, prismarine, turtle scutes, a heart of the sea.<br>**Sylphs**: feathers, phantom membrane, breeze rods, wind charges, a wind-ward charm.
 
 ## The Offer
 
-At 1000 trust the child reaches into your mind for the first time and offers the bond: not master and beast, but equals. Accept, and a thread of light joins you, its thoughts are beside yours, and a mark like a seal settles on the back of your hand.
+At 1000 trust the child reaches into your mind for the first time and offers the bond: not master and beast, but equals. Accept, and a thread of light joins you, its thoughts are beside yours, and a mark settles on your left forearm (a dragon's: a black wing).
 
 Its clan will not undo what a young mind has chosen.

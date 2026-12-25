@@ -1,6 +1,6 @@
 ---
 title: "Guardian Bear"
-description: "A Guardian Bear's will: the bear the Grandus titans bred to guard the one it is bonded to, as Boo guards Ellie; dark brown and shaggy, a white chest tuft and white spots over the…"
+description: "A Guardian Bear's will: the bear the Grandus titans bred to guard the one it is bonded to, as Boo guards Ellie; warm brown and shaggy, white from throat to belly and black spots…"
 order: "23"
 icon: "/img/item/tbatec/guardian_bear_will.png"
 ---
@@ -10,7 +10,7 @@ icon: "/img/item/tbatec/guardian_bear_will.png"
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/guardian_bear_will.png" alt="Guardian Bear's Will" title="Guardian Bear's Will" loading="lazy"><div>
 
-A <span class="thing">Guardian Bear</span>'s will: the bear the Grandus titans bred to guard the one it is bonded to, as Boo guards Ellie; dark brown and shaggy, a white chest tuft and white spots over the eyes.
+A <span class="thing">Guardian Bear</span>'s will: the bear the Grandus titans bred to guard the one it is bonded to, as Boo guards Ellie; warm brown and shaggy, white from throat to belly and black spots over the eyes.
 
 </div></div>
 
@@ -18,7 +18,7 @@ A <span class="thing">Guardian Bear</span>'s will: the bear the Grandus titans b
 
 The surest way is the bond: tame a guardian bear cub, raise it to full loyalty, and ask it in its companion screen to pass you its will.
 
-A wild one rarely carries it (one in eight, and every Elder); slay a bearer and it drops. No one in the books is said to hold one: odds, abilities and numbers are invented.
+A wild one rarely carries it (one in eight, and every Elder); slay a bearer and it drops. In the books Ellie carries Boo's, and her eyes darken as she uses it (ch. 500). Odds, abilities and numbers are invented.
 
 ## Guardian's Bond
 
@@ -38,4 +38,4 @@ The bond takes 15% more; knockback resistance +0.5. <span class="thing">Rallying
 
 ## The Look
 
-Shaggy dark brown fur, a white tuft on the chest and a white spot over each eye, round ears and blunt claws; a pale mote rises off your chest, and warm ones drift toward the allies your bond holds.
+A mane of brown fur on neck and shoulders, white tufts at the breast, black brows, round ears, furred forearms with blunt claws; your eyes darken; a pale mote rises off your chest, and warm ones drift toward the allies your bond holds.

@@ -26,4 +26,4 @@ A <span class="thing">Phoenix Wyrm</span>'s will: a pearly rose serpent-dragon t
 
 Hold jump in the air to glide (you fall no faster than 0.1 a tick); jump again in the air for a burst of flame that lifts you. <span class="thing">Fire breath</span> (sneak and attack): a 6-block cone along your gaze for a second, setting what it touches alight; +8% Strain. Two cocoons an activation, each healing 10% more, and fire cannot touch you.
 
-Pearly rose scales on forearms, neck and cheeks, amber eyes and two rose-gold flame wings; small flames, petals and embers rise off you.
+Rose and white plumes at temples and shoulders, feathered forearms, amber eyes and a train of long feathers down the back; small flames, petals and embers rise off you.

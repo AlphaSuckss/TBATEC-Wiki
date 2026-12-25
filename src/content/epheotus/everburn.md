@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/orange_glazed_terracotta.png"
 
 The dragon town of Clan Inthirah in the foothills, round the <span class="thing">Everburn Fountain</span>: a ring of stones round a bubbling pool, with an [aether wellspring](/items/wellspring) at its heart throwing violet fire and a geyser.
 
-**Where**: (-304, -112), plaza at Y 226, in the Everburn.
+**Where**: (-896, -256), plaza at Y 176, in the Everburn.
 
 ## The Town
 

@@ -10,7 +10,7 @@ A leviathan's will, given willingly. The <span class="thing">leviathans</span> a
 
 ## Its Gift
 
-It never drops from anything. A leviathan child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">ask wheel</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
+It never drops from anything. A leviathan child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">page</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
 
 It binds dormant: five hours of meditation. <code>\[the gift is invented\]</code>
 
@@ -30,7 +30,7 @@ Out of the water you stay wet a few seconds more, and fire goes out on you at on
 
 ## Lore
 
-Fine sea-blue scales grow over your forearms and up your neck, a shimmer running through them like light under water; a ridge opens at each temple; your eyes turn the green of shallow water, and water runs off you.
+Blue scales on shoulders and forearms, a fan of fins at each temple behind ridges that open like gills, a great fin down your spine; your eyes turn the green of shallow water, and water runs off you.
 
 **From the books**: the leviathans of Clan Eccleiah, Ecclesia and the Boundary Sea, Lord Veruhn, their colours and gill-like ridges.
 

@@ -1,7 +1,7 @@
 ---
 title: "The Wilds"
 description: "War camps stand in every dominion but the Central: a palisade, tents, corrupted beasts in pens and a battlegroup ready to march."
-order: "13"
+order: "14"
 icon: "/img/item/minecraft/white_banner.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -12,7 +12,13 @@ icon: "/img/item/minecraft/white_banner.png"
 
 &#8203;<span class="thing">Farmsteads</span> dot Etril: farmhouse and barn, a wogart fold and a blood-ox paddock.
 
-&#8203;<span class="thing">Blood estates</span>: the walled manors of Alacrya's bloods, where a noble may grant favour.
+&#8203;<span class="thing">Blood estates</span>: the bloods' country houses, red brick and white columns, where a noble may grant [favour](/alacrya/bloods).
+
+## The Seats of the Bloods
+
+Four bloods have a seat of their own \[the places are ours\]:
+
+**Denoir**: (368, 272), Central Dominion: white stone, lights over the gardens<br>**Granbehl**: (-1,152, 416), Vechor: dark stone, blue ivy<br>**Frost**: (-432, 1,248): a dome of ice-blue glass<br>**Milview**: (368, -1,184), Truacia: a grey watchtower in the snow
 
 &#8203;<span class="thing">Melzri's Bastion</span>, the keep of Etril's Scythe, stands on its rock at (1,056, 592).
 

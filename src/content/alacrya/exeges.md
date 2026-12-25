@@ -1,20 +1,18 @@
 ---
 title: "Exeges of Etril"
 description: "Exeges Vritra, Sovereign of Etril, whose word raises a blood to Highblood."
-order: "34"
+order: "35"
 icon: "/img/item/minecraft/wheat.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
 ## Exeges Vritra
 
-&#8203;<span class="thing">Exeges Vritra</span>, Sovereign of Etril, whose word raises a blood to Highblood. In the books he is murdered, and Agrona lays it at Arthur's door; here he still walks his fields, on the green below <span class="thing">Melzri's Bastion</span>.
+&#8203;<span class="thing">Exeges Vritra</span>, Sovereign of Etril, whose word raises a blood to Highblood. In the books he is found dead on his throne, and Agrona tells the continent a dragon did it; here he still walks his fields, on the green below <span class="thing">Melzri's Bastion</span>.
 
 He takes no notice of anyone below Silver.
 
-## Exeges Vritra
-
-A lean grey Sovereign in wheat-gold and dun.
+A lean grey Sovereign crowned with four straight horns.
 
 ## The Fight
 

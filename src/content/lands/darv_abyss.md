@@ -10,7 +10,7 @@ Under Darv, below Y -10, lies the <span class="thing">abyss</span>: vast caverns
 
 ## Its Beasts
 
-Cave rats swarm it. Giant red worms and titanic bloodworms swim its stone, hades serpents coil in it, lava salamanders lurk in its magma and shadow prowlers hunt its walls.
+Cave rats swarm it. Giant red worms and tunnelworms swim its stone, hades serpents coil in it and shadow prowlers hunt its walls.
 
 ## Places
 

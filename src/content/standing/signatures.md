@@ -1,7 +1,7 @@
 ---
 title: "Mana Signatures"
 description: "Lore: a mage gives off mana, a signature a keen sense picks up: roughly how strong, and from where."
-order: "6"
+order: "7"
 icon: "/img/item/minecraft/spyglass.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

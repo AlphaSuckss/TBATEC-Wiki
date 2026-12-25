@@ -16,7 +16,7 @@ Xyrus Academy, at one end of [Xyrus](/sites/xyrus), takes humans, elves and dwar
 
 **The exams**: three written questions (two right to pass), then the practical: spend mana on any spell or art near the Director, 10 for a black core up to 300 for a white, within a minute.
 
-**Or the fee**, in emeralds by core: black 40, red 28, orange 18, yellow 10, silver 4, white nothing. A black core sits as a scholar mage, a red or better as a battle mage.
+**Or the fee**, in emeralds by core: black 40, red 28, orange 18, yellow 10, silver 4, white nothing. A black core sits as a scholar mage, a red or better as a battle mage. Each new student gets the [battle mage's uniform](/arms/armour_dicathen), once <code>\[invented\]</code>.
 
 ## Lectures
 
@@ -35,6 +35,10 @@ At the duelling rings students stand for the <span class="thing">ranking ladder<
 A student's health and blows grow with rank: 62 health at rank 20, 290 at rank 1. The top ten also loose volleys, the top five rush you. Lose, and rest two minutes before the next challenge.
 
 Titles: Top Ten, and First of Xyrus Academy.
+
+## Beasts at the Rings
+
+&#8203;<span class="thing">Curtis Glayder</span> stands by the rings too, his world lion <span class="thing">Grawder</span> beside him. Once a day, on a dry morning, he rides him round the lawn. Grawder is his alone: nobody can feed, lead, ride or hurt him. About one pupil in four has a small horned rat at heel. <span class="thing">\[the lion and the pupils' small bonds: the books; hour and place: ours\]</span>
 
 ## The Committee
 

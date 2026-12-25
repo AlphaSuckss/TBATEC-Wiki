@@ -1,7 +1,7 @@
 ---
 title: "Regis"
 description: "A shadow wolf, born of an acclorite and aether."
-order: "15"
+order: "16"
 icon: "/img/item/tbatec/acclorite.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -18,7 +18,7 @@ The acclorite sleeps until you hold aether, which only the <span class="thing">r
 
 ## In Your Shadow
 
-He lives in your shadow: there he has no body and nothing can touch him. He comes out by himself when a fight starts and goes back once it is over; sneak and press <kbd title="Companion Command / Whistle">H</kbd> to call him out or send him back, or look at him and press it for his choices (stay in until called, carry me).
+He lives in your shadow: there he has no body and nothing can touch him. He comes out by himself when a fight starts and goes back once it is over; sneak and press <kbd title="Companion Command / Whistle; with sneak: Regis (hold: become one with him)">H</kbd> to call him out or send him back, or look at him and press it for his choices (stay in until called, carry me).
 
 Beaten down he sinks back into the shadow to mend and will not come out for 30 seconds; he never dies. Out of a fight for 20 seconds, he goes back on his own.
 
@@ -46,6 +46,6 @@ He speaks only to you, and he is rude about it.
 
 ## Notes
 
-**From the books**: the acclorite Wren Kain set in Arthur's palm (made from Sylvia's feather and Sylvie's scale), Uto's horns, his waking in the Relictombs as a black flaming wisp, the shadow wolf with red pupil-less eyes, purple marks and horns, his living with Arthur, the pup when low on aether, the size to ride, the gauntlet that helps hold Destruction back, his breath of it, the nickname Princess.
+**From the books**: the acclorite Wren Kain set in Arthur's palm (made from Sylvia's feather and Sylvie's scale), Uto's horns, his waking in the Relictombs as a black flaming wisp, the shadow wolf with horns and a mane like violet flame, his eyes glowing orange-red (as in the comic), his living with Arthur, the pup when low on aether, the size to ride, the gauntlet that helps hold Destruction back, his breath of it, the nickname Princess.
 
 **Invented**: how you set and wake him, every number, the forms' steps, the shadow's look, and every line he says.

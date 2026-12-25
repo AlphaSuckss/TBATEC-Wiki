@@ -10,7 +10,7 @@ A titan's will, given willingly. The <span class="thing">titans</span> are the e
 
 ## Its Gift
 
-It never drops from anything. A titan child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">ask wheel</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
+It never drops from anything. A titan child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">page</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
 
 It binds dormant: five hours of meditation. <code>\[the gift is invented\]</code>
 
@@ -30,7 +30,7 @@ In a fight you rise to your full height over two seconds, and shrink back to the
 
 ## Lore
 
-Grey limestone grows over your forearms, hands and shins, cobbled like a titan's wall, with seams that glow the colour of sandstone; your eyes catch the light like gems.
+Grey limestone grown with moss lies in slabs on shoulders, back and forearms, your fists are stone, brow and beard are stone; your eyes catch the light like gems.
 
 **From the books**: the titans of Clan Grandus and their earth, their size, Radix growing to his full height, his stone-rough hands and gem-bright eyes.
 

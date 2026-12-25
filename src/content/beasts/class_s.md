@@ -18,7 +18,7 @@ Beasts that carry an <span class="thing">S-class</span> core. Every one is a bos
 
 ## In This Chapter
 
-[Elderwood Guardian](/beasts/class_s#elderwood_guardian)<br>[Phoenix Wyrm](/beasts/class_s#phoenix_wyrm)<br>[Glades Ravager](/beasts/class_s#glades_ravager)<br>[Iron Hyrax](/beasts/class_s#iron_hydrax)<br>[Midnight Grizzly](/beasts/class_s#midnight_grizzly)<br>[Emperor Scourge](/beasts/class_s#emperor_scourge)<br>[Black-horned Mutant](/beasts/class_s#lion_mutant)<br>[Venator](/beasts/class_s#venator)<br>[Ironhide Mammoth](/beasts/class_s#metal_mammoth)<br>[Striped Fiend](/beasts/class_s#striped_fiend)<br>[Shadow Golem](/beasts/class_s#shadow_golem)<br>[Aether Millipede](/beasts/class_s#aether_millipede)<br>[Three-headed Serpent](/beasts/class_s#three_headed_serpent)
+[Elderwood Guardian](/beasts/class_s#elderwood_guardian)<br>[Phoenix Wyrm](/beasts/class_s#phoenix_wyrm)<br>[Glades Ravager](/beasts/class_s#glades_ravager)<br>[Iron Hyrax](/beasts/class_s#iron_hydrax)<br>[Midnight Grizzly](/beasts/class_s#midnight_grizzly)<br>[Emperor Scourge](/beasts/class_s#emperor_scourge)<br>[Black-horned Mutant](/beasts/class_s#lion_mutant)<br>[Venator](/beasts/class_s#venator)<br>[Ironhide Mammoth](/beasts/class_s#metal_mammoth)<br>[Striped Fiend](/beasts/class_s#striped_fiend)<br>[Shadow Golem](/beasts/class_s#shadow_golem)<br>[Hydra Worm](/beasts/class_s#hydra_worm)<br>[Aether Millipede](/beasts/class_s#aether_millipede)<br>[Three-headed Serpent](/beasts/class_s#three_headed_serpent)
 
 <span id="elderwood_guardian"></span>
 
@@ -30,7 +30,7 @@ The Dire Tombs' guardian: a twenty-metre vine centaur with a drill-lance.
 
 </div></div>
 
-600 health, hits for 22, 14 armour. Hostile, alone. A three-phase boss: roots, spears, a stamp; then mist and tree golems; then an emerald aura of vines. Fire burns it.<br>**Found**: only its lair below the Dire Tombs (the Guild sells a map).<br>**Bond**: by force only.<br>**Drops**: Elderwood Heartwood, Elderwood Guardian's Will; oak log, moss block, emerald, golden apple (25%).
+600 health, hits for 22, 14 armour. Hostile, alone. A three-phase boss: roots, spears, a stamp; then mist and tree golems; then, red-eyed, an aura of vines. Fire burns it.<br>**Found**: only its lair below the Dire Tombs (the Guild sells a map).<br>**Bond**: by force only.<br>**Drops**: Elderwood Heartwood, Elderwood Guardian's Will; oak log, moss block, emerald, golden apple (25%).
 
 <span id="phoenix_wyrm"></span>
 
@@ -50,7 +50,7 @@ A pearly pink wyrm, high S-class yet no fighter: it cocoons and vanishes.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/glades_ravager.png" alt="Glades Ravager" loading="lazy"><div>
 
-Not in the novel: a fifty-foot centipede of ours that hunts great beasts.
+An eyeless, plated centipede of fifty feet that hunts great beasts.
 
 </div></div>
 
@@ -150,7 +150,15 @@ The black platform's faceless guardian: thirty feet of shadow plate, horned helm
 
 </div></div>
 
-620 health, pounds for 22, 14 armour. Hostile, alone. **Shadow Plate**: non-aether harm x0.2. **Shadow Slam**: its seams open (x2.5, 2 s). **Grasp**, **Sink and Rise**; sentinels at half.<br>**Found**: the Relictombs only. Black platform.<br>**Bond**: never.<br>**Drops**: Shadow Golem Shard, Aether Mote; obsidian, black dye.<br>*The seams and smoke are ours.*
+620 health, pounds for 22, 14 armour. Hostile, alone. **Shadow Plate**: non-aether harm x0.2. **Shadow Slam**: its seams open (x2.5, 2 s). **Grasp**, **Sink and Rise**.<br>**Found**: the Relictombs only. Black platform.<br>**Bond**: never.<br>**Drops**: Shadow Golem Shard, Aether Mote; obsidian, black dye.<br>*The seams and smoke are ours.*
+
+<span id="hydra_worm"></span>
+
+## Hydra Worm
+
+A crimson shell a hundred feet long: a maw for a head, tongues with mouths.
+
+540 health, bites for 18, 8 armour, slow. Hostile, alone. Spray: stand by the trunk. Sweep: jump. When it draws breath, strike the trunk.<br>**Found**: the Acid Pools of the Relictombs only.<br>**Bond**: never.<br>*Quarters, breath and the three cuts are ours.*
 
 <span id="aether_millipede"></span>
 
@@ -174,4 +182,4 @@ A black-platform serpent with three heads, big enough to stand on.
 
 </div></div>
 
-420 health, bites for 20, 12 armour. Hostile, alone. **Three Breaths**: fire, frost, poison in turn. Venom. **Roar**: slows.<br>**Found**: the Relictombs only. Black platforms.<br>**Bond**: never.<br>**Drops**: Aether Mote; bone, blaze powder, snowball, spider eye.<br>*Its breaths and look are ours.*
+420 health, bites for 20, 12 armour. Hostile, alone. **Three Breaths**: fire, frost, poison in turn. Venom. **Roar**: slows.<br>**Found**: the Relictombs only. The black platform, depth 4 and 5.<br>**Bond**: never.<br>**Drops**: Aether Mote; bone, blaze powder, snowball, spider eye.<br>*Its breaths and look are ours.*

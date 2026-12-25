@@ -10,4 +10,4 @@ The asura keep to themselves: they live at their clans' seats in [Epheotus](/eph
 
 **Indrath**: the dragons, at Castle Indrath, and Lady Myre at her cottage<br>**Inthirah**: dragons too, at Everburn<br>**Thyestes**: the pantheons, at Battle's End (Lord Ademir, Kordri)<br>**Eccleiah**: the leviathans, at Ecclesia (Lord Veruhn)
 
-**Mapellia**: the hamadryads, at their Grove<br>**Grandus**: the titans, in their Hold (and Wren Kain IV's crater)<br>**Kothan**: the basilisks, in their Halls (Lord Rai Kothan)<br>**Avignis**: the phoenixes, at Featherwalk Aerie (Lord Novis)<br>**Aerind**: the sylphs, in their Pavilions (Lady Nephele)
+**Mapellia**: the hamadryads, at their Grove<br>**Grandus**: the titans, in their Hold (Wren Kain IV keeps to his crater in the Barrens)<br>**Kothan**: the basilisks, in their Halls (Lord Rai Kothan)<br>**Avignis**: the phoenixes, at Featherwalk Aerie (Lord Novis)<br>**Aerind**: the sylphs, in their Pavilions (Lady Nephele)

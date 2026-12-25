@@ -1,7 +1,7 @@
 ---
 title: "The Dormant Egg"
 description: "When your bond gives its body to save yours (see the aether path), it becomes a dormant egg of stone, bound to you."
-order: "13"
+order: "14"
 icon: "/img/item/tbatec/asura_bond_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

@@ -8,4 +8,4 @@ icon: "/img/item/minecraft/campfire.png"
 
 A five-storey tower with a beacon fire and a signal horn, a walled yard with stable, forge and well, a wayside shrine and a patrol camp. Sapin knights hold it.
 
-**Where**: Sapin's plains, only in Sapin's territory<br>**Rarity**: ~1 per 640 blocks<br>**Height**: on the ground
+**Where**: Sapin's plains, only in Sapin's territory<br>**Rarity**: ~1 per 540 blocks<br>**Height**: on the ground

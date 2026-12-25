@@ -28,6 +28,12 @@ A warp costs <span class="thing">20 mana</span> plus one for every 40 blocks, at
 
 Gate travel leaves you reeling: a first trip brings <span class="thing">Nausea III</span> for about eight seconds. Each trip you get more used to it, down to a second or two of Nausea I for a seasoned traveller, and the habit fades slowly (by half in three days) when you stop travelling.
 
+## Beasts and Wagons
+
+What you ride goes through with you: a mount, or a wagon you drive with its team, its load and whoever on it agrees (the chat asks them). So does what you lead on a rope, and your own beasts and companions that follow within twelve blocks.
+
+If the far side has no room for one of them, nobody goes and you have back what you paid.
+
 ## Teleportation Crest
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/teleportation_crest.png" alt="Teleportation Crest" title="Teleportation Crest" loading="lazy"><div>
@@ -42,4 +48,4 @@ Hold a <span class="item">Teleportation Crest</span> in either hand when you pic
 
 A <span class="thing">gate shrine</span> stands at the end of the road before every Keep of Sapin, Elven Tree Hall and Darv Hold, where the kingdom's roads begin.
 
-There are no gates in Epheotus.
+Epheotus has gates of its own, at the clans' seats: see [Roads and Waystones](/epheotus/roads). Alacrya has [war-gates](/alacrya/continent) and tempus warps.

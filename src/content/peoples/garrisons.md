@@ -20,6 +20,10 @@ Villagers flee monsters and wild beasts. Strike one, and every guard of its peop
 
 Guards fight monsters (except creepers) and wild hostile beasts on sight. They never trouble a peaceful player, and only turn on one who strikes them or their villagers.
 
+## Work
+
+**Sneak and use** a guard to ask for work, once their people count you Friendly (your own do from the start). Someone with neither core nor class gets a small first job: three wild beasts that fight back, 4 emeralds \[invented\]. All of it is under [Requests](/standing/requests).
+
 ## Good to Know
 
 Kin don't breed, and they never despawn.

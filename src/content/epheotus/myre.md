@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/hay_block.png"
 
 Where Myre Indrath taught Arthur aether and Realmheart: a thatched cottage on a trimmed lawn in the heart of the Wildwood. A stepping-stone path lit by pale floating lights winds in from the road under giant trees.
 
-**Where**: (176, 304), plaza at Y 232, in the Wildwood.
+**Where**: (864, -512), plaza at Y 116, in the Wildwood.
 
 ## On the Lawn
 

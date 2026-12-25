@@ -1,7 +1,7 @@
 ---
 title: "The High Sovereign"
 description: "Agrona Vritra, the basilisk who rules Alacrya from Taegrin Caelum at its heart (0, 0), the source of the Vritra's decay arts."
-order: "22"
+order: "23"
 icon: "/img/item/tbatec/agronas_dagger.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -10,11 +10,9 @@ icon: "/img/item/tbatec/agronas_dagger.png"
 
 &#8203;<span class="thing">Agrona Vritra</span>, the basilisk who rules Alacrya from <span class="thing">Taegrin Caelum</span> at its heart (0, 0), the source of the Vritra's decay arts. His blood is in every Vritra-blooded Alacryan, and through it he can see, hold and move whoever carries it. His true form is a giant horned serpent.
 
-## Agrona Vritra
-
 <div class="portrait-row"><img class="portrait" src="/img/entity/agrona_vritra.png" alt="Agrona Vritra" loading="lazy"><div>
 
-Raven hair, red eyes, black antlers hung with gold, white dragon scale.
+Dark hair, red eyes, black antlers hung with gold, a black suit and cape.
 
 </div></div>
 
@@ -26,9 +24,17 @@ The way in: up the spire's terraces, past the Wraiths, through the open door int
 
 ## The Fortress
 
-In a new world the fortress stands on a <span class="thing">mountain</span>, ringed by dark peaks; the way up is a pass south of the gate. Under the spire the plinth holds two floors: the <span class="thing">Obsidian Vault</span>, the Hall of Horns, officers' rooms, kitchens and an armoury below; apartments, a library and the council chamber above; <span class="thing">cells</span> in the north side. Something lies past the last cell. There is no way up to the throne from there.
+In a new world the fortress stands on a <span class="thing">mountain</span>, ringed by dark peaks; the way up is a pass south of the gate. Behind the great door lies a hall with balconies and trophies, then two floors: the Hall of Horns, officers' rooms, kitchens and an armoury below; apartments, a library and the council chamber above; <span class="thing">cells</span> in the north side. Something lies past the last cell. There is no way up to the throne from there.
 
 The rooms and the mountain's shape are the mod's own.
+
+## The Obsidian Vault
+
+The <span class="thing">Obsidian Vault</span> lies deep under it. From the passage behind the great hall a small door opens on a winding stair, then a rough tunnel, a chamber of rippling black stone and doors carved with a coiled basilisk. Behind them a long stair of obsidian goes down to the altar.
+
+Kneel in the ring of runes. The officiant stands across the altar and says nothing.
+
+A fortress built before keeps its Vault behind the great door.
 
 ## Four Phases
 

@@ -1,16 +1,16 @@
 ---
-title: "Iron Hydrax"
-description: "An Iron Hydrax's will. The novel names the beast only once, in passing; here it is a massive iron-plated hyrax built to ram, that drives iron up out of the ground."
+title: "Iron Hyrax"
+description: "An Iron Hyrax's will. The novel names the beast only once, in passing; here it is a massive iron-plated hyrax built to ram, that drives iron up out of the ground."
 order: "13"
 icon: "/img/item/tbatec/iron_hydrax_will.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-## Iron Hydrax
+## Iron Hyrax
 
-<div class="spotlight"><img class="icon big" src="/img/item/tbatec/iron_hydrax_will.png" alt="Iron Hydrax's Will" title="Iron Hydrax's Will" loading="lazy"><div>
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/iron_hydrax_will.png" alt="Iron Hyrax's Will" title="Iron Hyrax's Will" loading="lazy"><div>
 
-An <span class="thing">Iron Hydrax</span>'s will. The novel names the beast only once, in passing; here it is a massive iron-plated hyrax built to ram, that drives iron up out of the ground. One in three carries its will.
+An <span class="thing">Iron Hyrax</span>'s will. The novel names the beast only once, in passing; here it is a massive iron-plated hyrax built to ram, that drives iron up out of the ground. One in three carries its will.
 
 </div></div>
 
@@ -26,4 +26,4 @@ An <span class="thing">Iron Hydrax</span>'s will. The novel names the beast only
 
 Nothing knocks you back, but you walk 10% slower when not sprinting. The ram rests only 1.5 s and cracks armour (Sundered II, 8 s). <span class="thing">Iron Spikes</span> (sneak and attack): iron bursts out of the ground in a 10-block line along your gaze, rooting what it strikes for 1.5 s; +10% Strain.
 
-Riveted iron plates on shoulders, chest, forearms and shins, thick pauldrons and a brow plate; sparks fly when you are struck, and you walk with an iron tread.
+Riveted iron plates on shoulders, back and forearms and a plate over the brow; sparks fly when you are struck, and you walk with an iron tread.

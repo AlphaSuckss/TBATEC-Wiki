@@ -16,7 +16,7 @@ The house auctioneer at the podium.
 
 ## The Sales
 
-Behind the podium on the stage of the sunken hall, in the Helstea Auction House on the City Square of [Xyrus](/sites/xyrus). A <span class="thing">sale</span> of six lots runs two days; a new one opens the moment it closes: two beast cores (B to SS), two rare beast materials, two pieces of gear or relics. <span class="item">Dawn's Ballad</span> turns up now and then.
+Behind the podium on the stage of the sunken hall, in the Helstea Auction House on the City Square of [Xyrus](/sites/xyrus). A <span class="thing">sale</span> of six lots runs two days; a new one opens the moment it closes: two beast cores (B to SS), two rare beast materials, two pieces of gear or relics. <span class="item">Dawn's Ballad</span> turns up now and then, rarely a live <span class="thing">lion cub</span>.
 
 ## Bidding
 

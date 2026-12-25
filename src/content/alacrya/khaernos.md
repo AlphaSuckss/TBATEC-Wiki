@@ -1,7 +1,7 @@
 ---
 title: "Sovereign Khaernos"
 description: "The first time you climb to the throne hall, the one waiting there is not the High Sovereign: it is Khaernos Vritra, the Central Dominion's unseen Sovereign, made into Agrona's…"
-order: "26"
+order: "27"
 icon: "/img/item/tbatec/agronas_dagger.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -12,7 +12,7 @@ The first time you climb to the throne hall, the one waiting there is not the Hi
 
 ## Unmasked
 
-Bring Khaernos down and the mask slips: the face goes slack, and Agrona laughs from somewhere under the fortress, where his own body waited all along. The deed <span class="thing">unmasked</span> is yours and its advancement; spoils as for Agrona but no dagger and a third of the experience.
+Bring Khaernos down and the mask slips: the antlers are gone, a broad ash-grey stranger with horns like an aurochs' stands there and falls, and Agrona laughs from somewhere under the fortress, where his own body waited all along. The deed <span class="thing">unmasked</span> is yours and its advancement; spoils as for Agrona but no dagger and a third of the experience.
 
 From then on, the High Sovereign meets you himself ([\*](/alacrya/high_sovereign)).
 

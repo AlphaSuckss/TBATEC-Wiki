@@ -8,7 +8,7 @@ icon: "/img/item/tbatec/virion_spawn_egg.png"
 
 Five people of the story will teach you, if you find them and they think you worth it:
 
-**[Virion Eralith](/mentors/virion)**: the beast-will mentor, in Zestier<br>**[Elder Rinia](/mentors/rinia)**: a seer, at Zestier's edge<br>**[Windsom](/mentors/windsom)**: the guide to Epheotus, at its arrival shrine<br>**[Kordri](/mentors/kordri)**: the asura who trains warriors, under Mount Geolus<br>**[Wren Kain IV](/mentors/wren_kain)**: the titan artificer, on Grandus Hold
+**[Virion Eralith](/mentors/virion)**: the beast-will mentor, in Zestier<br>**[Elder Rinia](/mentors/rinia)**: a seer, at Zestier's edge<br>**[Windsom](/mentors/windsom)**: the guide to Epheotus, at its arrival shrine<br>**[Kordri](/mentors/kordri)**: the asura who trains warriors, under Mount Geolus<br>**[Wren Kain IV](/mentors/wren_kain)**: the titan artificer, in his crater in the Barrens
 
 ## Talking
 

@@ -36,4 +36,4 @@ The odds, the abilities and every number here are invented.
 
 ## The Look
 
-A shaggy grey-brown coat over arms, shoulders and back, a hump over the shoulders, heavy claws and round ears; loose fur sheds off you and the ground stirs where you walk.
+Shaggy grey-brown forearms with great pale claws, a hump like weathered stone over shoulders and back, and round ears; loose fur sheds off you and the ground stirs where you walk.

@@ -6,13 +6,13 @@ icon: "/img/item/tbatec/sylvias_feather.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-Sylvia Indrath's will, a dragon's. In the novel she gave it to the infant Arthur as she lay dying: golden smoke with purple sparks poured from his core, his shirt bloodied with no wound beneath, her runes went out and her eyes dimmed to yellow.
+Sylvia Indrath's will, a dragon's. In the novel she gave it to Arthur, a small boy then, as she lay dying: she breathed golden smoke, crackling purple, into his core, his shirt bloodied with no wound beneath, her runes went out and her eyes dimmed to yellow.
 
 Moments later time stopped for everyone but the two of them. Virion judged the will S or SS class. Given willingly, it made Arthur a <span class="thing">legacy tamer</span>; it never drops from anything, and asuras and wraiths cannot take it.
 
 ## Her Gift
 
-She gives it once, to someone she chooses. You must have learned <span class="thing">Mana Rotation</span> from her, carry no beast's will, and have slain a work of the Vritra: a <span class="thing">Lion Mutant</span> or the <span class="thing">Elderwood Guardian</span>. Missing something, she only hints at it.
+She gives it once, to someone she chooses. You must have learned <span class="thing">Mana Rotation</span> from her, carry no beast's will, and have slain a work of the Vritra: a <span class="thing">Black-horned Mutant</span> or the <span class="thing">Elderwood Guardian</span>. Missing something, she only hints at it.
 
 Then she calls you over and offers; speak to her again within a minute to accept. Hold still: golden smoke and violet sparks pour from her hand into your core, blood on your shirt and no wound, and time stops round you both. Her eyes stay dull for a day.
 
@@ -50,7 +50,7 @@ An Indrath power whose gift is control, not raw strength. You see the mana of ev
 
 ## The Look
 
-Gold runes on your arms, back and under your eyes (one of four patterns, your own), long white hair, purple eyes, a swirl of the four elements and aether; the world grey but for its mana.
+In Acquire light blue eyes over a gold mark. In Realmheart gold runes on your arms, back and hips (one of four patterns, your own), long white hair, purple eyes, a swirl of the four elements and aether; the world grey but for its mana.
 
 ## Third Phase
 
@@ -70,12 +70,12 @@ It burns the body that carries it: health drains away (never the last point) and
 
 Then come blindness, nausea, two minutes of mana backlash and a minute with the will locked away. From 75% Strain your heart pounds, sparks crack off you and the edge of your sight darkens red: let go in time.
 
-Gold tinged with violet aether glows through you, and your sight turns lavender.
+The runes join round your whole body and face; gold and violet flames lick up from it; your sight turns lavender.
 
 ## Notes
 
-From the novels: the gift; Static Void (time set apart, frozen things untouchable, no casting, the mana frozen, aether users immune); Realmheart (runes per user, white hair, purple eyes, grey sight, control, gravity, cancelling spells); the third phase (gold and aether, lavender sight, folding space, the burning).
+From the novels: the gift; Static Void (time set apart, colours turned about, frozen things untouchable, no casting, the mana frozen, aether users immune); Realmheart (runes per user, white hair, purple eyes, grey sight, control, gravity, cancelling spells); the third phase (gold and aether, lavender sight, folding space, the burning).
 
 ## Invented
 
-&#8203;<span class="thing">Invented</span>: her sign of worth and the offer; every line she speaks; her eyes dull for a day (in the novel she died); the gift's timing and order; every number; the inverted grey look; the fold strike and step; the anti-heal; the immunities; the stopped mending.
+&#8203;<span class="thing">Invented</span>: her sign of worth and the offer; every line she speaks; her eyes dull for a day (in the novel she died); the gift's timing and order; every number; the grey in Static Void's look; the fold strike and step; the anti-heal; the immunities; the stopped mending.

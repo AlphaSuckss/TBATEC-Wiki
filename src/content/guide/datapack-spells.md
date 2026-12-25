@@ -234,7 +234,7 @@ Every action is `{"type": "...", ...}`. All of them also take:
 | `set_var` | `name`, `value` | Sets `var_<name>` for the rest of this cast. |
 | `stop` | | Ends this spell's charge, channel or toggle, and stops its pending repeats and beams. |
 | `cast` | `spell`, `power` (this power) | Runs another datapack spell's effects here, free (for combos). Takes `at`/`offset`/`local`. |
-| `builtin` | `shape`, `element` (fire), `art`, `power` (4), `range` (20), `speed` (1), `duration` (60), `count` (1) | Casts one of the mod's own spells as the player, with these numbers. Any shape, e.g. `bolt`, `stone_barrage`, `tidal_wave`, `meteor_strike`, `chain`, `wall`, `ice_dragon`. Player casters only. |
+| `builtin` | `shape`, `element` (fire), `art`, `power` (4), `range` (20), `speed` (1), `duration` (60), `count` (1), `scales` | Casts one of the mod's own spells as the player, with these numbers. `scales` shapes it further: `size` (0.5 to 3), `destruction` (0 to 3; 0 leaves every block alone), `push` (0 to 3), `lasting` (0 to 2), `count` (1 to 2), `spread` (0 to 2), all 1 at rest, and `pierce` (0 to 5), `arc` (0 to 1), `gather` (-1 to 1: sooner and weaker, or longer and stronger), all 0 at rest, e.g. `"scales": {"size": 2, "destruction": 0}`. A form ignores what it has no use for. Any shape, e.g. `bolt`, `stone_barrage`, `tidal_wave`, `meteor_strike`, `chain`, `wall`, `ice_dragon`. Player casters only. |
 
 ### Selectors
 

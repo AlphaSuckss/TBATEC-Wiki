@@ -16,4 +16,4 @@ Layered hits ignore armour and weaken.
 
 ## From the Books
 
-**Metal Wires** <span class="dim">Orange; augmenters Silver</span><br>Conjures razor-thin wires of metal that wrap the aimed creature and those near it, cutting deeper as they struggle.<br>*Not named in the books: ours, after Kai Crestless, ch. 97.*
+**Metal Wires** <span class="dim">Orange; augmenters Silver</span><br>Conjures razor-thin wires of metal that wrap the aimed creature and those near it, cutting deeper as they struggle.<br>*Not named in the books: ours, after Kai Crestless.*

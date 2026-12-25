@@ -18,7 +18,7 @@ Beasts that carry an <span class="thing">A-class</span> core.
 
 ## In This Chapter
 
-[Silver Coat Bear](/beasts/class_a#silver_coat_bear)<br>[World Lion](/beasts/class_a#world_lion)<br>[Giant Spider](/beasts/class_a#giant_spider)<br>[Wyvern](/beasts/class_a#wyvern)<br>[Ebon Scourge](/beasts/class_a#ebon_scourge)<br>[Giant Red Worm](/beasts/class_a#giant_red_worm)<br>[Tunnelworm](/beasts/class_a#titanic_bloodworm)<br>[Frost-claw Bear](/beasts/class_a#frost_claw_bear)<br>[Ghost Bear](/beasts/class_a#ghost_bear)<br>[Thunder Wolf](/beasts/class_a#thunder_wolf)<br>[Griffon](/beasts/class_a#griffon)<br>[Charwood Glider](/beasts/class_a#charwood_glider)<br>[Horde Caller](/beasts/class_a#horde_caller)<br>[Mirror Phantom](/beasts/class_a#mirror_phantom)<br>[Invisible Centaur](/beasts/class_a#invisible_centaur)
+[Silver Coat Bear](/beasts/class_a#silver_coat_bear)<br>[World Lion](/beasts/class_a#world_lion)<br>[Giant Spider](/beasts/class_a#giant_spider)<br>[Wyvern](/beasts/class_a#wyvern)<br>[Ebon Scourge](/beasts/class_a#ebon_scourge)<br>[Giant Red Worm](/beasts/class_a#giant_red_worm)<br>[Tunnelworm](/beasts/class_a#titanic_bloodworm)<br>[Ghost Bear](/beasts/class_a#ghost_bear)<br>[Thunder Wolf](/beasts/class_a#thunder_wolf)<br>[Griffon](/beasts/class_a#griffon)<br>[Charwood Glider](/beasts/class_a#charwood_glider)<br>[Horde Caller](/beasts/class_a#horde_caller)<br>[Mirror Phantom](/beasts/class_a#mirror_phantom)<br>[Invisible Centaur](/beasts/class_a#invisible_centaur)
 
 <span id="silver_coat_bear"></span>
 
@@ -42,7 +42,7 @@ Grawder's kind: dark brown, a deep red mane, sabre fangs and the World Howl.
 
 </div></div>
 
-110 health, bites for 13, 4 armour. Neutral, groups of 1-3. **World Howl**: a 16-block beam of force. **Roar**: slows. **Pounce**.<br>**Found**: savannas, the Glades; Epheotus: Cerulean Savanna, Titan Highlands.<br>**Bond**: a cub with beef, mutton or pork, or a core. **Ride**: World Howl, Pounce.<br>**Drops**: World Lion Mane; leather, raw beef.
+110 health, bites for 13, 4 armour. Neutral, groups of 1-3. **World Howl**: a 16-block beam of packed earth mana. **Roar**: slows. **Pounce**.<br>**Found**: savannas, the Glades; Epheotus: Cerulean Savanna, Titan Highlands.<br>**Bond**: a cub with beef, mutton or pork, or a core. **Ride**: World Howl, Pounce.<br>**Drops**: World Lion Mane; leather, raw beef.
 
 <span id="giant_spider"></span>
 
@@ -90,7 +90,7 @@ The Dire Tombs' worm: a glowing red hide and a round mouth ringed with teeth.
 
 </div></div>
 
-110 health, bites for 12, 6 armour, burrows, blind. Hostile, alone. **Burrow**: untouchable, then erupts under you. **Poison Breath**.<br>**Found**: deep caves, the Darv Abyss, the Beast Glades; the Dire Tombs.<br>**Bond**: by force only.<br>**Drops**: Red Worm Ichor; rotten flesh, slimeball.
+110 health, bites for 12, 6 armour, burrows, blind. Hostile, alone. **Burrow**: untouchable, then erupts under you. **Burning Gas**: scalds, burns and chokes.<br>**Found**: deep caves, the Darv Abyss, the Beast Glades; the Dire Tombs.<br>**Bond**: by force only.<br>**Drops**: Red Worm Ichor; rotten flesh, slimeball.
 
 <span id="titanic_bloodworm"></span>
 
@@ -98,23 +98,11 @@ The Dire Tombs' worm: a glowing red hide and a round mouth ringed with teeth.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/titanic_bloodworm.png" alt="Tunnelworm" loading="lazy"><div>
 
-The novel only names tunnelworms. Ours is near thirty blocks long.
+The novel only names tunnelworms. Ours is some sixteen blocks long.
 
 </div></div>
 
 160 health, bites for 14, 8 armour, burrows, blind. Hostile, alone. **Burrow**: erupts under you. It heals on its bites.<br>**Found**: deep caves, the Darv Abyss, the Glades Depths.<br>**Bond**: by force only.<br>**Drops**: Tunnelworm Heart; rotten flesh, redstone dust.
-
-<span id="frost_claw_bear"></span>
-
-## Frost-claw Bear
-
-<div class="portrait-row"><img class="portrait" src="/img/entity/frost_claw_bear.png" alt="Frost-claw Bear" loading="lazy"><div>
-
-Not in the novel: a white bear of ours whose claws carry frost.
-
-</div></div>
-
-140 health, mauls for 14, 6 armour. Neutral, alone or in pairs. **Slam**: frost that slows, freezes, ices water. Freezing claws. **Roar**: slows.<br>**Found**: snowy lands and frozen peaks.<br>**Bond**: a cub with salmon, cod or sweet berries, or a core. **Ride**: Slam, Roar.<br>**Drops**: Frost Claw; leather, raw cod, packed ice, blue ice (20%).
 
 <span id="ghost_bear"></span>
 
@@ -126,7 +114,7 @@ Pearl-white, two-ton bears of the Relictombs' caldera that vanish at will.
 
 </div></div>
 
-150 health, mauls for 16, 6 armour. Hostile, alone. **Fade**: even by day; its first blow from hiding is 60% harder. **Stalk**, **Pounce**.<br>**Found**: snowy peaks; the Relictombs' frozen caldera.<br>**Bond**: by force only.<br>**Drops**: Ghost Bear Pelt (60%), Ghost Bear Brow-Bone; leather, bone.
+150 health, mauls for 16, 6 armour. Neutral, alone. Shy: it gives way, and fights only when cornered. **Fade**: even by day; its first blow from hiding is 60% harder. **Pounce**.<br>**Found**: the Relictombs' frozen caldera.<br>**Bond**: never.<br>**Drops**: Ghost Bear Pelt (60%), Ghost Bear Brow-Bone; leather, bone.
 
 <span id="thunder_wolf"></span>
 
@@ -186,7 +174,7 @@ A phantom in the face of whoever touched the mirror; only its eyes are violet.
 
 </div></div>
 
-90 health, strikes for 12, 4 armour. Hostile, alone. Wears your skin and weapon (for show). Kill it to get out from behind the glass.<br>**Found**: the Relictombs only. Hall of mirrors.<br>**Bond**: never.<br>**Drops**: Aether Mote (50%); amethyst shard.
+90 health, strikes for 12, 4 armour. Hostile, alone. Wears your skin. Kill it to get out from behind the glass. **False Words**: all it says is untrue. **Kiss**: drinks your health; sneak or strike to break it.<br>**Found**: the Relictombs only. Hall of mirrors.<br>**Bond**: never.<br>**Drops**: Aether Mote (50%); amethyst shard.<br>*Its words are ours.*
 
 <span id="invisible_centaur"></span>
 

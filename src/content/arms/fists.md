@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/carias_gauntlets.png"
 
 &#8203;<span class="thing">Gloves that grow into armoured fists</span><br>7 damage, 2.2 a second; x2.5 at a White core.
 
-**How to get it**: Found in academy dormitories and training halls (the towns and cities and deeper).
+**How to get it**: Found in academy dormitories and training halls: Vildorial, Xyrus, Zestier, Battle's End and the Flying Castle.
 
 </div></div>
 

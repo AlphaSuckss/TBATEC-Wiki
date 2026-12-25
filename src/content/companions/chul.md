@@ -1,7 +1,7 @@
 ---
 title: "Chul"
 description: "Half phoenix, half djinn; loud, proud, eager to fight."
-order: "19"
+order: "20"
 icon: "/img/item/tbatec/suncrusher.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

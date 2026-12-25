@@ -1,14 +1,14 @@
 ---
 title: "Etistin"
-description: "Sapin's royal capital and port, on a beach in Sapin, at sea level."
+description: "Sapin's royal capital and port, on the best bay near the middle of the kingdom."
 order: "3"
 icon: "/img/item/minecraft/oak_boat.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-Sapin's royal capital and port, on a beach in Sapin, at sea level.
+Sapin's royal capital and port, on the best bay near the middle of the kingdom.
 
-**Where**: beaches and stony shores, only in Sapin's territory<br>**Rarity**: ~1 per 3,200 blocks<br>**Height**: at sea level
+**Where**: one in every world but a flat one, on the coast of Sapin (or, where Sapin has none, on a bay dug for it)<br>**Height**: at sea level
 
 ## Harbour and Palace
 
@@ -18,7 +18,7 @@ On rocky crags above the bay stands the <span class="thing">palace</span>: the t
 
 ## The City
 
-Six terraces of houses joined by steep stone stairs, and along them the harbour rotunda under its copper dome, the market, the temple and its bell tower, the guildhall (with its Quest Master), the tavern, barracks and stable.
+Six terraces of plaster, brick and timber houses under green copper roofs, big trees between them, joined by steep stone stairs, and along them the harbour rotunda under its copper dome, the market, the temple and its bell tower, the guildhall (with its Quest Master), the tavern, barracks and stable.
 
 Curtain walls and round towers, a twin-towered land gate, and a headland with cottages, a shipwright and the lighthouse.
 

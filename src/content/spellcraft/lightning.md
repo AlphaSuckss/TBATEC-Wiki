@@ -20,20 +20,20 @@ Layered hits stun for a moment and arc to enemies nearby at half damage: one, an
 
 ## From the Books
 
-**Lightning Surge** <span class="dim">Orange; augmenters Silver</span><br>A barrage of blue lightning blasts from your hand through everything in its path.<br>*Arthur Leywin, ch. 140.*
+**Lightning Surge** <span class="dim">Orange; augmenters Silver</span><br>A barrage of blue lightning blasts from your hand through everything in its path.<br>*Arthur Leywin.*
 
-**Thunder Lance** <span class="dim">Yellow; augmenters Silver</span><br>Conjures five spears of lightning that lance out at once.<br>*Bairon Wykes, ch. 105.*
+**Thunder Lance** <span class="dim">Yellow; augmenters Silver</span><br>Conjures five spears of lightning that lance out at once.<br>*Bairon Wykes, ch. 103.*
 
-**Thunder Spear** <span class="dim">Red; augmenters Silver</span><br>Throws a spear of lightning that pierces through its targets.<br>*The attack on Xyrus Academy, ch. 94.*
+**Thunder Spear** <span class="dim">Red; augmenters Silver</span><br>Throws a spear of lightning that pierces through its targets.<br>*The attack on Xyrus Academy, ch. 92.*
 
-**Black Thunder** <span class="dim">Silver</span><br>A condensed bolt of black lightning that bursts where it strikes.<br>*Arthur Leywin, ch. 98.*
+**Black Thunder** <span class="dim">Silver</span><br>A condensed bolt of black lightning that bursts where it strikes.<br>*Arthur Leywin, ch. 96.*
 
-**Nerve Fracture** <span class="dim">Orange; augmenters Silver</span><br>Sends lightning straight into the aimed creature's nerves, paralysing it.<br>*Bairon Wykes, ch. 405.*
+**Nerve Fracture** <span class="dim">Orange; augmenters Silver</span><br>Sends lightning straight into the aimed creature's nerves, paralysing it.<br>*Bairon Wykes.*
 
-**Thunderlord's Wrath** <span class="dim">Silver</span><br>Floods every part of your body with lightning and unleashes it on everything around you.<br>*Bairon Wykes, ch. 405.*
+**Thunderlord's Wrath** <span class="dim">Silver</span><br>Floods every part of your body with lightning and unleashes it on everything around you.<br>*Bairon Wykes, ch. 393.*
 
-**Flash Ray** <span class="dim">Yellow; augmenters Silver</span><br>A thin ray of lightning, there and gone in a flash.<br>*Bairon Wykes, ch. 105.*
+**Flash Ray** <span class="dim">Yellow; augmenters Silver</span><br>A thin ray of lightning, there and gone in a flash.<br>*Bairon Wykes, ch. 103.*
 
-**Thunderbolt** <span class="dim">Silver</span><br>Pour all your mana into a single devastating bolt from the sky.<br>*Ulrike (a Wraith), ch. 419.*
+**Thunderbolt** <span class="dim">Silver</span><br>Pour all your mana into a single devastating bolt from the sky.<br>*Ulrike (a Wraith), ch. 391 and 392.*
 
-**Lightning Cage** <span class="dim">Yellow; augmenters Silver</span><br>Shuts the aimed creature in a cage of crackling lightning that jolts it again and again.<br>*Ulrike (a Wraith), ch. 419.*
+**Lightning Cage** <span class="dim">Yellow; augmenters Silver</span><br>Shuts the aimed creature in a cage of crackling lightning that jolts it again and again.<br>*Ulrike (a Wraith), ch. 391 and 392.*

@@ -1,7 +1,7 @@
 ---
 title: "Etril Landing"
 description: "Where: (2,448, 352), a port on Etril's east coast at the head of a round bay."
-order: "12"
+order: "13"
 icon: "/img/item/minecraft/oak_boat.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

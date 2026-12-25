@@ -1,12 +1,12 @@
 ---
 title: "A Basilisk's Will"
-description: "A basilisk's will. It drops from nothing: a basilisk bond (a child asura you befriended), once it is grown, passes its will to you when you ask for it from its ask wheel."
+description: "A basilisk's will. It drops from nothing: a basilisk bond (a child asura you befriended), once it is grown, passes its will to you when you ask for it from its page."
 order: "25"
 icon: "/img/item/minecraft/wither_rose.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-A <span class="thing">basilisk</span>'s will. It drops from nothing: a basilisk [bond](/companions/bond_of_equals) (a child asura you befriended), once it is <span class="thing">grown</span>, passes its will to you when you ask for it from its <span class="thing">ask wheel</span>. It gives it once in its life.
+A <span class="thing">basilisk</span>'s will. It drops from nothing: a basilisk [bond](/companions/bond_of_equals) (a child asura you befriended), once it is <span class="thing">grown</span>, passes its will to you when you ask for it from its <span class="thing">page</span>. It gives it once in its life.
 
 Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths can't take it.
 
@@ -24,7 +24,7 @@ Whoever strikes you in close quarters starts to rot. Poison and wither don't tak
 
 ## The Look
 
-Ashen skin with black scales on the forearms, neck and shoulders, blood-red eyes and two black horns sweeping back from the brow; ash drifts off you and violet rot seeps about your feet.
+Ashen skin, dark red eyes, two black horns that sweep back and then point forward, a collar of black scales tipped with red, a long tail; ash drifts off you and violet rot seeps about your feet.
 
 ## Notes
 

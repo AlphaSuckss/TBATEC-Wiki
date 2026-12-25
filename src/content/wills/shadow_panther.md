@@ -28,4 +28,4 @@ Faded, you are invisible. Attacking, casting or being hurt shows you for 3 s. <s
 
 ## The Look
 
-Your skin goes matte black with a violet sheen, your eyes black with yellow irises; long black hair, small feline ears and a tail. Black smoke wisps off you, and a shadow streaks behind you when you sprint. Speed bonuses never take you past +100% together with Body Augmentation.
+Your skin goes matte black with a violet sheen, your eyes black with yellow irises; a wild black mane and a tail. Black smoke wisps off you, and a shadow streaks behind you when you sprint. Speed bonuses never take you past +100% together with Body Augmentation.

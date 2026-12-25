@@ -8,11 +8,13 @@ icon: "/img/item/tbatec/runic_stone.png"
 
 The ancient mages' hidden refuge under Darv, where the survivors of the lost war hid. On the surface there is only a low rock in the dunes with a cleft over the stair; <span class="thing">Virion's Map</span>, found now and then in elven archives and royal chambers, marks the nearest one.
 
-**Where**: the Darv Abyss<br>**Rarity**: ~1 per 1,280 blocks<br>**Height**: at Y -10
+**Where**: the Darv Abyss<br>**Rarity**: ~1 per 1,150 blocks<br>**Height**: at Y -10
 
 ## The Village
 
 A square stairwell, a long passage and the round gate hall, where elven and dwarven guards keep watch. Then old stone streets, the Town Hall on its square, the garden and a stream, light through holes in the roof, and the tombs of Aya and Feyrith. Refugees of every race live here: elves, humans and dwarves.
+
+Virion is in the hall of the first Sanctuary found; in another an elf of his council keeps the asura's artifacts <code>\[ours\]</code>.
 
 ## The Gate
 

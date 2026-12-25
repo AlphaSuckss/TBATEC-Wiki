@@ -16,6 +16,10 @@ Any other beast turns its nose up at it; a beast that isn't hurt doesn't want it
 
 **Bladewing**: Bladewing Minnow Bundle<br>**Silver Coat Bear**: Silver Salmon Honeycake<br>**World Lion**: Gilded Lion Haunch<br>**Wyvern**: Emerald-Smoked Mutton<br>**Shadow Panther**: Nightshade Cutlet<br>**Phoenix Wyrm**: Rosefire Nectar Bun<br>**Spear Beak**: Sardine Skewer
 
-**Iron-bite Bear**: Iron Bite Honey Loaf<br>**Frost-claw Bear**: Frostfish Fillet<br>**Guardian Bear**: Guardian's Honeycomb Cake<br>**Wogart**: Wogart Root Mash<br>**Blood-red Ox**: Bloodgrass Bale<br>**Sky Swimmer**: Cloud Kelp Roll<br>**Skyray**: Glowkelp Wafer
+**Guardian Bear**: Guardian's Honeycomb Cake<br>**Wogart**: Wogart Root Mash<br>**Blood-red Ox**: Bloodgrass Bale<br>**Sky Swimmer**: Cloud Kelp Roll<br>**Skyray**: Glowkelp Wafer<br>**Flutter Drake**: Drakelet Fish Skewer<br>**Fanged Bull**: Barley Block
 
-**Flutter Drake**: Drakelet Fish Skewer<br>**Fanged Bull**: Barley Block<br>**Aurochs**: Aurochs Apple Cake<br>**Clawed Equine**: Clawhoof Ration<br>**Fanged Hound**: Hound Marrow Bone<br>**Griffon**: Griffon Game Bird<br>**Charwood Glider**: Charred Berry Tart
+**Aurochs**: Aurochs Apple Cake<br>**Clawed Equine**: Clawhoof Ration<br>**Fanged Hound**: Hound Marrow Bone<br>**Griffon**: Griffon Game Bird<br>**Charwood Glider**: Charred Berry Tart
+
+## Notes
+
+**Invented**: these foods and what they do. Moon ox cheese and dried wogart meat are the books'; their recipes are ours.

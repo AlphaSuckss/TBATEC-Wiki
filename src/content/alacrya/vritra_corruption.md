@@ -1,7 +1,7 @@
 ---
 title: "Vritra Corruption"
 description: "The beasts the Vritra have tainted are the corrupted beasts Dicathen already knows."
-order: "16"
+order: "17"
 icon: "/img/item/tbatec/hades_serpent_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

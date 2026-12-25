@@ -1,12 +1,12 @@
 ---
 title: "Commands"
-description: "Every command starts with /tbatec and needs operator permission (level 2)."
+description: "These start with /tbatec and need operator permission (level 2); /tbatec help lists most of them."
 order: "4"
 icon: "/img/item/minecraft/command_block.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-Every command starts with <span class="thing">/tbatec</span> and needs operator permission (level 2). <span class="thing">/tbatec help</span> lists most of them.
+These start with <span class="thing">/tbatec</span> and need operator permission (level 2); <span class="thing">/tbatec help</span> lists most of them. The ones anybody may use stand at the end.
 
 **manacore &lt;players&gt; show**: rank, mana and refinement<br>**... fill / empty**: mana to full or to nothing<br>**... setMana / addMana &lt;n&gt;**: set or add mana
 
@@ -23,3 +23,7 @@ Every command starts with <span class="thing">/tbatec</span> and needs operator 
 ## Gates
 
 **gates list**: every known gate<br>**gates discover &lt;players&gt;**: reveal every gate<br>**gates forget &lt;players&gt;**: forget them all
+
+## For Everybody
+
+**/tbatec hud hotbar | core | bare | classic**: how your mana and spells are shown<br>**/tbatec look cinematic | current**: the new look of the spells, or the older, plainer one<br>**/tbatec music**: what plays; **/tbatec music next** ends the silence<br>**/tbatectips on | off | reset**: the tips in chat<br>**/tbatecbond**: ask your bond<br>**/titles, /reputation, /party**: your titles, your standing, your party<br>**/duel &lt;player&gt;**: a [safe duel](/standing/duels)

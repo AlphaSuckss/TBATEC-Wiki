@@ -1,16 +1,16 @@
 ---
-title: "Metal Mammoth"
-description: "A Metal Mammoth's will: a mammoth three stories tall in a metal hide that fire runs off, with a ridge of spikes and a trunk ending in a dented orb it swings like a mace."
+title: "Ironhide Mammoth"
+description: "A Ironhide Mammoth's will: a mammoth three stories tall in a metal hide that fire runs off, with a ridge of spikes and a trunk ending in a dented orb it swings like a mace."
 order: "18"
 icon: "/img/item/tbatec/metal_mammoth_will.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-## Metal Mammoth
+## Ironhide Mammoth
 
-<div class="spotlight"><img class="icon big" src="/img/item/tbatec/metal_mammoth_will.png" alt="Metal Mammoth's Will" title="Metal Mammoth's Will" loading="lazy"><div>
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/metal_mammoth_will.png" alt="Ironhide Mammoth's Will" title="Ironhide Mammoth's Will" loading="lazy"><div>
 
-A <span class="thing">Metal Mammoth</span>'s will: a mammoth three stories tall in a metal hide that fire runs off, with a ridge of spikes and a trunk ending in a dented orb it swings like a mace. When a fight turns against it, it retreats with a mournful bellow. One in three carries its will.
+A <span class="thing">Ironhide Mammoth</span>'s will: a mammoth three stories tall in a metal hide that fire runs off, with a ridge of spikes and a trunk ending in a dented orb it swings like a mace. When a fight turns against it, it retreats with a mournful bellow. One in three carries its will.
 
 </div></div>
 
@@ -26,4 +26,4 @@ A <span class="thing">Metal Mammoth</span>'s will: a mammoth three stories tall 
 
 Every blow is a <span class="thing">trunk smash</span>: what stands round your target is struck too. <span class="thing">Slam</span> (sneak and attack): everything within 6 blocks is struck and thrown up; +10% Strain. Nothing knocks you back, but you walk 15% slower (5% at a run). <span class="thing">Mournful retreat</span>: once an activation, below a quarter of your health, a bellow and Speed II for 5 s.
 
-A metal hide with dark seams, a ridge of steel spikes down your spine and small tusks; steam hisses off you in fire, and dust rises at each step.
+Tusks, ears of metal and dark steel plates on brow, shoulders, back and forearms, with a ridge down your spine; steam hisses off you in fire, and dust rises at each step.

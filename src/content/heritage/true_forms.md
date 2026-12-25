@@ -24,7 +24,7 @@ Not while riding or asleep, nor in the aether orb or the Relictombs. Half-bloods
 
 ## The Forms
 
-**Dragon**: a great dragon, white-feathered and gold-marked like the Indrath. It flies and breathes aether.
+**Dragon**: a great dragon, feathered wings and gold marks like the Indrath; its coat is yours to choose under Look. It flies and breathes aether.
 
 **Basilisk**: a vast horned serpent with eight eyes. Its wings carry a glide; its bite and breath rot.
 
@@ -32,13 +32,13 @@ Not while riding or asleep, nor in the aether orb or the Relictombs. Half-bloods
 
 **Leviathan**: a sea serpent with forelimbs and tentacles. Swift in water, slow on land; it raises a wave.
 
-**Titan**: grows to giant height, stony and hard to move; it stamps the ground.
+**Titan**: a stone giant, two and a half times a man's height and hard to move; it stamps the ground and swings what it holds. It wants 4.5 blocks of headroom.
 
-**Pantheon**: horns over the face, a second pair of arms, more eyes and golden scales that heal; four-armed blows.
+**Pantheon**: horns over the face, a second pair of arms, more eyes and golden scales that heal. It keeps its hands: weapon, shield and bow work in the upper pair, and the lower joins the blow.
 
 **Hamadryad**: a tall tree given life, bark-armoured; roots seize its foes and it mends.
 
-**Sylph**: a body of cloud and gale that flies and turns arrows; a cyclone throws foes off.
+**Sylph**: its body fades until only white lines of wind draw it. It flies and turns arrows; a cyclone throws foes off.
 
 ## Flight
 
@@ -46,8 +46,14 @@ In a flying form, jump in the air (or double-tap jump) to take wing; jump climbs
 
 Spells, mana arts and your race's own arts work as before in the form. A beast form holds nothing in its hands.
 
+## Armour and Going Back
+
+Your armour is out of sight while the form is up, but it still guards you.
+
+Going back, your humanoid body steps out in the nearest free spot within three blocks. If there is none the form holds, and tells you so. Death or leaving the game always gives you your own body back.
+
 ## Notes
 
-**From the books**: the humanoid and true forms, the dragons' white feathers and gold marks, the basilisk serpent's eight eyes, the leviathan's forelimbs, tentacles and four eyes, the phoenix's speed, Taci's horns, arms, eyes and healing scales.
+**From the books**: the humanoid and true forms, the dragons' white feathers and gold marks, the basilisk serpent's eight eyes, the leviathan's forelimbs, tentacles and four eyes, the phoenix's speed, Taci's horns, arms, eyes and healing scales, and a dragon's breath (Charon's is a silver beam).
 
-**Invented**: the costs and limits, every art, the dragon's breath, and the titan, hamadryad and sylph forms, which the books never show.
+**Invented**: the costs and limits, the other arts, aether in the breath, and the titan and hamadryad forms, which the books never show. A sylph fading to lines of wind they do show.

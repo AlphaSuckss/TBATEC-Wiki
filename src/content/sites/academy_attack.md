@@ -26,6 +26,8 @@ Radicals: bolts of discoloured fire, a stone spike out of the cracking ground, a
 
 Fall, or stay off the campus a minute, and you are out; if all are out it is lost and comes again a day later. It breaks nothing.
 
+Draneeve comes from Taegrin Caelum. If he was beaten less than three days ago, or is fighting there, the attack goes on without him <code>\[ours\]</code>.
+
 ## Lucas Wykes
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/lucas_wykes.png" alt="Lucas Wykes" loading="lazy"><div>
@@ -40,7 +42,7 @@ Bairon's half-brother, a fire prodigy fed on elixirs.
 
 ## Elixir and Core
 
-**Elixir (60%)**: grey skin, quicker spells; Hell's Rain: rows of orbs whiten over him, then stream at you. Each casting withers him (4% of his health)<br>**Forced core (25%)**: the blue Infernal Lance: a blue line shows its path and locks half way; two guardians; he burns himself a little every five seconds
+**Elixir (60%)**: grey skin, quicker spells; Hell's Rain: rows of orbs swell and turn blue over him, then stream at you. Each casting withers him (4% of his health)<br>**Forced core (25%)**: the blue Infernal Lance: a blue line shows its path and locks half way; two guardians; he burns himself a little every five seconds
 
 ## Spoils
 

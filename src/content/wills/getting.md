@@ -26,7 +26,7 @@ Sylvia's will is never dropped: she gives it, once, to someone she chooses.
 
 ## Given
 
-A will can also be <span class="thing">given</span> by one who chose you. A grown [asura bond](/companions/bond_of_equals) passes you its race's will if you ask it (its ask wheel), once in its life; a dragon bond cannot (the dragons' will is Sylvia's). A [companion](/companions/loyalty) of a kind that carries a will, grown, at full loyalty and level 20, passes you its own (its companion screen), once.
+A will can also be <span class="thing">given</span> by one who chose you. A grown [asura bond](/companions/bond_of_equals) passes you its race's will if you ask it (on its page), once in its life; a dragon bond cannot (the dragons' will is Sylvia's). A [companion](/companions/loyalty) of a kind that carries a will, grown, at full loyalty and level 20, passes you its own (its companion screen), once.
 
 Either binds dormant like any will and makes you a legacy tamer. The giver keeps its life and powers. \[invented\]
 

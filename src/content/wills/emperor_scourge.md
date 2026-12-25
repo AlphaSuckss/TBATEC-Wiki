@@ -26,4 +26,4 @@ The <span class="thing">Emperor Scourge</span>'s will: the eyeless lord of Hollo
 
 Fire hurts you 30% less; Blindness and Darkness cannot touch you; one more broodling answers, and the brood is a fifth stronger. The <span class="thing">blind sense</span> outlines everything living near you through walls. <span class="thing">Slowing Roar</span> (sneak and attack): foes within 8 blocks are slowed (Slowness II, 4 s) and the brood driven on (Strength I, 10 s); +8% Strain.
 
-Black rock plates split by coal-glowing seams, three glowing horns, eyes covered over; embers and smoke rise from the seams.
+A brow plate of black rock, two horns with fire in their cracks, a fan of dark quills, rock on shoulders and forearms; embers and smoke rise from the seams.

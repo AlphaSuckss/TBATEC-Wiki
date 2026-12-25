@@ -10,7 +10,7 @@ icon: "/img/item/minecraft/flowering_azalea_leaves.png"
 
 A living palace grown from silver-barked, gold-leaved trees, up to Y 380.
 
-**Where**: (-224, 976), plaza at Y 222, in the Hamadryad Grove.
+**Where**: (-576, 1648), plaza at Y 80, in the Hamadryad Grove.
 
 The <span class="thing">Palace Tree</span>, some 140 blocks tall, stands on an island in a ring river crossed by seven root bridges. Inside: the Hall of Living Columns and the throne grown from the wood, the Heartwood Stair, burl chambers, the Canopy Court, the Lady's Bower, and galleries out along the limbs.
 

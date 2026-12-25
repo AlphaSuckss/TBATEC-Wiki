@@ -10,7 +10,7 @@ icon: "/img/item/minecraft/feather.png"
 
 The phoenixes' cliff city against a cirque 114 blocks high, with the hunting mountain behind it.
 
-**Where**: (-224, -976), plaza at Y 236, in the Featherwalk Aerie.
+**Where**: (-416, -1552), plaza at Y 260, in the Featherwalk Aerie.
 
 The bastion; the semicircular main platform with its bonfire; the feast hall with crystal-crusted walls; Lord Novis's quarters and the hoard keep; and the Ember Stair, up to the High Balcony 113 blocks over the foot court.
 

@@ -8,4 +8,4 @@ icon: "/img/item/minecraft/moss_block.png"
 
 The <span class="thing">Mist-Door</span>: a carved door 15 blocks wide and 24 high in the roots of the Calling Tree, a moonstone forecourt, the guardian's lodge, and a stream crossed by log bridges. Elven wardens keep it.
 
-**Where**: Elshire's forest and canopy<br>**Rarity**: ~1 per 540 blocks<br>**Height**: on the ground
+**Where**: Elshire's forest and canopy<br>**Rarity**: ~1 per 500 blocks<br>**Height**: on the ground

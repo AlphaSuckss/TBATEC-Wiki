@@ -10,7 +10,7 @@ Now and then a human, elf or dwarf has an asura among their forebears. When you 
 
 Asura and [wraiths](/heritage/wraiths) never are. There are no half-dragons and no djinn-blooded.
 
-**Lore**: the books' half-bloods are few: Chul, half phoenix, and Alacrya's Vritra-blooded. The other bloods and every number here are the mod's own \[invented\].
+**Lore**: the books' half-bloods are few: Chul, half phoenix and half djinn, Sylvie, half dragon and half Vritra, and Alacrya's Vritra-blooded. The other bloods and every number here are the mod's own \[invented\].
 
 ## The Blood
 

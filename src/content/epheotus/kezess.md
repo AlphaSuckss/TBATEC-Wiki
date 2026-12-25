@@ -14,8 +14,6 @@ Lord of Clan Indrath and of Epheotus.
 
 </div></div>
 
-## Kezess Indrath
-
 He stands before the white throne in the great hall of [Castle Indrath](/epheotus/indrath), at (0, 384, -86). Silvery cream hair, amethyst eyes, pearl robes, a golden longsword.
 
 He fights only the [reborn](/relictombs/rebirth) who have woken a [godrune](/relictombs/godrunes). Speak to him to challenge him; anyone else he pushes away unharmed.
@@ -26,7 +24,7 @@ He fights only the [reborn](/relictombs/rebirth) who have woken a [godrune](/rel
 
 ## Aevum (75%)
 
-**Static Void**: the colour drains and a bell rings: time stops round him. Use an aether art (B) or God Step to tear free; stand still and his blades strike when it moves again<br>**Crystallization**: pearl motes close on a spot: step out<br>**The fold**: from here only blows carried by a godrune reach him; others land at 15%
+**Static Void**: the colour drains and a bell rings: time stops round him. Use an aether art (B) to tear free, for God Step finds no path in it; stand still and his blades strike when it moves again<br>**Crystallization**: pearl motes close on a spot: step out<br>**The fold**: from here only blows carried by a godrune reach him; others land at 15%
 
 ## Spatium and After
 

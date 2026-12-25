@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/full_cleave.png"
 
 &#8203;<span class="thing">Dawsid Greysunder's own; hundreds of beasts fell to it</span><br>11.5 damage, 0.9 a second; x3 at a White core.
 
-**How to get it**: Found in armouries and dwarven vaults (the towns and cities and deeper).
+**How to get it**: Dropped by Elder Rahdeas. Found in armouries and dwarven vaults: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow deals 60% more damage to mana beasts.
 
 &#8203;<span class="thing">A belt-handle that unfolds into a halberd</span><br>10.5 damage, 1 a second; x3 at a White core.<br>Reach +1.2.
 
-**How to get it**: Found in armouries and barracks (the towns and cities and deeper).
+**How to get it**: Found in armouries and barracks: the towns and strongholds of Dicathen. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
@@ -40,11 +40,11 @@ Every blow adds lightning for 30% of the hit, arcing for half to the nearest oth
 
 &#8203;<span class="thing">Amber-edged, passed to the best of the style</span><br>10.5 damage, 0.9 a second; x2.5 at a White core.
 
-**How to get it**: Found in academy dormitories and training halls (the towns and cities and deeper).
+**How to get it**: Found in academy dormitories and training halls: Vildorial, Xyrus, Zestier, Battle's End and the Flying Castle.
 
 </div></div>
 
-One of the Clarell family's twin axes, matched but for colour: blades set right above the handle like misshapen swords, etched flats, edges glowing amber. They throw cross-shaped bursts of grit and trails of sparks.
+One of the Clarell family's large battle axes, worn in a pair on the back beside small ones for throwing: broad etched blades, edges glowing amber. They throw cross-shaped bursts of grit and trails of sparks.
 
 Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 15% of the hit as fire.
 
@@ -54,7 +54,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 15
 
 &#8203;<span class="thing">Slender, silver-white, a focus for wind</span><br>7.5 damage, 1.9 a second; x2.5 at a White core.
 
-**How to get it**: Found in Sapin's royal rooms and nobles' chambers (the towns and cities and deeper).
+**How to get it**: Found in Sapin's royal rooms and nobles' chambers: the towns of Dicathen.
 
 </div></div>
 
@@ -68,7 +68,7 @@ Every blow hurls foes back and crushes them for 12.5% of the hit.
 
 &#8203;<span class="thing">Gold-hilted, wrapped in fire</span><br>7.5 damage, 1.9 a second; x2.5 at a White core.
 
-**How to get it**: Found in nobles' chambers and training halls (the towns and cities and deeper).
+**How to get it**: Found in nobles' chambers and training halls: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -82,7 +82,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 20
 
 &#8203;<span class="thing">One of a professor's pair of giant blades</span><br>10.5 damage, 0.9 a second; x2.5 at a White core.<br>Reach +0.8.
 
-**How to get it**: Found in training halls (the towns and cities and deeper).
+**How to get it**: Found in training halls: Vildorial, Xyrus, Zestier, Battle's End and the Flying Castle.
 
 </div></div>
 

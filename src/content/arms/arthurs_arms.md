@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/dawns_ballad.png"
 
 &#8203;<span class="thing">A translucent teal blade an asura forged, and threw away</span><br>12 damage, 1.6 a second; x4 at a White core.
 
-**How to get it**: Found in auction vaults (the towns and cities and deeper); asuran treasuries (the clans of Epheotus and deeper); dragon hoards (Castle Indrath).
+**How to get it**: Now and then a lot at the Helstea Auction House in Xyrus. Found in asuran treasuries, auction vaults and dragon hoards: Xyrus, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow adds 35% of the hit again as pure mana, which armour does not stop.
 
 &#8203;<span class="thing">Pale gold, forged at the Wall for a Lance</span><br>9 damage, 1.6 a second; x3 at a White core.
 
-**How to get it**: Found in forges (the towns and cities and deeper); armouries (dungeons and strongholds and deeper).
+**How to get it**: Found in armouries and forges: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Every blow burns, freezes, shocks and crushes in turn, one per strike, each as a
 
 &#8203;<span class="thing">The longsword's shorter twin</span><br>8 damage, 1.9 a second; x3 at a White core.
 
-**How to get it**: Found in forges (the towns and cities and deeper); armouries (dungeons and strongholds and deeper).
+**How to get it**: Found in armouries and forges: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -84,7 +84,7 @@ Every blow adds 50% of the hit again as aether, which armour, Protection and shi
 
 &#8203;<span class="thing">Flawless white crystal on a ringed silver hilt</span><br>9 damage, 2.2 a second; x3.5 at a White core.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Beside the giant millipede of the Relictombs, the first time you slay it. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -96,12 +96,12 @@ Every blow adds 30% of the hit again as aether, which armour, Protection and shi
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/committee_knife.png" alt="Disciplinary Committee Knife" title="Disciplinary Committee Knife" loading="lazy"><div>
 
-&#8203;<span class="thing">Its sheath glows in its owner's colour</span><br>6.5 damage, 2.2 a second; x2.5 at a White core.
+&#8203;<span class="thing">The sign of the Disciplinary Committee</span><br>6.5 damage, 2.2 a second; x2.5 at a White core.
 
-**How to get it**: Found in academy classrooms and academy dormitories (the towns and cities and deeper).
+**How to get it**: Found in academy classrooms and academy dormitories: Vildorial and Xyrus.
 
 </div></div>
 
-Each member of Xyrus Academy's Disciplinary Committee carries one. Touch the insignia on the sheath and picture another member, and their knife buzzes. Arthur's glowed black.
+Each member of Xyrus Academy's Disciplinary Committee carries one in a dark brown sheath. Touch the gold rune on it and picture another member, and their knife buzzes. Arthur's glowed black.
 
 Every blow marks foes for 4 s (+1 s per core colour): they glow, are weakened (Weakness I, II from an Orange core, III from Silver) and take 10% more from everything you do (+3% per core colour).

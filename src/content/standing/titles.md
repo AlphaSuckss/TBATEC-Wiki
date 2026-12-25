@@ -1,7 +1,7 @@
 ---
 title: "Titles and Ranks"
 description: "The character sheet lists your ranks: the Guild's letter, your Lance code name, your blood's rank if you were raised in Alacrya, your ascender rank."
-order: "5"
+order: "6"
 icon: "/img/item/minecraft/name_tag.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

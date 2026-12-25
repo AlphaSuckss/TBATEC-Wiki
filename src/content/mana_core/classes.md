@@ -18,7 +18,7 @@ The moment a core forms it settles how your body handles mana, an even chance ei
 
 Every spell belongs to a discipline, and each class opens it at a colour. A spell needs the later of that and its own core:
 
-**Pure Mana arts**: Augmenter Black, Conjurer White<br>**Infusions**: Augmenter Orange, Conjurer White. Thunderclap Impulse
+**Pure Mana arts**: Augmenter Black, Conjurer White<br>**Infusions**: Augmenter Red, Conjurer White. Draft Step, Hell Smash, Piston Stamp and more; Thunderclap Impulse needs Yellow
 
 **Waves**: Augmenter Orange, Conjurer Black. Cone, Circle, Wind Gust, Frost Nova, Absolute Zero, Sonic Boom, Steel Spires, Thorn Lash<br>**Barriers**: Augmenter Silver, Conjurer Orange. Dome, Wall, Mirror Ward<br>**Ranged**: Augmenter Silver, Conjurer Black. Everything else<br>**Gifts**: both Black
 
@@ -26,7 +26,7 @@ Every spell belongs to a discipline, and each class opens it at a colour. A spel
 
 Below Silver, an augmenter's elemental spells reach no more than 8 blocks; at Silver, 16; at White, any distance. The Pure Mana arts and gifts aren't held back.
 
-A Black or Red augmenter therefore fights with the Pure Mana arts (and any gift), and works its element into body and blade from Orange.
+A Black augmenter therefore fights with the Pure Mana arts, its element's fist and any gift, and works its element into body and blade from Red.
 
 ## Conjurer
 

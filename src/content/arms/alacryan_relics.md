@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/caeras_pendant.png"
 
 &#8203;<span class="thing">A teardrop of blue crystal written with aether runes</span><br>Use: unseen for a while; hunters lose the trail.
 
-**How to get it**: Found in nobles' chambers and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: The Denoirs' reward for hunting corrupted beasts. Sometimes dropped by Orlaeth. Found in nobles' chambers: the strongholds of Alacrya.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Caera's teardrop blue-crystal pendant with aether runes, which hides her Vritra 
 
 &#8203;<span class="thing">A thin silver cuff that looses orbiting shards</span><br>Use: silver shards orbit you and strike your foes.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: In the Spear Beaks' hoard, in the Relictombs' Frozen Caldera.
 
 </div></div>
 
@@ -40,7 +40,7 @@ A thin silver cuff with glowing lines that resized to fit her forearm, looted fr
 
 &#8203;<span class="thing">A black horn; Vritra blood shows through it</span><br>Use: three-fifths of your mana back (four uses).
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper); armouries and basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Mawar, Melzri, the Wraiths, Cadell, Dragoth, Viessa, Cylrit, Echeron, Lyra Dreide, Jagrette and Bivrae; sometimes by Uto. Found in armouries, basilisk laboratories and crypts: Melzri's bastion, the Scythe's bastion in Sehz-Clar, Viessa's seat, Seris's home in Aedelgard and Taegrin Caelum.
 
 </div></div>
 
@@ -54,7 +54,7 @@ Vritra horns hold their owner's power; drawing on them can leak the owner's memo
 
 &#8203;<span class="thing">Black obsidian-like crystal, fist-sized, brimming with mana</span><br>Use: all your mana back (six uses).
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Uto. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -68,7 +68,7 @@ Seris tore Uto's horns off and gave them to Arthur; their huge store of mana let
 
 &#8203;<span class="thing">A sleek black shard of a Vritra horn</span><br>Use: everything living within 32 blocks shows through walls.
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper).
+**How to get it**: Dropped by Kiros, Orlaeth, Oludari and Exeges. Found in crypts: the Dire Tombs, the Widow's Crypt and Viessa's seat.
 
 </div></div>
 

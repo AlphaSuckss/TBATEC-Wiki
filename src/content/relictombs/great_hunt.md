@@ -1,7 +1,7 @@
 ---
 title: "The Great Hunt"
 description: "After the fourth keystone the young asura challenged Arthur to their clan hunt, a climb without flight."
-order: "22"
+order: "24"
 icon: "/img/item/tbatec/questing_beast_pelt.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

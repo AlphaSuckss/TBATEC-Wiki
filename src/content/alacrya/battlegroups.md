@@ -1,7 +1,7 @@
 ---
 title: "Battlegroups"
 description: "Alacrya's mages fight in teams, each soldier in the role its runes name: Strikers close in, Casters fight at range, Shields cover the Striker, Sentries sense and scout,…"
-order: "14"
+order: "15"
 icon: "/img/item/tbatec/alacryan_striker_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -76,8 +76,6 @@ Patrols walk Alacrya's wilds, never within 96 blocks of a city, at most two near
 
 **Raised in Dicathen**: soldiers at beachheads, the Wall's siege camps and war camps attack on sight. In the wilds a patrol lets you be until its <span class="thing">Sentry</span> feels your core: half again as far as a mage would, or, suppressed (J), within 8 blocks. Its <span class="thing">Reveal</span> strips invisibility, Mirage Walk, a will's Fade and suppression for 6 s, 24 blocks round.
 
-## Friend or Foe
-
 **Raised in Alacrya**: the army is your ally. But cast a rune within 24 blocks of Dicathen's guards or knights, or let one within 8 blocks see the runes on your bare back, and you are <span class="thing">exposed</span>: they hunt you for 60 s.
 
 **In towns** the guards and ascenders let everyone be, until you attack anyone there or, raised in Dicathen, cast a spell. Dicathen's guards and Alacrya's soldiers always fight.
@@ -91,8 +89,6 @@ Patrols walk Alacrya's wilds, never within 96 blocks of a city, at most two near
 Raised in Alacrya, talk to a war camp's <span class="thing">Camp Officer</span> (any soldier there points you to them) for work. **Escort**: walk a supply courier and its pack donkey down the road toward the nearest city to a relay post (green sparkles), up to 140 blocks. The courier waits while you are over 20 blocks away; part way an ambush comes and the courier takes cover until you clear it.
 
 **Defence**: hold the camp against three waves with its soldiers.
-
-## War-Camp Work
 
 Waves and ambushes are corrupted beasts or, as you were raised in Alacrya, a Dicathen raiding party of adventurers and Sapin knights. A boss bar shows how it stands.
 

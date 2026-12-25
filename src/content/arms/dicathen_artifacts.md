@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/adamantine_lance_tag.png"
 
 &#8203;<span class="thing">A tag on a crude chain, six lances in a circle</span><br>Carried or worn: Hero of the Village (proof of a Lance).
 
-**How to get it**: Found in crypts and treasuries (dungeons and strongholds and deeper).
+**How to get it**: Given to a new Lance. Found in crypts and treasuries: the Dire Tombs, the Flying Castle, the Grand Mountains Warrens, the Hearth and the Widow's Crypt.
 
 </div></div>
 
@@ -24,9 +24,9 @@ A small, nearly indestructible adamantine tag on a crude chain, engraved with a 
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/phoenix_wyrm_pendant.png" alt="Phoenix Wyrm Pendant" title="Phoenix Wyrm Pendant" loading="lazy"><div>
 
-&#8203;<span class="thing">A soft pink jewel on a white-gold chain</span><br>Carried or worn: takes a killing blow and carries you home (twice).
+&#8203;<span class="thing">A gold bird with its wings raised round an orange stone, on a gold chain</span><br>Carried or worn: takes a killing blow and carries you home (twice).
 
-**How to get it**: Found in Sapin's royal rooms and artificers' workshops (the towns and cities and deeper).
+**How to get it**: Found in Sapin's royal rooms and artificers' workshops: Etistin, Sapin's keeps, Vildorial and Xyrus. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Gideon made these from phoenix-wyrm cores and scales for the royals; Arthur got 
 
 &#8203;<span class="thing">A small silver oval bearing the Eralith crest</span><br>Use: points to the nearest elven city.
 
-**How to get it**: Found in the elves' royal rooms (the towns and cities and deeper).
+**How to get it**: Given by Virion in his training. Found in the elves' royal rooms: Zestier.
 
 </div></div>
 
@@ -54,7 +54,7 @@ Virion Eralith's small silver compass with the Eralith crest: a guide, and proof
 
 &#8203;<span class="thing">A plain silver band; inside, a pocket of space</span><br>Use: open its three rows of storage.
 
-**How to get it**: Forged: the recipe is on a following page. Found in adventurers' caches, guild vaults and merchants' stores (the towns and cities and deeper).
+**How to get it**: Forged: the recipe is on a following page. Sometimes dropped by Bivrae, Kiros, Oludari and Exeges. Found in adventurers' caches, guild vaults and merchants' stores: the towns and strongholds of Dicathen and the towns and strongholds of Alacrya. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -70,11 +70,11 @@ Arthur's first dimension ring was a plain, dull silver band without a gem, from 
 
 &#8203;<span class="thing">Polished black stone; a deep pocket of space</span><br>Use: open its six rows of storage.
 
-**How to get it**: Found in guild vaults and ruin caches (dungeons and strongholds and deeper); treasuries (the clans of Epheotus and deeper).
+**How to get it**: Sometimes dropped by Orlaeth. Found in ruin caches and treasuries: the strongholds of Dicathen and the strongholds of Alacrya.
 
 </div></div>
 
-The plain polished black-stone dimension ring Alaric gave Arthur in Alacrya.
+The plain polished black-stone dimension ring Alaric got for Arthur in Alacrya, with Arthur's own money.
 
 **Worn**: in a ring slot, where it works as if carried; <kbd title="Use Worn Relic (sneak: choose)">U</kbd> uses it.
 
@@ -84,7 +84,7 @@ The plain polished black-stone dimension ring Alaric gave Arthur in Alacrya.
 
 &#8203;<span class="thing">A black fingerless glove set with three white stones</span><br>Use: one stone's healing (three in all).
 
-**How to get it**: Found in elixir shops and nobles' chambers (the towns and cities and deeper).
+**How to get it**: Found in elixir shops and nobles' chambers: Darv's holds, Etistin, Vildorial, Xyrus and Zestier.
 
 </div></div>
 
@@ -98,7 +98,7 @@ A birthday gift: Reynolds hunted the material and Alice enchanted the stones. Ea
 
 &#8203;<span class="thing">A cape that breaks into a net of lightning-led wire</span><br>Use: wires of lightning hold every foe nearby.
 
-**How to get it**: Found in armouries and treasuries (dungeons and strongholds and deeper).
+**How to get it**: Found in Sapin's royal rooms and treasuries: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -112,7 +112,7 @@ Lance Bairon Wykes's cape, an artifact that breaks apart into a net of metal wir
 
 &#8203;<span class="thing">A steel pyramid with chains engraved down its edges</span><br>Use: golden chains hold every foe nearby.
 
-**How to get it**: Found in guild vaults and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Found in treasuries: the Granbehl estate, Melzri's bastion, the Scythe's bastion in Sehz-Clar, Viessa's seat and Taegrin Caelum.
 
 </div></div>
 

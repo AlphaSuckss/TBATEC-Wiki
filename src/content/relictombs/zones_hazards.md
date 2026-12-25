@@ -14,24 +14,28 @@ Some zones fight you with the place itself.
 
 ## The Two-way Jungle
 
-**The Two-way Jungle**: a cavern with a jungle on its floor and another hanging from its ceiling. Under the canopy you fall slowly and jump high. Aether fruit hang from the vines (use one to pick it): sweet with aether, but it hurts going in. Fly-trap lures wait under the bait fruit and two-tailed monkeys climb about. The door is on a ledge up by the ceiling.
+**The Two-way Jungle**: white trees with glowing violet leaves, rooted in the floor and in the ceiling of a vast hot cavern, thick vines between them, globes of water in the air. You fall slowly here and jump high. Aether fruit hang from the vines (use one to pick it): sweet with aether, but it hurts going in. Fly-trap lures wait under the bait fruit and two-tailed monkeys climb about. The door is on a ledge high in the far wall: climb the vines between the two old trees, or the one that hangs from the ledge.
 
 ## The Meadow and Chasm
 
-**The Meadow and Chasm**: blue grass and white flowers, and shrews that burrow up in hordes. The gate is across a chasm of lava, where broken rune-chains hang.
+**The Meadow and Chasm**: blue grass, white flowers, and hordes of shrews out of large holes. The gate is across a chasm of lava.
 
-Kill thirty and the chains draw taut for 40 seconds, and up to 10 more while someone is still on them. God Step crosses on its own, and Aroa's Requiem on a chain's anchor mends it for good.
+Thirty shrews beaten draw the chains taut for 40 seconds, 10 more while someone is on them. A horde runs on after prey beyond the edge: every shrew that falls counts. God Step crosses too, and Aroa's Requiem on an anchor mends a chain for good.
 
 ## The Frozen Caldera
 
-**The Frozen Caldera**: a blizzard in a crater, and a dome round a broken arch. Away from a fire and outside the dome the cold hurts and slows you. The arch's four pieces are held by the <span class="thing">Shadow Claws</span> (their champion is Three Steps), the <span class="thing">Four Fists</span> (their chieftain), a ghost bear's den, and the frozen lake. Win all four and the arch stands again; read its mural, and Aroa's Requiem mends it with only two.
+**The Frozen Caldera**: a crater of snow where hailstorms and clear spells take turns, and a dome round a broken arch. In a storm, away from a fire or a roof, the cold and the hail hurt.
+
+Five pieces are missing from the arch. Four peoples and the storm itself hold them; none of the peoples attacks unless wronged, and a bow makes peace. The <span class="thing">Four Fists'</span> chieftain wants a duel. The <span class="thing">Shadow Claws</span> welcome whoever brings a slain Spear Beak and bows (one lies by their village); then Three Steps teaches: walk her stones blind, in order. The <span class="thing">Spear Beaks'</span> elder talks, for a price; their hoard lies in the gorge behind their height. In a storm, whirls of snow hunt west of the dome: drain them (sneak close), burst them with aether, or cut them apart. With four pieces won, go to the dome: a <span class="thing">ghost bear</span> brings the last, if you left its kin alone.
+
+With all five in the dome the arch mends itself; Aroa's Requiem does it at once, if you have read the carvings.
 
 ## The Red-vein Maze
 
-**The Red-vein Maze**: tunnels lit by veins of red rock, held by a gang of rogue ascenders, with shadow claws that step out of the dark to hunt. A shrine in it opens only to asuran blood: hold Sylvia's will, offer a Vritra horn, or carry Sylvia's feather. Its statue gives a piece of djinn relic armour, one for each of your first four visits. The far portal leads to the second ruin for anyone who has not been.
+**The Red-vein Maze**: tunnels lit by veins of red rock, held by a gang of rogue ascenders, with serpentine ghouls that creep out of side holes to hunt. Off the gang's cave a bare wall draws aside, for asuran blood alone: the reborn. Behind it armoured robes stand in a golden beam and give a piece of djinn relic armour, one for each of your first four visits. The far portal leads on to the second ruin, for the reborn.
 
 ## Dark and Water
 
-**The Lightless Vault**: perfect dark. Placed light crumbles and night vision fails; only drifting motes glow. Shadow sentinels sink into the floor and rise behind you. Find the three lamp plates in their alcoves and stand on each.
+**The Lightless Vault**: perfect dark. Placed light crumbles and night vision fails; only drifting motes glow. Find the three lamp plates in their alcoves and stand on each.
 
 **The Flooding Cistern**: a tall round well whose water rises a level every 15 seconds. Each of its three valves is locked by a rune plate near it: step on the plate, turn the valve. When all three are open the water drains; the way out is at the top.

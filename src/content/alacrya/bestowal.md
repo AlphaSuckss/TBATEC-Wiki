@@ -26,7 +26,13 @@ Two hooded assistants in grey stand beside him. A new Striker or Sentry is taken
 
 **Unadorned**: sometimes nothing takes. Half of what you offered comes back, and you may kneel again another day; Alacryan children try year after year.
 
-Once each in-game day. Your first bestowal is free and begins the moment you reach Maerin; it never leaves you unadorned.
+Once the gem glows, its answer stands. Once each in-game day. Your first bestowal is free and begins the moment you reach Maerin; it never leaves you unadorned, and while your core is still too small to feed a crest it gives a mark.
+
+## One of Two
+
+The gem shows **two runes** of one tier. Take one and it burns into your spine; the other fades. Look at both in peace: close the page, walk away, even die, and the choice waits for you, shown again by any officiant, on your Spine and when you come back to the world.
+
+Only one rune left to give, and there is no choice.
 
 ## Offerings
 
@@ -34,7 +40,7 @@ Talk to the officiant (or use the dais stone) to open the rite. Pay in gold from
 
 ## Odds
 
-Inside its tier the rune is drawn by weight: three times as likely in your own elements and deviant arts, half again for unaspected runes, never one you already bear. The blood that keeps a dais lowers its price: Fairweather at Maerin, Vale at Stormcove, 10% when they trust you and 25% when allied.
+Inside its tier the rune is drawn by weight: three times as likely in your own elements and deviant arts, half again for unaspected runes, never one you already bear. Eight times in ten it is a rune of your own class. The blood that keeps a dais lowers its price: Fairweather at Maerin, Vale at Stormcove, 10% when they trust you and 25% when allied.
 
 ## Sacrifice
 
@@ -48,8 +54,28 @@ A **deepening** raises a rune one tier along its line: a mark becomes a crest, a
 
 Deepenings come from the bloods (Allied with Granbehl one, with a Highblood two), from beating a Retainer, and from each dais's trial: Maerin's officiant sends you to clear a corrupted den in Etril's fields; Stormcove's to win three bouts in Maerin's colosseum.
 
+## One Rune in Vildorial
+
+In [Vildorial](/sites/vildorial), late in the war, Gideon and Emily give a few of Dicathen's people a rune, with a captured staff and the book of runes. Ask Gideon in his laboratory in the Earthborn Institute, then go down to the chamber below.
+
+**You get one, and never a second.** He asks a **silver core** and that Darv counts you a friend. The gem shows two runes, marks or (3 in 10) crests; take one.
+
+The rune joins your spells and your core clears a little. It cannot be changed or deepened, and it stays your only one through death and a change of side. Asuras and the reborn get none. <code>\[the runes in Vildorial are the book's; the core, the friendship, the odds and the limit are ours\]</code>
+
 ## Bouts
 
-The rite is for the Alacryan-born. Dicathen's mages shape their own spells, and the officiant turns them away politely.
+Officiants give runes to the Alacryan-born only. Dicathen's mages shape their own spells, and are turned away politely.
 
 **Bouts**: stand on the sand of Maerin's colosseum with a bout to fight and an Etril Striker walks out (its rank follows your core). Neither of you dies: whoever is brought too low yields. Three minutes, or leaving the sand, ends it with no winner.
+
+## The exhibition
+
+Once in thirty days the pupils of **Maerin**, **Ludro**, **Cessir** and **Deura** meet in Maerin's colosseum. A notice goes round the day before. Come there between seven and five and it begins; the steward stands at the east gate.
+
+**Shooting**: twelve targets turn their faces one by one, six from the line, six on the run from one red cloth to the next.
+
+**Guarding**: keep twelve blunted missiles off two dummies.
+
+**Duels**: two and two, then the winners. Each has a shield, and whoever's breaks first loses. No one is hurt.
+
+When a contest is called you may enter in a pupil's place, or only watch. There is gold for the first three. A duel won is a bout won, for Stormcove's trial and for the bloods.

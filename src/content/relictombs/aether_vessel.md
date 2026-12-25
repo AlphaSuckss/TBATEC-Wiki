@@ -1,7 +1,7 @@
 ---
 title: "The Broken Core"
 description: "Arthur's broken core could not draw in mana at all."
-order: "16"
+order: "18"
 icon: "/img/item/tbatec/aether_crystal.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -26,4 +26,4 @@ The broken core is your <span class="thing">aether vessel</span>: aether is your
 
 Aether crystals give 30, motes 6, aether fruit 40 (it hurts going in). A creature of the Relictombs gives up its aether when you slay it: 4 for each class from E.
 
-**The egg** drinks 1 aether a second from your core while it holds more than 40%, and you can pour more in by hand; 6,000 wakes it, and your bond returns, older.
+**The egg** drinks 1 aether a second from your core while it holds more than 40%, and you can pour more in by hand; 3,000 wakes it, and your bond returns, older.

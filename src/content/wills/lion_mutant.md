@@ -1,16 +1,16 @@
 ---
-title: "Lion Mutant"
-description: "The Lion Mutant's will: an S-class beast the Alacryans made a mutant, a lion's head on a grey-scaled body with unnaturally black horns, lord of the orcs and gnolls of the Grand…"
+title: "Black-horned Mutant"
+description: "The Black-horned Mutant's will: an S-class beast the Alacryans made a mutant, a lion's head with black horns on a grey-scaled body, lord of the orcs and gnolls of the Grand…"
 order: "16"
 icon: "/img/item/tbatec/lion_mutant_will.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-## Lion Mutant
+## Black-horned Mutant
 
-<div class="spotlight"><img class="icon big" src="/img/item/tbatec/lion_mutant_will.png" alt="Lion Mutant's Will" title="Lion Mutant's Will" loading="lazy"><div>
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/lion_mutant_will.png" alt="Black-horned Mutant's Will" title="Black-horned Mutant's Will" loading="lazy"><div>
 
-The <span class="thing">Lion Mutant</span>'s will: an S-class beast the Alacryans made a mutant, a lion's head on a grey-scaled body with unnaturally black horns, lord of the orcs and gnolls of the Grand Mountains dungeon. Its large core glows orange-red. One in three carries its will.
+The <span class="thing">Black-horned Mutant</span>'s will: an S-class beast the Alacryans made a mutant, a lion's head with black horns on a grey-scaled body, lord of the orcs and gnolls of the Grand Mountains dungeon. Its large core glows orange-red. One in three carries its will.
 
 </div></div>
 
@@ -30,4 +30,4 @@ Every 6 s, the wild orcs and gnolls in the radius that you have not struck in th
 
 &#8203;<span class="thing">Slam</span>: sneak while falling 2 blocks or more and you drop like a stone; landing, you strike and slow (Slowness I, 3 s) everything round you, and the fall does not hurt you. It rests 6 s; +8% Strain. The orcs and gnolls you command fight with Strength II.
 
-Grey scales on arms and neck, a great tawny mane, two black horns with a red sheen and red-glinting eyes; black smoke and red sparks drift off you.
+Grey scales on the forearms, a great dark mane, two black horns with a violet sheen and two pairs of violet eyes; black smoke and red sparks drift off you.

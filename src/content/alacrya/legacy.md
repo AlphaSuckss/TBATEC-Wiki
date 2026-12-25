@@ -1,7 +1,7 @@
 ---
 title: "The Legacy"
 description: "Cecilia, the Legacy, brought back by Agrona in Tessia Eralith's body: Tessia's face and hair with runes of warm light over the skin."
-order: "23"
+order: "24"
 icon: "/img/item/tbatec/cecilias_battle_robes_chestplate.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -10,11 +10,9 @@ icon: "/img/item/tbatec/cecilias_battle_robes_chestplate.png"
 
 &#8203;<span class="thing">Cecilia</span>, the Legacy, brought back by Agrona in <span class="thing">Tessia Eralith</span>'s body: Tessia's face and hair with runes of warm light over the skin. She commands every element, flies, pulls mana out of the air and out of a mage's core and sets it hard. She keeps a chamber in the spire of Taegrin Caelum.
 
-## Cecilia
-
 <div class="portrait-row"><img class="portrait" src="/img/entity/legacy_cecilia.png" alt="Cecilia" loading="lazy"><div>
 
-Tessia's body in emerald battle robes, runes glowing on her arms.
+Tessia's body in robes of emerald leaves, runes glowing on her skin.
 
 </div></div>
 

@@ -1,7 +1,7 @@
 ---
 title: "Discoveries"
 description: "The codex fills in as you go. A beast's pages in the Mana Beasts chapter and a character's portrait open once you discover them: kill or tame one, talk to one, or see one close…"
-order: "7"
+order: "8"
 icon: "/img/item/minecraft/knowledge_book.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

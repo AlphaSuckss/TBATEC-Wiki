@@ -1,6 +1,6 @@
 ---
 title: "Cloaks, Coats and Masks"
-description: "Midnight blue, hooded, shrinks to fit Nightmare-Fox Coat."
+description: "Midnight blue, hooded, turns attention away Nightmare-Fox Coat."
 order: "17"
 icon: "/img/item/tbatec/nightmare_fox_coat_chestplate.png"
 ---
@@ -10,15 +10,15 @@ icon: "/img/item/tbatec/nightmare_fox_coat_chestplate.png"
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/nightmare_fox_coat_chestplate.png" alt="Nightmare-Fox Coat" title="Nightmare-Fox Coat" loading="lazy"><div>
 
-&#8203;<span class="thing">Midnight blue, hooded, shrinks to fit</span><br>Nightmare-Fox Coat.
+&#8203;<span class="thing">Midnight blue, hooded, turns attention away</span><br>Nightmare-Fox Coat.
 
-**How to get it**: Forged: the recipe is on a following page.
+**How to get it**: Forged: the recipe is on a following page. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
-A simple midnight-blue hooded coat, mid-thigh length, that shrinks to fit its wearer exactly. Vincent Helstea left it for Arthur with Note's mask.
+A simple midnight-blue hooded coat, mid-thigh length, that shrinks to fit its wearer exactly and turns attention away. Vincent Helstea left it for Arthur with Note's mask.
 
-**Worn**: Sneak to fade from sight.
+**Worn**: Sneak to fade from sight. Strike, or be struck, and you are seen for 4 seconds.
 
 Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at White.
 
@@ -30,7 +30,7 @@ Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at Whit
 
 &#8203;<span class="thing">Muted teal, fur-lined, warm against any cold</span><br>Teal Fur Cloak.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Beside the giant millipede of the Relictombs, the first time you slay it. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -46,13 +46,13 @@ Unbreakable. 1 toughness a piece, growing with your core to +4.5 more at White.
 
 &#8203;<span class="thing">Hood up, and watchers' eyes slide off your face</span><br>White Concealment Cloak.
 
-**How to get it**: Found in guild vaults (the towns and cities and deeper); ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Found in guild vaults and ruin caches: the towns and strongholds of Dicathen and the towns of Alacrya. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
 A brilliant white cloak with a fur-lined hood, subtle silver trim and faint white-on-white runes on the hood; with the hood up, onlookers' eyes slide off the wearer's face. A gift to Arthur from Kayden of Blood Aphelion.
 
-**Worn**: Sneak to fade from sight.
+**Worn**: Sneak to fade from sight. Strike, or be struck, and you are seen for 4 seconds.
 
 Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at White.
 
@@ -62,7 +62,7 @@ Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at Whit
 
 &#8203;<span class="thing">Plain black over glittering scale</span><br>Sylvie's Scale Cloak.
 
-**How to get it**: Found in dragon hoards (dungeons and strongholds and deeper); dragons' homes (the clans of Epheotus and deeper).
+**How to get it**: Found in dragon hoards and dragons' homes: Sylvia's Cave, Everburn, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -78,13 +78,13 @@ Unbreakable. 2 toughness a piece, growing with your core to +10 more at White.
 
 &#8203;<span class="thing">A white fox-eyed mask with a blue streak</span><br>Note's Mask.
 
-**How to get it**: Found in auction vaults and merchants' stores (the towns and cities and deeper).
+**How to get it**: Found in auction vaults and merchants' stores: the towns of Dicathen. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
 Pure white and full-face, with sharp eye slits curving up like a fox's, no nose or mouth, and one blue streak down the left side through the left eye slit. It deepens the voice, stays on with no strap and draws attention away. Arthur wore it as the adventurer Note.
 
-**Worn**: Sneak to fade from sight.
+**Worn**: Sneak to fade from sight. Strike, or be struck, and you are seen for 4 seconds.
 
 Unbreakable. 0 toughness a piece, growing with your core to +3 more at White.
 
@@ -92,13 +92,13 @@ Unbreakable. 0 toughness a piece, growing with your core to +3 more at White.
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/draneeves_mask_helmet.png" alt="Draneeve's Mask" title="Draneeve's Mask" loading="lazy"><div>
 
-&#8203;<span class="thing">Plain white with a jagged red smile</span><br>Draneeve's Mask.
+&#8203;<span class="thing">Plain white with a crude black smile</span><br>Draneeve's Mask.
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper).
+**How to get it**: Dropped by Draneeve. Found in crypts: Viessa's seat.
 
 </div></div>
 
-Draneeve's plain white mask with two eye slits and a crude, jagged blood-red smile; it makes his voice grating.
+Draneeve's plain white mask with two holes for the eyes and a crude, jagged black smile; it makes his voice grating.
 
 **Worn**: Night Vision.
 
@@ -110,7 +110,7 @@ Unbreakable. 0 toughness a piece, growing with your core to +3 more at White.
 
 &#8203;<span class="thing">A painted ceramic doll's face</span><br>Ceramic Doll Mask.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -126,7 +126,7 @@ Unbreakable. 0 toughness a piece, growing with your core to +3 more at White.
 
 &#8203;<span class="thing">Black, whole-head, his chipped horns through</span><br>Uto's Mask.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Uto. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 

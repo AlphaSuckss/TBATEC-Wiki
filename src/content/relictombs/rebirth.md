@@ -1,7 +1,7 @@
 ---
 title: "The Rebirth"
 description: "In the books, at the fall of Dicathen, Arthur pushed his mana, the aether in him and Sylvia's will past every limit, and his body began to tear itself apart."
-order: "15"
+order: "17"
 icon: "/img/item/minecraft/totem_of_undying.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -12,7 +12,7 @@ In the books, at the fall of Dicathen, Arthur pushed his mana, the aether in him
 
 ## The Way In
 
-**Who**: a <span class="thing">White core</span> with a living asura bond (a child asura befriended as an equal).
+**Who**: a <span class="thing">White core</span> with a living <span class="thing">dragon</span> for a bond (a dragon child befriended as an equal; a server can let any asura's child do).
 
 **When**: your own mana kills you: the damage of a backlash or of an overfill (pushing the dragon will too far can do it).
 
@@ -28,7 +28,7 @@ You have a minute. Nothing can harm or move you while you choose; leave the game
 
 ## The Only Way
 
-This is the only way onto the aether path. A vessel woven round a White core in an earlier 1.27.0 build has gone quiet with its godrunes; it wakes if that player is reborn.
+This is the only way onto the aether path. In an older world, a vessel woven round a White core has gone quiet with its godrunes; it wakes if that player is reborn.
 
 ## One a World
 

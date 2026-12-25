@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/indrath_aether_orb.png"
 
 &#8203;<span class="thing">A palm-sized sphere where time runs twelve times faster</span><br>Use: refine your core by a fifth of a stage (rests a day after).
 
-**How to get it**: Found in Kezess's sanctuary and asuran treasuries (Castle Indrath).
+**How to get it**: Found in Kezess's sanctuary and asuran treasuries: Castle Indrath.
 
 </div></div>
 
@@ -24,7 +24,7 @@ Held by Clan Indrath since the clan's beginning: it splits soul from body into a
 
 &#8203;<span class="thing">A silver bell far louder than its size</span><br>Use: everything living within 16 blocks shows through walls.
 
-**How to get it**: Found in dragons' homes (the clans of Epheotus and deeper).
+**How to get it**: Found in dragons' homes: Everburn, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -38,7 +38,7 @@ A fist-sized silver bell that rings far louder than its size at the slightest mo
 
 &#8203;<span class="thing">A clear marble flecked with every colour</span><br>Use (spent): refine your core by a third of a stage.
 
-**How to get it**: Found in auction vaults and market stalls (the towns and cities and deeper).
+**How to get it**: Found in auction vaults and market stalls: the towns of Dicathen. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
@@ -50,7 +50,7 @@ A haggard old peddler took one of Arthur's silver coins and tossed him this clea
 
 &#8203;<span class="thing">A marble with gold flakes inside</span><br>Use (spent): healed whole, ailments gone, long absorption.
 
-**How to get it**: Found in asuran treasuries and dragons' homes (the clans of Epheotus and deeper).
+**How to get it**: Found in asuran treasuries and dragons' homes: Everburn, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -74,7 +74,7 @@ Lord Veruhn of Clan Eccleiah gave Arthur three of these marble-sized, bright blu
 
 &#8203;<span class="thing">An elaborate ring of asuran make</span><br>Use (spent): refine your core by most of a stage.
 
-**How to get it**: Found in treasuries (dungeons and strongholds and deeper); the Indrath council chamber (Castle Indrath).
+**How to get it**: Found in the Indrath council chamber and treasuries: the strongholds of Dicathen and the strongholds of Epheotus.
 
 </div></div>
 
@@ -86,7 +86,7 @@ Kezess, through Windsom, gave each royal house two artifacts that raise their be
 
 &#8203;<span class="thing">A black oval coin, densely engraved, glimmering</span><br>Bonded to a Silver core: a White core at once, and the limiter. Worn unbonded (charm slot): White's mana and flight.
 
-**How to get it**: Found in the elves' royal rooms (dungeons and strongholds and deeper).
+**How to get it**: Given to a new Lance of Sapin or Elenoir.
 
 </div></div>
 
@@ -126,7 +126,7 @@ One of the new artifacts the asura sent Virion, made without the limiter Kezess 
 
 &#8203;<span class="thing">A red leather handle ringed in gold, a lavender crystal</span><br>Use (spent): refine your core by a whole stage, and wear its chains for ten minutes.
 
-**How to get it**: Found in the elves' royal rooms (dungeons and strongholds and deeper); the Indrath council chamber (Castle Indrath).
+**How to get it**: Found in the Indrath council chamber: Castle Indrath.
 
 </div></div>
 
@@ -138,7 +138,7 @@ Rods about two and a half feet long in black boxes bound with glowing silver, se
 
 &#8203;<span class="thing">A silver handle and a blue sapphire</span><br>Use (spent): refine your core by a whole stage, and wear its chains for ten minutes.
 
-**How to get it**: Found in Sapin's royal rooms (dungeons and strongholds and deeper); the Indrath council chamber (Castle Indrath).
+**How to get it**: Found in the Indrath council chamber: Castle Indrath.
 
 </div></div>
 
@@ -150,7 +150,7 @@ Rods about two and a half feet long in black boxes bound with glowing silver, se
 
 &#8203;<span class="thing">Pure gold, obsidian rings, a ruby gem</span><br>Use (spent): refine your core by a whole stage, and wear its chains for ten minutes.
 
-**How to get it**: Found in dwarven vaults (dungeons and strongholds and deeper); the Indrath council chamber (Castle Indrath).
+**How to get it**: Sometimes dropped by Elder Rahdeas. Found in the Indrath council chamber: Castle Indrath.
 
 </div></div>
 
@@ -162,7 +162,7 @@ Rods about two and a half feet long in black boxes bound with glowing silver, se
 
 &#8203;<span class="thing">A plain cuff of dull metal that hides an asura</span><br>Use: unseen for a while; hunters lose the trail.
 
-**How to get it**: Found in phoenix roosts (dungeons and strongholds and deeper).
+**How to get it**: Found in phoenix roosts: the Hearth and Featherwalk Aerie.
 
 </div></div>
 
@@ -176,7 +176,7 @@ A plain dull-metal wrist cuff Wren Kain made for Chul; it hides his mana so he p
 
 &#8203;<span class="thing">A small box of dark, rich earth</span><br>Use on a block (spent): everything around it grows.
 
-**How to get it**: Found in asuran treasuries and shrine offerings (the clans of Epheotus and deeper).
+**How to get it**: Found in asuran treasuries and shrine offerings: the strongholds of Epheotus.
 
 </div></div>
 

@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/skeleton_skull.png"
 
 Arthur and Jasmine's dungeon in the Glades.
 
-**Where**: the Beast Glades and its Depths<br>**Rarity**: ~1 per 1,540 blocks<br>**Height**: on the ground, the tombs below
+**Where**: the Beast Glades and its Depths<br>**Rarity**: ~1 per 940 blocks<br>**Height**: on the ground, the tombs below
 
 ## The Descent
 

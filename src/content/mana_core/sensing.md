@@ -28,7 +28,7 @@ Everyone within 48 blocks is told when a power flares near them, and on which si
 
 ## At a Glance
 
-A small closed eye on your mana orb shows you are suppressed; it opens, amber, while a spell gives you away. The character screen says how far you are felt.
+A small closed eye by your mana shows you are suppressed; it opens, amber, while a spell gives you away. The character screen says how far you are felt.
 
 [Mirage Walk](/spellcraft/pure_mana) is the full vanish: no one can pick you out beyond a couple of blocks.
 

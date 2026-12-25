@@ -29,3 +29,9 @@ A reveal shows what you got, with a line for how rare your elements are: single,
 &#8203;<span class="thing">Deviant arts</span> are not rolled: they awaken later, through practice. See [Deviant Arts](/spellcraft/deviant_arts).
 
 To start again, see [Rebirth](/heritage/rebirth).
+
+## Your Look
+
+Last comes your <span class="thing">look</span>: eyes, skin, hair, beard, marks, jewellery, and what your people have, such as horns. It changes nothing but how you are seen.
+
+Change it at any time: open your character (<kbd title="Character Screen">I</kbd>) and press **Look**. Three looks can be kept, for every world.

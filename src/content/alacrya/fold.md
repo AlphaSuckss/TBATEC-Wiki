@@ -1,7 +1,7 @@
 ---
 title: "The Fold"
 description: "Once Khaernos is unmasked, the next time you walk in Taegrin Caelum Ji-ae drops you into a fold of space under it: a black room whose four ways run on and on and bring you back…"
-order: "28"
+order: "29"
 icon: "/img/item/tbatec/fold_key.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

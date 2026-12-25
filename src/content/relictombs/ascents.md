@@ -14,9 +14,11 @@ An <span class="thing">ascent</span> is a chain of zones drawn for your party wh
 
 ## The Draw
 
-No two ascents are alike. Some zones lead on to others: the platform zone's top portal opens on a convergence, and the titan's field leads to the djinn's first ruin for anyone who has not yet been. An ascent meets one guardian at most (two at depth 4 and 5).
+No two ascents are alike. Some zones lead on to others: the platform zone's top portal opens on a convergence, and the titan's field leads the reborn to the djinn's first ruin, once. An ascent meets one guardian at most (two at depth 4 and 5).
 
-The zones <span class="thing">scale to the party</span>: every extra member gives the creatures 35% more health and the waves a fifth more creatures.
+The zones <span class="thing">scale to the party</span>: every extra member gives the creatures 35% more health and the waves a fifth more creatures. A <span class="thing">White core</span> in the party is answered: 40% more of both.
+
+A zone every one of you walked in your last six comes up only a quarter as often.
 
 ## Simulets
 
@@ -32,7 +34,7 @@ Members cross one by one. When the first has gone, the others' simulets pull the
 
 ## Sanctuaries
 
-&#8203;<span class="thing">Sanctuaries</span> are round rest halls with white pillars and a pool, often stained with old blood. Nothing spawns there, nothing can be built there, and the pool gives back aether quickly.
+&#8203;<span class="thing">Sanctuaries</span> are round rest halls with white pillars, warm sconces with runes between them, and a round marble fountain whose clear water fills a bottle. In some old blood has dried along the walls. Nothing spawns there, nothing can be built there, and the fountain gives back aether quickly.
 
 Each has two doors: one on into the ascent, and a <span class="thing">descension door</span> that takes you out with what you carry. Each member chooses for themselves.
 
@@ -54,4 +56,4 @@ Leaving through an exit or a descension door brings you to the Descension Chambe
 
 ## The Rules
 
-**Inside the tombs**<br>**Stone**: the djinn's stone and puzzles can't be broken; other blocks break, but drop nothing<br>**Building**: placed blocks crumble after 10 s; nothing holds in a sanctuary or on the levels<br>**Not allowed**: buckets, TNT, chests and other containers, ender chests, terrain-breaking spells<br>**Moving**: pearls and blinks stay inside the zone; some zones won't let you fly<br>**Falling**: a fall into the void throws you back, hurt<br>**Friends**: your party can't hurt each other
+**Inside the tombs**<br>**Breaking**: nothing is mined in a zone; only webs, snow and fire give way<br>**Building**: nothing is built, in a zone, a sanctuary or on the levels (a server can allow it in zones: blocks then crumble after 10 s)<br>**Not allowed**: buckets, TNT, chests and other containers, ender chests, terrain-breaking spells<br>**Moving**: home commands and waystones don't answer; some zones allow no flight, pearls or blinks and say so as you enter (God Step always does)<br>**Falling**: a fall into the void throws you back, hurt<br>**Friends**: your party can't hurt each other

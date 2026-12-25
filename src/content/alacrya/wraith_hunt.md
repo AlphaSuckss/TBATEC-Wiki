@@ -1,7 +1,7 @@
 ---
 title: "The Wraith Hunt"
 description: "Agrona's Wraiths kill asura. Grow strong enough and he sends a squad after you: a captain and four Wraiths."
-order: "25"
+order: "26"
 icon: "/img/item/tbatec/wraith_hunter_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

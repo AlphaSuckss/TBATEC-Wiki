@@ -10,6 +10,8 @@ A vast campus at one end of Xyrus. Through the gatehouse (with the Academy gate)
 
 The main building has twin towers, an auditorium for a thousand, the Grand Ballroom and the academy vault, with the bell tower and the dorms round it.
 
+[Tessia Eralith](/mentors/book_people), president of the Student Council, walks its paths by day.
+
 ## Library and Stadium
 
 The <span class="thing">Grand Library</span>: three gallery tiers round an open reading circle under a ribbed copper dome, with an [Aetherial War Table](/items/curiosities) at its heart.

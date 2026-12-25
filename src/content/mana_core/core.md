@@ -12,7 +12,7 @@ Without a core there is no mana, no regeneration and no spellcraft.
 
 ## Mana
 
-Your mana shows in the orb at the bottom-left of the screen. It refills by itself each second, faster with every rank: in full standing still or holding a sustained art such as Iron Skin, at 0.6x on the move, and not at all while you channel, while a conjurer gathers, or while you fly. [Mana Rotation](/mana_core/rotation) lifts the first two limits, [meditation](/mana_core/meditation) triples the rate, and [suppressing](/mana_core/sensing) your signature halves it.
+Your mana shows as a bar over your spells, in the colour of your core (see [The HUD](/first_steps/hud)). It refills by itself each second, faster with every rank: in full standing still or holding a sustained art such as Iron Skin, at 0.6x on the move, and not at all while you channel, while a conjurer gathers, or while you fly. [Mana Rotation](/mana_core/rotation) lifts the first two limits, [meditation](/mana_core/meditation) triples the rate, and [suppressing](/mana_core/sensing) your signature halves it.
 
 Spend it all, or too much at once, and your core [backlashes](/mana_core/backlash).
 

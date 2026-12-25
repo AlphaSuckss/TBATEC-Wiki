@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/wraith_ice_blade.png"
 
 &#8203;<span class="thing">Black ice from the shadow</span><br>10.5 damage, 1.6 a second; x3.5 at a White core.
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Found in basilisk laboratories and crypts: Viessa's seat, Seris's home in Aedelgard and Taegrin Caelum.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow brings Slowness II (one more at an Orange or Yellow core, two more at
 
 &#8203;<span class="thing">Long, curved and black</span><br>12 damage, 1 a second; x3.5 at a White core.<br>Reach +1.2.
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Sometimes dropped by the Wraiths. Found in basilisk laboratories and crypts: Viessa's seat, Seris's home in Aedelgard and Taegrin Caelum.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Every blow withers: Wither I (one more at an Orange core, two more at Yellow or 
 
 &#8203;<span class="thing">A bolt of black lightning made solid</span><br>11 damage, 1.2 a second; x3.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in armouries and basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Sometimes dropped by the Wraiths. Found in armouries and basilisk laboratories: Melzri's bastion, the Scythe's bastion in Sehz-Clar, Viessa's seat, Seris's home in Aedelgard and Taegrin Caelum.
 
 </div></div>
 

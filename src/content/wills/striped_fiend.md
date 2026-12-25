@@ -24,4 +24,4 @@ A <span class="thing">Striped Fiend</span>'s will: a humanoid feline twice a man
 
 ## The Look
 
-Tawny fur with black stripes on arms, face and neck, feline ears, a long striped tail, claws and amber slit eyes; wind streams off your claws, and puffs of cloud mark each step.
+Black stripes on cheeks and arms like marks on your own skin, tawny forearms, long fangs, a tiger's ears, claws and striped tail, amber eyes; wind streams off your claws, and puffs of cloud mark each step.

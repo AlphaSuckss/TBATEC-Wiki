@@ -10,7 +10,7 @@ icon: "/img/item/tbatec/silver_panther_will.png"
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/silver_panther_will.png" alt="Silver Panther's Will" title="Silver Panther's Will" loading="lazy"><div>
 
-A <span class="thing">Silver Panther</span>'s will. In the books it is an asuran beast of Epheotus, quick (a raptor squirrel is said to be faster still), and its core was one of the trophies of Windsom's test. Here it is a lone grey cat with a silver sheen whose intuition reads a blow before it lands.
+A <span class="thing">Silver Panther</span>'s will. In the books it is an asuran beast of Epheotus, quick (a raptor squirrel is said to be faster still), and its core was one of the trophies of Windsom's test. Here it is a lone white cat, silver in the shade, whose intuition reads a blow before it lands.
 
 </div></div>
 
@@ -32,4 +32,4 @@ The intuition, the pounce and every number are **invented**.
 
 You read 10 points more often and rest half as long. <span class="thing">Silver Pounce</span> (sneak and attack): you leap at the creature in your sights, strike it as you land and bear it down (Slowness III, 1.5 s); +8% Strain.
 
-Grey fur with a silver sheen down the back and shoulders, pale blue eyes, small round ears and a long grey tail; a silver glint runs along your back, and a blur follows you when you run.
+Long pale fur at temples, throat, shoulders and back, furred forearms with slim claws, small ears, yellow-green eyes and a full white tail; a silver glint runs along your back, and a blur follows you when you run.

@@ -1,12 +1,12 @@
 ---
 title: "Roles"
-description: "Every rune names a role. In the books the bestowed rune decides it; in the mod your role is whatever most of your runes are, a tie going to the role holding the higher tier, then…"
+description: "Every rune names a role, and the first one you are given says what you are, for good."
 order: "4"
 icon: "/img/item/minecraft/iron_sword.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-Every rune names a role. In the books the bestowed rune decides it; in the mod your role is whatever most of your runes are, a tie going to the role holding the higher tier, then to the newest. One rune: exactly the books.
+Every rune names a role, and the first one you are given says what you are, for good. Later bestowals keep to it: eight times in ten they show runes of your own class, otherwise of another. Any rune you bear works; one of another class costs 15% more mana.
 
 Each role has a passive; it grows a little with each further rune of the role.
 
@@ -27,3 +27,9 @@ Each role has a passive; it grows a little with each further rune of the role.
 **Instiller**: enhances objects with mana. Instill runes last half again as long; weapon arts and set bonuses +20% and beast-core sockets +25% (when the Armoury reads them).
 
 An Alacryan battlegroup is built from these roles: Strikers charge under the Shield's cover, Casters strike from behind, a Sentry watches and an Instiller arms them.
+
+## Battle Groups
+
+Stand together and you fight better. In a party of Alacryans within 24 blocks of each other, every class lends its gift to all, from two different classes on; a second one of a class adds nothing.
+
+**Striker**: 4% more harm in melee<br>**Caster**: 4% stronger spells<br>**Shield**: 4% less harm taken<br>**Sentry**: hidden creatures within 12 blocks are outlined<br>**Instiller**: mana returns 6% faster<br>Against creatures only, never for or against another player.

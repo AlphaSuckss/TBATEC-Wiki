@@ -18,7 +18,7 @@ Beasts that carry a <span class="thing">C-class</span> core.
 
 ## In This Chapter
 
-[Nightmare Fox](/beasts/class_c#nightmare_fox)<br>[Thunder Hawk](/beasts/class_c#thunder_hawk)<br>[Blight Hob](/beasts/class_c#blight_hob)<br>[Spear Beak](/beasts/class_c#spear_beak)<br>[Rocavid](/beasts/class_c#rocavid)<br>[Carallian](/beasts/class_c#carallian)<br>[Chimera](/beasts/class_c#chimera)<br>[Steelbeak](/beasts/class_c#steelbeak)<br>[Scarlet Harpy](/beasts/class_c#scarlet_harpy)<br>[Two-headed Serpent](/beasts/class_c#twinhead_serpent)<br>[Stinger](/beasts/class_c#stinger)<br>[Tree Golem](/beasts/class_c#tree_golem)<br>[Gnoll](/beasts/class_c#gnoll)<br>[Orc](/beasts/class_c#orc)<br>[Thorned Growler](/beasts/class_c#thorned_growler)<br>[Fly-trap Lure](/beasts/class_c#flytrap_lure)
+[Nightmare Fox](/beasts/class_c#nightmare_fox), [Thunder Hawk](/beasts/class_c#thunder_hawk), [Blight Hob](/beasts/class_c#blight_hob), [Spear Beak](/beasts/class_c#spear_beak), [Rocavid](/beasts/class_c#rocavid), [Carallian](/beasts/class_c#carallian), [Chimera](/beasts/class_c#chimera), [Steelbeak](/beasts/class_c#steelbeak), [Scarlet Harpy](/beasts/class_c#scarlet_harpy), [Two-headed Serpent](/beasts/class_c#twinhead_serpent), [Stinger](/beasts/class_c#stinger), [Gallow Spider](/beasts/class_c#gallow_spider), [Tree Golem](/beasts/class_c#tree_golem), [Gnoll](/beasts/class_c#gnoll), [Orc](/beasts/class_c#orc), [Thorned Growler](/beasts/class_c#thorned_growler), [Fly-trap Lure](/beasts/class_c#flytrap_lure).
 
 <span id="nightmare_fox"></span>
 
@@ -26,11 +26,11 @@ Beasts that carry a <span class="thing">C-class</span> core.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/nightmare_fox.png" alt="Nightmare Fox" loading="lazy"><div>
 
-A black fox the novel knows only as fine coats. Everything else here is ours.
+A hunter of other beasts: one strike kills a forest hound. How it looks is ours.
 
 </div></div>
 
-30 health, bites for 9, fast. Hostile by night, alone. **Pounce**; half its bites weaken. Hunts hounds, rats and batrunners.<br>**Found**: taiga and forests, the Beast Glades; Epheotus: Basilisk Spires.<br>**Bond**: a core.<br>**Drops**: Nightmare Fox Tail (50%); leather, black dye.
+30 health, bites for 9, fast. Hostile by night, alone. **Pounce**; half its bites weaken. Howls over a slain hound, and the pack flees.<br>**Found**: taiga and forests, the Beast Glades; Epheotus: Basilisk Spires.<br>**Bond**: a core.<br>**Drops**: Nightmare Fox Tail (50%); leather, black dye.
 
 <span id="thunder_hawk"></span>
 
@@ -38,11 +38,11 @@ A black fox the novel knows only as fine coats. Everything else here is ours.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/thunder_hawk.png" alt="Thunder Hawk" loading="lazy"><div>
 
-A storm hawk the novel knows only by its core, set in a sword that crackles with lightning.
+A canopy hawk that lifts forest hounds. Its core makes a sword crackle.
 
 </div></div>
 
-28 health, strikes for 6, 2 armour, flies. Neutral, alone. **Call Lightning**: a beam marks you, then lightning strikes there. **Snatch**: lifts small prey.<br>**Found**: jungles, forests, the Beast Glades; Epheotus: Sylph Tempest.<br>**Bond**: a core.<br>**Drops**: Thunder Hawk Feather; feather, raw chicken.
+28 health, strikes for 6, 2 armour, flies. Neutral, alone. **Call Lightning**: a beam marks you, then lightning strikes there. **Thunder Dive**: carries off prey up to a hound.<br>**Found**: jungles, forests, the Beast Glades; Epheotus: Sylph Tempest.<br>**Bond**: a core.<br>**Drops**: Thunder Hawk Feather; feather, raw chicken.
 
 <span id="blight_hob"></span>
 
@@ -50,11 +50,11 @@ A storm hawk the novel knows only by its core, set in a sword that crackles with
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/blight_hob.png" alt="Blight Hob" loading="lazy"><div>
 
-A mangy rat-goblin that hides among other beasts; its tongue is a rare delicacy.
+A mangy, ratlike thing that hides among other beasts; its tongue is a rare delicacy.
 
 </div></div>
 
-32 health, claws for 5. Hostile, alone. **Disguise**: a sheep, pig or cow till you come close or hit it. **Poison Breath**.<br>**Found**: anywhere in the dark, most in the Beast Glades.<br>**Bond**: by force only.<br>**Drops**: Blight Hob Tongue (25%); rotten flesh, slimeball.
+32 health, claws for 5. Hostile, alone. **Disguise**: a sheep, pig or cow, underground a cave rat. Climbs walls and drops on you. **Poison Breath**.<br>**Found**: anywhere in the dark, most in the Beast Glades.<br>**Bond**: by force only.<br>**Drops**: Blight Hob Tongue (25%); rotten flesh, slimeball.
 
 <span id="spear_beak"></span>
 
@@ -62,11 +62,11 @@ A mangy rat-goblin that hides among other beasts; its tongue is a rare delicacy.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/spear_beak.png" alt="Spear Beak" loading="lazy"><div>
 
-Stilt-legged white birds with javelin beaks: in the novel, a Relictombs people.
+Stilt-legged white birds with javelin bills: a speaking people of the Relictombs' caldera.
 
 </div></div>
 
-24 health, stabs for 6, flies. Hostile, groups of 3-5. **Dive**: half through armour; they take turns. **Spit**: withering sludge.<br>**Found**: snowy peaks, slopes and groves; the Beast Glades.<br>**Bond**: fish, or a core.<br>**Drops**: Spear Beak Bill; feather, flint.
+24 health, stabs for 6, flies. Neutral, groups of 3-5. **Dive**: half through armour; they take turns. **Spit**: withering sludge.<br>**Found**: the Relictombs' frozen caldera.<br>**Bond**: never.<br>**Drops**: Spear Beak Bill; feather, flint.
 
 <span id="rocavid"></span>
 
@@ -74,11 +74,11 @@ Stilt-legged white birds with javelin beaks: in the novel, a Relictombs people.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/rocavid.png" alt="Rocavid" loading="lazy"><div>
 
-Alacrya's giant deer, antlers on head, spine and club-tail; prized for leather.
+Alacrya's giant deer, antlered from head to tail; hide for leather, hooves for tools.
 
 </div></div>
 
-60 health, gores for 9, 4 armour. Neutral, groups of 1-3. **Tail Club**: hits all behind and beside it. **Charge**.<br>**Found**: taiga, old birch forests and meadows.<br>**Bond**: by force only.<br>**Drops**: Rocavid Hide, Rocavid Antler (35%); leather, raw beef.
+60 health, gores for 9, 4 armour. Neutral, groups of 1-3. **Tail Club**: hits all behind and beside it. **Charge**.<br>**Found**: taiga, old birch forests and meadows.<br>**Bond**: by force only.<br>**Drops**: Rocavid Hide, Rocavid Hoof, Rocavid Antler (35%); leather, raw beef.
 
 <span id="carallian"></span>
 
@@ -98,7 +98,7 @@ Porcelain imps of the Relictombs with great heads and red claws, clawing up in w
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/chimera.png" alt="Chimera" loading="lazy"><div>
 
-Statue-born Relictombs constructs of stone and aether, blades for arms.
+Flayed horrors that burst from stone coffins, armed with their own bones.
 
 </div></div>
 
@@ -138,7 +138,7 @@ A serpent with a viper's head at each end, out of Elshire's fog with the horde.
 
 </div></div>
 
-40 health, bites for 6, 3 armour. Hostile, alone or in pairs. Its bite poisons; its hiss hurls you back.<br>**Found**: the Forest of Elshire and its canopy.<br>**Bond**: by force only.<br>**Drops**: Twinhead Fang (50%), Banded Serpent Skin; leather, spider eye.<br>*(The novel never names it; the name is ours.)*
+40 health, bites for 6, 3 armour. Hostile, alone or in pairs. Its bite poisons; its hiss hurls you back.<br>**Found**: the Forest of Elshire and its canopy.<br>**Bond**: by force only.<br>**Drops**: Two-headed Serpent Fang (50%), Banded Serpent Skin; leather, spider eye.<br>*(The novel never names it; the name is ours.)*
 
 <span id="stinger"></span>
 
@@ -151,6 +151,14 @@ Pack hunters whose venom creeps to the mana core and seals it off.
 </div></div>
 
 28 health, stings for 6, 5 armour. Hostile, groups of 3-4. Its sting may poison, or seal your mana: no regen, and it bleeds away. **Stalk**, **Pounce**.<br>**Found**: badlands, the Beast Glades.<br>**Bond**: by force only.<br>**Drops**: Stinger Venom Sac (40%), Stinger Barb; spider eye.<br>*The look is ours.*
+
+<span id="gallow_spider"></span>
+
+## Gallow Spider
+
+Eyeless, hairy spiders, a little larger than a dwarf, with four long fangs.
+
+30 health, bites for 6, 3 armour, climbs, blind. Hostile, groups of 3-6. Clicks as it comes. Venom, webs. Hunts by ear: sneak or stand still and it loses you; running, digging and magic call it.<br>**Found**: caverns of Darv, away from towns and beds.<br>**Bond**: by force only.<br>**Drops**: String, cobweb, slimeball.<br>*Class, senses and look are ours.*
 
 <span id="tree_golem"></span>
 
@@ -206,7 +214,7 @@ A grey, furry, thorny lizard-beast; one fought for Draneeve at Xyrus Academy.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/flytrap_lure.png" alt="Fly-trap Lure" loading="lazy"><div>
 
-Nearly invisible: only a toothed mouth and the glowing fruit in it show.
+Glass up in the boughs: only the fruit in its mouth shows, and a ripple up close.
 
 </div></div>
 

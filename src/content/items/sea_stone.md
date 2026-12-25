@@ -29,3 +29,11 @@ Glazed tiles like fish scales, from Ecclesia, the Elven Tree Halls and Zestier.
 The turquoise roofs of Ecclesia, Everburn and Mount Geolus. Both tiles have stairs and slabs.
 
 </div></div>
+
+## Azure Tiles
+
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/azure_tiles.png" alt="Azure Tiles" title="Azure Tiles" loading="lazy"><div>
+
+The blue roofs of Battle's End, village of the Thyestes clan. They have stairs and slabs too.
+
+</div></div>

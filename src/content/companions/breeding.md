@@ -1,7 +1,7 @@
 ---
 title: "Breeding"
 description: "Two of your companions of a kind under Favourite Foods can be bred, whatever their contract: feed both their food."
-order: "8"
+order: "10"
 icon: "/img/item/minecraft/wheat.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

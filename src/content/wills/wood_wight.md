@@ -34,4 +34,4 @@ Knockback resistance +0.5, but you walk 10% slower and fire hurts you 25% more. 
 
 ## The Look
 
-Dark, furrowed bark over your arms, shoulders, back and legs, with pale lichen in the furrows and grey dead wood where strips have torn away; your eyes go hollow with a lichen-pale gleam, and bare jointed twigs rise from your shoulders like fingers. Flakes of bark fall from you.
+Dead, furrowed bark grows over one shoulder and down the arm, bare boughs rise from it like fingers, and antlers of dead wood from your head; your eyes go hollow with a lichen-pale gleam. Flakes of bark fall from you.

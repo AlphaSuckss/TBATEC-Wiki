@@ -1,14 +1,14 @@
 ---
 title: "Xyrus"
-description: "Sapin's floating city, some 600 blocks across, hangs 95 blocks above the plains on its own lobed island of rock."
+description: "Sapin's floating city, some 600 blocks across, hangs some 135 blocks above the plains on its own lobed island of rock."
 order: "1"
 icon: "/img/item/tbatec/teleport_rune.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-Sapin's floating city, some 600 blocks across, hangs 95 blocks above the plains on its own lobed island of rock. Nobody climbs to Xyrus: the <span class="thing">Ground Gate</span>, a domed pavilion with Sapin's roads off its four sides, is its front door.
+Sapin's floating city, some 600 blocks across, hangs some 135 blocks above the plains on its own lobed island of rock. Nobody climbs to Xyrus: the <span class="thing">Ground Gate</span>, a domed pavilion with Sapin's roads off its four sides, is its front door.
 
-**Where**: Sapin's plains, only in Sapin's territory<br>**Rarity**: ~1 per 2,560 blocks<br>**Height**: 95 blocks above the ground
+**Where**: one in every world, over the middle of Sapin, usually within 1,000 blocks of (0, 100)<br>**Height**: about 135 blocks above the ground, 95 in a world where it was begun before
 
 ## The City
 

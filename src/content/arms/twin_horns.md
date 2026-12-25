@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/helens_bow.png"
 
 &#8203;<span class="thing">Its arrows burn with light</span><br>arrows of 10.6 damage at full draw; x2.5 at a White core.
 
-**How to get it**: Found in adventurers' caches and guild vaults (the towns and cities and deeper).
+**How to get it**: Found in guild vaults: the Magma Forge of Darv, Etistin and Xyrus.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every arrow marks foes for 4 s (+1 s per core colour): they glow, are weakened (
 
 &#8203;<span class="thing">The Twin Horns' spearman's weapon</span><br>8.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in adventurers' caches and guild vaults (the towns and cities and deeper).
+**How to get it**: Found in guild vaults: the Magma Forge of Darv, Etistin and Xyrus.
 
 </div></div>
 
@@ -38,11 +38,11 @@ The spear of Adam Krensh of the Twin Horns.
 
 &#8203;<span class="thing">Glows when it fights; honed by wind</span><br>6.5 damage, 2.2 a second; x2.5 at a White core.
 
-**How to get it**: Found in adventurers' caches and guild vaults (the towns and cities and deeper).
+**How to get it**: Found in guild vaults: the Magma Forge of Darv, Etistin and Xyrus.
 
 </div></div>
 
-One of Jasmine Flamesworth's twin daggers, worn in thigh sheaths. They glow as she fights, and she sharpens them with wind.
+One of Jasmine Flamesworth's twin daggers, worn across the small of her back. They glow as she fights, and she sharpens them with wind.
 
 Every blow adds lightning for 25% of the hit, arcing for half to the nearest other foe within 3 blocks (two foes from an Orange core, three from Silver; +0.5 block per core colour).
 
@@ -52,7 +52,7 @@ Every blow adds lightning for 25% of the hit, arcing for half to the nearest oth
 
 &#8203;<span class="thing">The Twin Horns' mage's wand</span><br>4 damage, 1.6 a second; x2.5 at a White core.
 
-**How to get it**: Found in adventurers' caches and mages' studies (the towns and cities and deeper).
+**How to get it**: Found in guild vaults: the Magma Forge of Darv, Etistin and Xyrus.
 
 </div></div>
 

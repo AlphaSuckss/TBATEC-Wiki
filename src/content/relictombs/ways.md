@@ -46,7 +46,7 @@ The <span class="thing">team boards</span> in the Association and on the Second 
 
 ## The Public Floors
 
-The two floors are places to get ready in. **Second Level**: west of the avenue the <span class="thing">Association</span> (clerks, the appraiser, a board) and the <span class="thing">High Hall of Justice</span>; east the inn, the clock, the <span class="thing">market court</span> and the <span class="thing">Gardens</span>; at the avenue's end the arch, where those going up file on the east side past the badge desk.
+The two floors are places to get ready in. **Second Level**: west of the avenue the <span class="thing">Association</span> (clerks, the appraiser, a board) and the <span class="thing">High Hall of Justice</span>; east the inn, the clock, the <span class="thing">market court</span> and the <span class="thing">Gardens</span>; at the avenue's end the arch, where those going up file on the east side past the badge desk. In the low part of town stands the <span class="thing">Dread Craven</span>, an inn with a split face on its sign; the white marble compound in the Summit Estates is the Denoirs'.
 
 **First Level**: the quarrymen's <span class="thing">canteen</span> north-west of the gate and the <span class="thing">hiring yard</span> north-east of it.
 

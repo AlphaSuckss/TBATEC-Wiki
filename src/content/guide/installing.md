@@ -27,7 +27,10 @@ TBATEC is a mod for **Minecraft 1.21.1** on **NeoForge**. It must be installed o
 4. When you join, the heritage menu opens. [Your First Day](/first_steps/first_day) takes it from there.
 
 > [!NOTE]
-> A world first made with an older TBATEC keeps working: places that already stand keep their old shape, and new land is made with the new version.
+> A world first made with an older TBATEC keeps working: a town that is already begun keeps its old plan, and new land is made with the new version. The two public levels of the Relictombs are rebuilt the next time somebody comes near; what players had left in chests there is kept.
+
+> [!WARNING]
+> **Epheotus is the exception.** It was laid out anew, so its old land is removed once, at the first start with 1.31.0, with everything built or stored there, and no backup is made. Copy the world first if something there matters to you.
 
 ## Servers
 
@@ -35,5 +38,6 @@ The same mods go on the server. Every setting is in the `config` folder and is d
 
 ## Other mods
 
-- **Epic Fight** or **Better Combat**: TBATEC turns its own player animations off when Epic Fight is installed.
-- **Shader packs**: TBATEC works with them. Campfire smoke only rises within 32 blocks of you (`effects.campfireSmokeReach` in the client settings), which keeps big towns smooth.
+- **Epic Fight** or **Better Combat**: that mod animates and lands your blows; TBATEC's own attack animations stand down.
+- **World mods** (Terralith, Biomes O' Plenty, Regions Unexplored and others built on TerraBlender or Biolith): the kingdoms of Dicathen are laid over their land. Datapacks can give any biome to a kingdom with the tags `tbatec:territory/elenoir`, `sapin`, `darv` and `beast_glades`, or keep it out with `left_alone`.
+- **Shader packs**: TBATEC works with them. The mod's own sky and haze (`effects.worldMood`) rest while one is in use. Campfire smoke only rises within 32 blocks of you (`effects.campfireSmokeReach` in the client settings), which keeps big towns smooth.

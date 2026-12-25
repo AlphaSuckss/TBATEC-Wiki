@@ -1,7 +1,7 @@
 ---
 title: "Keystones and Their Trials"
 description: "A keystone is a small cube of matte black stone left by the djinn."
-order: "14"
+order: "16"
 icon: "/img/item/tbatec/aevum_keystone.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -24,7 +24,7 @@ Won, the keystone crumbles to dust (the first did so in the book) and its godrun
 
 ## The Trials
 
-**God Step (easy)**: the remnant's duel: step where you look, or behind it; strike its back in the breath after; leave the purple flicker before its spear comes through. Three strikes win, five wounds lose<br>**Destruction (medium)**: the black platform: leave the fists' shadows, burn each fist while it rests, then the bowed head. Every burning feeds the Pull (100 loses you); never step into the voice's golden door
+**God Step (easy)**: the remnant's duel: step where you look, or behind it. Lit runes swallow blows and follow your aim: strike where they are dark. Leave the flicker before its spear comes. Four blows win<br>**Destruction (medium)**: the black platform: leave the fists' shadows, burn each fist while it rests, then the bowed head. Every burning feeds the Pull (100 loses you); never step into the voice's golden door
 
 **Aroa's Requiem (medium)**: the hall of mirrors: set twelve facets in the frame and turn each till its rune lies true; a Dead Relic carried makes the next right face shimmer<br>**Realmheart (hard)**: the grotto: in the pool, pulse your aether only when a mote crosses the node while the node shines gold (the tide high). Six true pulses; five false ones lose it
 
@@ -32,13 +32,13 @@ Won, the keystone crumbles to dust (the first did so in the book) and its godrun
 
 ## Hardness
 
-Why the difficulties: God Step's duel is a single rule learned once (the flicker, then the step); the platform and the dodecahedron each ask for patience and pacing; Realmheart and the scratches ask for two or more things held in the mind at once, as Arthur's did; the loom asks for a plan over many turns with the other edicts' arts, and few mistakes.
+Why the difficulties: God Step's duel is two rules (leave the flicker, strike the dark); the platform and the dodecahedron each ask for patience and pacing; Realmheart and the scratches ask for two or more things held in the mind at once, as Arthur's did; the loom asks for a plan over many turns with the other edicts' arts, and few mistakes.
 
 ## Fate and Finding
 
 **The Fate keystone** opens only by the Djinn Sanctuary's sleeping gate (Arthur's body lay hidden below the sanctuary) and only to one holding God Step, Aroa's Requiem, King's Gambit and a godrune of life (Destruction or Realmheart): in the book Arthur worked all three edicts and the crown inside it.
 
-**Where they lie**: the Fallen Ascent's black platform and first ruin give Destruction's and God Step's; the ruins and the phoenixes keep the others; deeper vaults and convergences hold them too (God Step's from depth 1, Destruction's and the Aevum keystone from 2, Realmheart's from 3, Mordain's from 4, Fate's only at 5).
+**Where they lie**: the Fallen Ascent's black platform and first ruin give Destruction's and God Step's; the ruins and the phoenixes keep the others; deeper vaults and convergences hold them too, for the reborn (God Step's from depth 1, Destruction's and the Aevum keystone from 2, Realmheart's from 3, Mordain's from 4, Fate's only at 5).
 
 ## Ellie's Part
 

@@ -11,15 +11,15 @@ TBATEC has no single quest line. Your mana core is the thread that runs through 
 
 The first time you join, the heritage menu opens. You choose **Human**, **Elf** or **Dwarf** (or let the mana choose), and the mana decides the rest: whether a core awakens, your class, your elements and any rare gift. See [Choosing a Heritage](/heritage/choosing).
 
-- **No core?** A human without one is a hardened warrior instead, and everything without magic is still open to you: companions, the kingdoms, the gates, the Armoury.
+- **No core?** A human without one is a hardened warrior instead, and everything without magic is still open to you: companions, the kingdoms, the gates, the Armoury. Only those without a core can pilot an [exoform](/arms/exoform).
 - **A rare few** are born asura, of one of the eight clans of Epheotus, or are wraiths. They play very differently: see [Heritage](/heritage).
 
-A human mage then chooses an upbringing, for life (see [Two Upbringings](/alacrya/upbringing)):
+A human then chooses an upbringing, for life (see [Two Upbringings](/alacrya/upbringing)):
 
 | Raised in Dicathen | Raised in Alacrya |
 | --- | --- |
 | You shape your own spells in the [Spell Workshop](/spellcraft/workshop). | Your spells are runes bestowed on your spine at a [dais](/alacrya/bestowal). |
-| You are an augmenter or a conjurer, with the mana arts. | You have no class, but a [role](/alacrya/roles) and a [blood](/alacrya/bloods). |
+| You are an augmenter or a conjurer, with the mana arts. | Your first rune names your [role](/alacrya/roles) for good, and you have a [blood](/alacrya/bloods). |
 | You wake in the kingdoms of Dicathen. | You wake in [Maerin](/alacrya/maerin), across the sea. |
 
 ## 2. Growing your core
@@ -43,7 +43,7 @@ Along the way, [Sylvia](/mana_core/rotation) teaches Mana Rotation, a [backlash]
 The overworld is the continent of Dicathen: the human kingdom of Sapin, the elven forest of Elshire, the dwarven kingdom of Darv, and between them the **Beast Glades**, where the strongest [mana beasts](/beasts) live.
 
 - [Lands of Dicathen](/lands) and its [sites](/sites): Xyrus, Zestier, Vildorial, Etistin, the Wall, the Dire Tombs and more.
-- Teleport gates join the cities; a [Teleportation Crest](/items/teleportation_crest) takes you through them.
+- Teleport gates join the cities; a [Teleportation Crest](/items/teleportation_crest) takes you through them. [Wagons](/companions/wagons) go by [road](/lands/on_the_road).
 - Bind beasts as [companions](/companions), ride them, and take their [wills](/wills) into your core.
 - Earn [standing](/standing) with the kingdoms, take requests from their guards, and perhaps become a Lance.
 
@@ -53,15 +53,15 @@ Across the sea lies [Alacrya](/alacrya), the Vritra's continent, a land of its o
 
 ## 5. The Relictombs
 
-Beyond Aramoor's portal lie the djinn's ruins. [Become an ascender](/relictombs/becoming) (register, pass the assessment, survive a preliminary ascent), then climb: the [First and Second Levels](/relictombs/ways), zones of [fights](/relictombs/zones_fights), [hazards](/relictombs/zones_hazards), [ruins](/relictombs/zones_ruins) and [trials](/relictombs/zones_trials), and their [rewards](/relictombs/rewards).
+Beyond Aramoor's portal lie the djinn's ruins. [Become an ascender](/relictombs/becoming) (register, pass the assessment, survive a preliminary ascent), then climb: the [First and Second Levels](/relictombs/ways), zones of [fights](/relictombs/zones_fights), [hazards](/relictombs/zones_hazards), [ruins](/relictombs/zones_ruins) (for the reborn alone) and [trials](/relictombs/zones_trials), and their [rewards](/relictombs/rewards). Between them lie [rooms](/relictombs/made_rooms) that are new each time, and [relics](/relictombs/room_relics) found nowhere else.
 
 ## 6. Epheotus
 
-The hidden realm of the asura floats over a sea of clouds. An [Asura Sigil](/items/asura_sigil) takes you there and back. See [Epheotus](/epheotus): Castle Indrath, the eight clans' seats, and Lord Indrath himself.
+The hidden realm of the asura. An [Asura Sigil](/items/asura_sigil) takes you there and back. See [Epheotus](/epheotus): one land from Mount Geolus down to the [Boundary Sea](/epheotus/boundary_sea), with Castle Indrath, the eight clans' seats, and Lord Indrath himself.
 
 ## 7. Past White
 
 A White core is not the end:
 
 - **[Integration](/mana_core/integration)**: mana that runs through the whole body, for the very few who reach it.
-- **[The aether path](/relictombs/rebirth)**: a White core with a living asura bond, killed by its own mana, may be reborn into an asuran body that runs on aether. Only one player in a world can take it. Its godrunes are the strongest power in the game.
+- **[The aether path](/relictombs/rebirth)**: a White core with a living dragon for a bond, killed by its own mana, may be reborn into an asuran body that runs on aether. Only one player in a world can take it. Its [godrunes](/relictombs/godrunes) are the strongest power in the game.

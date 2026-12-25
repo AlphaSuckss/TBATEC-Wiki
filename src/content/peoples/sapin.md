@@ -1,10 +1,22 @@
 ---
 title: "People of Sapin"
-description: "Sapin's townsfolk: farmers, traders, tavern keepers, smiths and fishermen."
+description: "Townsfolk keep hours. Up at six, at work from eight: the smith at the anvil, the scholar at the lectern, the farmer at the composter."
 order: "3"
 icon: "/img/item/tbatec/sapin_knight_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
+
+## A Day in Town
+
+Townsfolk keep hours. Up at six, at work from eight: the smith at the anvil, the scholar at the lectern, the farmer at the composter. At noon they stand on the square by the bell, at five they go home, and by half past six they lie in a bed of their own.
+
+Wake one and they trade as ever: click the sleeper, or **sneak and click the door** to knock. Guards and Quest Masters stay up. When a town is attacked, everyone goes inside until it is over. <span class="thing">\[invented\]</span>
+
+## Homes and Faces
+
+A bed on their own floor comes first. Who finds none stays in at a neighbour's, and that bed is free again in the morning. Break a bed, and its sleeper looks for another.
+
+No two townsfolk look alike, and the same person always looks the same. Each town has its colours: Ashber undyed and earthy, Etistin sea blue and brick, Xyrus plum, navy and gold. <span class="thing">\[invented\]</span>
 
 ## Sapin Townsfolk
 
@@ -22,6 +34,14 @@ They live in Ashber, Etistin, Xyrus and the keeps, and the Wall's camp has a few
 
 A human pays a quarter less.
 
+## The Smith's Counter
+
+A smith always has plain iron on the counter, piece by piece:
+
+**3 emeralds**: a sword, or boots<br>**4 emeralds**: a helmet<br>**6 / 8 emeralds**: leggings / a chestplate
+
+A town with a smithy has its smith. <span class="thing">\[invented\]</span>
+
 ## Adventurer
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/adventurer.png" alt="Adventurer" loading="lazy"><div>
@@ -29,8 +49,6 @@ A human pays a quarter less.
 Adventurers of the Guild between jobs: spear, staff, blade, bow or bare fists.
 
 </div></div>
-
-## Adventurer
 
 28 health, light armour. They gather in the taverns and guild halls of Ashber, Etistin, Xyrus, Zestier, Vildorial, the Wall, the keeps and the adventurers' camps, and fight monsters and hostile beasts.
 
@@ -42,8 +60,6 @@ Sellswords in mail and worn gambesons, hired to guard merchants and gates.
 
 </div></div>
 
-## Mercenary
-
 32 health, mail. They keep the markets, warehouses and treasuries of Etistin and Xyrus, the gates of Ashber, Vildorial and the Wall, and the adventurers' camps.
 
 ## Sapin Knight
@@ -53,8 +69,6 @@ Sellswords in mail and worn gambesons, hired to guard merchants and gates.
 Sapin's knights: plate under the crown's crimson, ermine and gold.
 
 </div></div>
-
-## Sapin Knight
 
 36 health, well armoured.
 

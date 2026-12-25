@@ -28,8 +28,14 @@ Use a companion with an empty hand to switch it between <span class="thing">Foll
 
 ## Whistle
 
-&#8203;<kbd title="Companion Command / Whistle">H</kbd> while looking at a companion (up to 48 blocks away) cycles Follow, Stay and Guard.
+&#8203;<kbd title="Companion Command / Whistle; with sneak: Regis (hold: become one with him)">H</kbd> while looking at a companion (up to 48 blocks away) cycles Follow, Stay and Guard.
 
 Press it anywhere else to <span class="thing">whistle</span>: every companion within 48 blocks drops what it is doing and follows you.
 
 Companions never despawn, and lie down to sleep when you sleep nearby (unless guarding).
+
+## Over Your Things
+
+If you fall within 32 blocks of a companion that follows you, it stays by your things and drives off monsters until you are back or whistle, the things are gone, or five minutes pass. Not if it is ridden, leashed or badly hurt.
+
+**From the books**: a bond over its hurt master. **Invented**: times and distances.

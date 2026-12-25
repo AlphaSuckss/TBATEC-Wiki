@@ -18,8 +18,8 @@ Rending Fissure answers magma too, and appears under Fire as well.
 
 ## From the Books
 
-**Magma Knights** <span class="dim">Yellow; augmenters Silver</span><br>Soldiers of magma rise from the ground at your command and march on your enemies. Choose how many rise: they share the spell's strength. They are real and can be broken; their health and blows grow with the power of the spell. Use one to order them all (follow, stay, stand down); sneak and use to dismiss them.<br>*Olfred Warend, ch. 104.*
+**Magma Knights** <span class="dim">Yellow; augmenters Silver</span><br>Soldiers of magma rise from the ground at your command and march on your enemies. Choose how many rise: they share the spell's strength. They are real and can be broken; their health and blows grow with the power of the spell. Use one to order them all (follow, stay, stand down); sneak and use to dismiss them.<br>*Olfred Warend, ch. 102.*
 
-**Hell's Armor** <span class="dim">Silver; conjurers White</span><br>Your body erupts in dark crimson flames that harden into a suit of magma armour: you hit harder, shrug off blows and burn whatever comes close.<br>*Olfred Warend, ch. 104.*
+**Hell's Armour** <span class="dim">Silver; conjurers White</span><br>Your body erupts in dark crimson flames that harden into a suit of magma armour: you hit harder, shrug off blows and burn whatever comes close.<br>*Olfred Warend, ch. 102.*
 
-**Magma Gauntlet** <span class="dim">Orange; conjurers White</span><br>A gauntlet of hardened lava forms over your fist: every blow lands heavy and burning.<br>*Olfred Warend, ch. 99.*
+**Magma Gauntlet** <span class="dim">Orange; conjurers White</span><br>A gauntlet of hardened lava forms over your fist: every blow lands heavy and burning.<br>*Olfred Warend, ch. 97.*

@@ -1,12 +1,12 @@
 ---
 title: "A Phoenix's Will"
-description: "A phoenix's will. It drops from nothing: a phoenix bond (a child asura you befriended), once it is grown, passes its will to you when you ask for it from its ask wheel."
+description: "A phoenix's will. It drops from nothing: a phoenix bond (a child asura you befriended), once it is grown, passes its will to you when you ask for it from its page."
 order: "26"
 icon: "/img/item/minecraft/blaze_powder.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-A <span class="thing">phoenix</span>'s will. It drops from nothing: a phoenix [bond](/companions/bond_of_equals) (a child asura you befriended), once it is <span class="thing">grown</span>, passes its will to you when you ask for it from its <span class="thing">ask wheel</span>. It gives it once in its life.
+A <span class="thing">phoenix</span>'s will. It drops from nothing: a phoenix [bond](/companions/bond_of_equals) (a child asura you befriended), once it is <span class="thing">grown</span>, passes its will to you when you ask for it from its <span class="thing">page</span>. It gives it once in its life.
 
 Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths can't take it.
 
@@ -26,7 +26,7 @@ Hold jump in the air to fly where you look while the wings last; they refill on 
 
 &#8203;<span class="thing">Falling Star</span> (sneak and attack): you rise, then dive onto the spot you look at (up to 18 blocks); fire bursts where you land, setting foes alight and throwing them; +10% Strain.
 
-Ash-grey skin with feather-stem marks glowing like coals, orange eyes and two wings of flame; your hair burns.
+Dusky skin, orange eyes, feathers at shoulders and forearms, a fan of them on the back with fire between.
 
 ## Notes
 

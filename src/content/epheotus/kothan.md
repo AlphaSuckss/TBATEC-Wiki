@@ -10,7 +10,7 @@ icon: "/img/item/minecraft/crying_obsidian.png"
 
 A terraced citadel of black and crimson stone. The Horn Gate of two colossal sweeping horns opens on a forecourt with the Horned Fire.
 
-**Where**: (-896, -432), plaza at Y 230, in the Basilisk Spires.
+**Where**: (-1536, -608), plaza at Y 140, in the Basilisk Spires.
 
 **Lower terrace**: the Great Canopy, the clan's shared pavilion; the Hall of Spears; the <span class="thing">Obsidian Laboratory</span>, where shadow panthers and shadow prowlers are kept in cages; the cloister round the sacred Motherland Plot.
 

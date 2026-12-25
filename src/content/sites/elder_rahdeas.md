@@ -16,7 +16,7 @@ An elder of Darv who served Agrona.
 
 ## The Traitor
 
-In the books, Rahdeas raised Olfred and the boy Elijah, schemed for years to bring Darv under Agrona, spoke for Darv on the Council, and, exposed and jailed, was silenced by black spikes before he could be questioned.
+In the books, Rahdeas raised Olfred and the boy Elijah, schemed for years to bring Darv under Agrona, spoke for Darv on the Council, and, exposed and jailed, was killed by black spikes out of his own body, just after he had told Arthur a poem.
 
 Here he holds the portal cave under [Vildorial](/sites/vildorial)'s plaza, down the grand stair.
 

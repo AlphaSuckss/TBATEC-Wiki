@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/ascender_suit_helmet.png"
 
 &#8203;<span class="thing">Skin-tight foam etched with runes</span><br>Ascender Collar, Ascender Suit, Ascender Leggings, Ascender Boots.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: A piece is a prize of the Victoriad, for the champion or the second. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -28,7 +28,7 @@ Unbreakable. 1 toughness a piece, growing with your core to +4.5 more at White.
 
 &#8203;<span class="thing">A horned white half-mask and azure velvet</span><br>Horned Half-Mask, Azure Velvet Cloak.
 
-**How to get it**: Found in libraries and scholars' studies (dungeons and strongholds and deeper).
+**How to get it**: The dean of Central Academy gives the cloak to a new student, the half-mask to a graduate. Found in libraries: the Scythe's bastion in Sehz-Clar.
 
 </div></div>
 
@@ -44,7 +44,7 @@ Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at Whit
 
 &#8203;<span class="thing">Summonable silver plate, a father's gift</span><br>Granbehl Helm, Granbehl Cuirass, Granbehl Greaves, Granbehl Boots.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Sometimes dropped by Kiros. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -60,7 +60,7 @@ Unbreakable. 1.5 toughness a piece, growing with your core to +5.25 more at Whit
 
 &#8203;<span class="thing">Dark plate trimmed in gold under a crown crest</span><br>Kalon's Crowned Helm, Kalon's Cuirass, Kalon's Greaves, Kalon's Boots.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Sold by Blood Granbehl to those it trusts (80 to 160 gold a piece); a prize of the Victoriad. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Unbreakable. 2 toughness a piece, growing with your core to +6 more at White.
 
 &#8203;<span class="thing">Scales that glitter like black diamonds</span><br>Seris's Horns, Seris's Scale Dress, Seris's Scale Skirt, Seris's Boots.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Seris (in a duel); sometimes by Orlaeth. Found in basilisk laboratories: Seris's home in Aedelgard and Taegrin Caelum.
 
 </div></div>
 
@@ -92,7 +92,7 @@ Unbreakable. 3 toughness a piece, growing with your core to +12.5 more at White.
 
 &#8203;<span class="thing">Black plate, a bloody cape, horns curling under the ears</span><br>Cadell's Horned Helm, Cadell's Plate, Cadell's Greaves, Cadell's Sabatons.
 
-**How to get it**: Found in armouries (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Cadell. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -108,7 +108,7 @@ Unbreakable. 3.5 toughness a piece, growing with your core to +13.75 more at Whi
 
 &#8203;<span class="thing">White scale with bone-like plates</span><br>Melzri's Horns, Melzri's Scale Mail, Melzri's Scale Greaves, Melzri's Boots.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Melzri; sometimes by Exeges. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -124,7 +124,7 @@ Unbreakable. 3 toughness a piece, growing with your core to +12.5 more at White.
 
 &#8203;<span class="thing">Tight white-grey robes, teal runes, hung with vertebrae</span><br>Viessa's Hood, Viessa's Robe, Viessa's Skirts.
 
-**How to get it**: Found in basilisk laboratories and libraries (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Viessa; sometimes by Bivrae and Oludari. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -140,7 +140,7 @@ Unbreakable. 1.5 toughness a piece, growing with your core to +8.75 more at Whit
 
 &#8203;<span class="thing">White dragon scale edged in red, throat to heel</span><br>Agrona's Antlers, Agrona's Dragonscale, Agrona's Dragonscale Greaves, Agrona's Dragonscale Boots.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Sometimes dropped by Agrona Vritra. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -156,7 +156,7 @@ Unbreakable. 4.5 toughness a piece, growing with your core to +19.5 more at Whit
 
 &#8203;<span class="thing">Black leather and plate with jet runes; scimitar horns</span><br>Mythelias Horned Helm, Mythelias Plate, Mythelias Greaves, Mythelias Boots.
 
-**How to get it**: Found in crypts (dungeons and strongholds and deeper).
+**How to get it**: A piece from the ascender trapped in some of the Relictombs' Halls of Mirrors, once his phantom is beaten. Found in crypts: the Dire Tombs, the Widow's Crypt and Viessa's seat.
 
 </div></div>
 
@@ -172,7 +172,7 @@ Unbreakable. 3 toughness a piece, growing with your core to +12.5 more at White.
 
 &#8203;<span class="thing">Runed black half-plate over red mail; it mends itself</span><br>Wraith Horns, Wraith Half-Plate, Wraith Greaves, Wraith Boots.
 
-**How to get it**: Found in armouries and crypts (dungeons and strongholds and deeper).
+**How to get it**: Sometimes dropped by the Wraiths. Found in armouries and crypts: the strongholds of Alacrya.
 
 </div></div>
 
@@ -188,7 +188,7 @@ Unbreakable. 3 toughness a piece, growing with your core to +12.5 more at White.
 
 &#8203;<span class="thing">Silver plating on emerald dragon-scale cloth</span><br>Emerald Circlet, Emerald Battle Robe, Emerald Scale Skirt, Emerald Boots.
 
-**How to get it**: Found in armouries and the elves' royal rooms (dungeons and strongholds and deeper).
+**How to get it**: Dropped by Cecilia. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -204,7 +204,7 @@ Unbreakable. 2.5 toughness a piece, growing with your core to +11.25 more at Whi
 
 &#8203;<span class="thing">Dark-brown runed leather, regalia of the wind</span><br>Wind Runner Jerkin, Wind Runner Boots.
 
-**How to get it**: Found in armouries and pantheon spoils (dungeons and strongholds and deeper).
+**How to get it**: Found in pantheon spoils: Battle's End.
 
 </div></div>
 
@@ -220,7 +220,7 @@ Unbreakable. 1 toughness a piece, growing with your core to +7.5 more at White.
 
 &#8203;<span class="thing">Red leather and chain, glowing silver runes</span><br>Kagiso's Mesh Shirt, Kagiso's Mesh Leggings.
 
-**How to get it**: Found in armouries and pantheon spoils (dungeons and strongholds and deeper).
+**How to get it**: Found in pantheon spoils: Battle's End.
 
 </div></div>
 
@@ -236,7 +236,7 @@ Unbreakable. 2 toughness a piece, growing with your core to +10 more at White.
 
 &#8203;<span class="thing">Black robes lined with runes</span><br>Bestowal Robe, Bestowal Skirts.
 
-**How to get it**: Found in libraries and shrine offerings (dungeons and strongholds and deeper).
+**How to get it**: Found in libraries: Aramoor, Central Academy, Maerin and the Scythe's bastion in Sehz-Clar.
 
 </div></div>
 
@@ -252,13 +252,13 @@ Unbreakable. 0.5 toughness a piece, growing with your core to +3.75 more at Whit
 
 &#8203;<span class="thing">Silvery robes; ebony pauldrons that bend light</span><br>Official Hood, Official Robes, Official Skirts, Official Boots.
 
-**How to get it**: Found in guild vaults and libraries (dungeons and strongholds and deeper).
+**How to get it**: Found in guild vaults: Aramoor and Maerin.
 
 </div></div>
 
 An Ascenders Association official's silvery robes, with ebony pauldrons, bracers and boots that bend the light.
 
-**Full set**: Sneak to fade from sight; +8% spell damage.
+**Full set**: Sneak to fade from sight; +8% spell damage. Strike, or be struck, and you are seen for 4 seconds.
 
 Unbreakable. 1 toughness a piece, growing with your core to +4.5 more at White.
 
@@ -268,11 +268,11 @@ Unbreakable. 1 toughness a piece, growing with your core to +4.5 more at White.
 
 &#8203;<span class="thing">Obsidian black, trimmed in fur</span><br>Nezera's Obsidian Robe.
 
-**How to get it**: Found in nobles' chambers (dungeons and strongholds and deeper).
+**How to get it**: Found in nobles' chambers: the strongholds of Alacrya.
 
 </div></div>
 
-Lady Nezera's fur-trimmed obsidian robe.
+The fur-trimmed obsidian robe of Lady Nezera: the name Alacrya's soldiers had for Scythe Seris when she first came to Dicathen.
 
 **Worn**: +10% spell damage.
 

@@ -1,6 +1,6 @@
 ---
 title: "Battle's End"
-description: "Clan Thyestes, the pantheons. The pantheons' village."
+description: "Clan Thyestes, the pantheons. The pantheons' village: blue-tiled roofs over walls of red and of blue."
 order: "11"
 icon: "/img/item/minecraft/target.png"
 ---
@@ -8,9 +8,9 @@ icon: "/img/item/minecraft/target.png"
 
 &#8203;<span class="thing">Clan Thyestes, the pantheons</span>.
 
-The pantheons' village. At its centre, the forest of balance posts where Kordri trains Ellie, in a sanded ring with lintel gates and banners.
+The pantheons' village: blue-tiled roofs over walls of red and of blue. At its centre, the forest of balance posts where Kordri trains Ellie, in a sanded ring with lintel gates and banners.
 
-**Where**: (992, 0), plaza at Y 214, in the Cerulean Savanna.
+**Where**: (624, 1184), plaza at Y 96, in the Cerulean Savanna.
 
 The village gate and watchtower; family halls and round huts; stables and paddocks of moon oxen, granaries on stilts and the common hall; the barracks quarter with its training hall, armoury and sparring ring.
 

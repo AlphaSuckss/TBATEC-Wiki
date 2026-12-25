@@ -24,7 +24,7 @@ A beast slain by a player may drop the core of its class:
 
 **E**: 25%<br>**D**: 35%<br>**C**: 50%<br>**B**: 65%<br>**A**: 80%<br>**AA and S**: always<br>**Asura**: 60%
 
-A companion never drops one, nor does a corrupted beast.
+A companion never drops one, nor does a corrupted beast or a hollow Batrunner.
 
 Absorb a core to refine your own, feed it to a companion, or use it to bind a beast: see [Beast Cores](/items/beast_cores) and [Contracts](/companions/contracts).
 

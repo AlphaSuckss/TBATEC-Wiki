@@ -1,7 +1,7 @@
 ---
 title: "Ji-ae"
 description: "A mind in a crystal, in a room of Taegrin Caelum's lower floors."
-order: "27"
+order: "28"
 icon: "/img/item/tbatec/ji_ae_crystal.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -13,8 +13,6 @@ icon: "/img/item/tbatec/ji_ae_crystal.png"
 A mind in a crystal, in a room of Taegrin Caelum's lower floors.
 
 </div></div>
-
-## Ji-ae
 
 What is left of a <span class="thing">djinn</span> mind, once the Relictombs' index, kept in a crystal in Taegrin Caelum by the cells. Bound to the fortress, she feels all that moves through it and far past it.
 

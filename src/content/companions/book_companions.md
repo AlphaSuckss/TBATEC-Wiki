@@ -1,7 +1,7 @@
 ---
 title: "People of the Books"
 description: "Some of the people from Arthur's story will travel with you, if you give them a reason: the Twin Horns, Caera, Chul and Ellie and Boo."
-order: "16"
+order: "17"
 icon: "/img/item/minecraft/campfire.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -12,7 +12,13 @@ Some of the people from Arthur's story will travel with you, if you give them a 
 
 At most 2 travel with you at once (Ellie and Boo count as one; Regis does not count).
 
-Talk to one who travels with you to set them to <span class="thing">follow</span>, <span class="thing">stay</span> or <span class="thing">guard</span> a place, change their <span class="thing">stance</span> (defensive, aggressive, passive), or part ways. Look at one and press <kbd title="Companion Command / Whistle">H</kbd> to change the mode; press it looking at nothing to call everyone back.
+Talk to one who travels with you to set them to <span class="thing">follow</span>, <span class="thing">stay</span> or <span class="thing">guard</span> a place, change their <span class="thing">stance</span> (defensive, aggressive, passive), or part ways. Look at one and press <kbd title="Companion Command / Whistle; with sneak: Regis (hold: become one with him)">H</kbd> to change the mode; press it looking at nothing to call everyone back.
+
+## Their Homes
+
+Each of them is in the world **once**, and lives at one place. While they travel, that place stays empty, and whoever comes there is told whose company they keep.
+
+If you stay away for more than seven days of the world and three real days, they go home, and you may ask them again. <code>\[The days are ours.\]</code>
 
 ## Their Ways
 

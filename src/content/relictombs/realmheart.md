@@ -1,7 +1,7 @@
 ---
 title: "Realmheart: Will and Godrune"
 description: "Two powers share the name. Realmheart is the dragon will's Integrate phase (Sylvia's gift), lending mana sight, control and gravity."
-order: "24"
+order: "26"
 icon: "/img/item/minecraft/ender_eye.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

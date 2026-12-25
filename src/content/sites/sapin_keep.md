@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/shield.png"
 
 A castle of Sapin, 200 blocks across: a curtain wall with six towers, a gatehouse with its winch hall, belfry and drawbridge, a dry ditch, and the <span class="thing">donjon</span> (great hall, war room with its war table, treasury), with a town in the bailey.
 
-**Where**: Sapin's plains, only in Sapin's territory<br>**Rarity**: ~1 per 1,150 blocks<br>**Height**: on the ground
+**Where**: Sapin's plains, only in Sapin's territory<br>**Rarity**: ~1 per 1,050 blocks<br>**Height**: on the ground
 
 ## Garrison
 

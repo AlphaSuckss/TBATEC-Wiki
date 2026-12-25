@@ -30,7 +30,7 @@ Rest it off, or meditate to settle it twice as fast. The character screen shows 
 
 Every mana you pay for magic surges through your core, and the surge settles by a quarter of your pool a second. Draw more than **60% of your pool** through it at once (one big spell, or several spells fast) and it <span class="thing">overfills</span>.
 
-Over your orb, **Straining** warns that the surge is three quarters of the way there, and **Overdraw!** that the spell you have selected would overfill it now.
+By your mana, **Straining** warns that the surge is three quarters of the way there, and **Overdraw!** that the spell you have selected would overfill it now.
 
 ## Worse Each Time
 

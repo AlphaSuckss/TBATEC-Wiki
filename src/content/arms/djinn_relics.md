@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/compass_relic.png"
 
 &#8203;<span class="thing">Two silver half-spheres; one holds a pink crystal</span><br>Use: points to the nearest djinn sanctuary.
 
-**How to get it**: Found in djinn relic chests (dungeons and strongholds and deeper); libraries (the clans of Epheotus and deeper).
+**How to get it**: Found in djinn relic chests and libraries: the Djinn Sanctuary, the Flying Castle, Sylvia's Cave, the Hearth and the Scythe's bastion in Sehz-Clar. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -50,7 +50,7 @@ The djinn keystones pull whoever opens them into a realm whose trial grants an i
 
 &#8203;<span class="thing">A palm-sized cube of matte black stone</span><br>Use: dream its mind realm (your body sleeps where you stand).
 
-**How to get it**: Found in djinn relic chests (dungeons and strongholds and deeper).
+**How to get it**: Found in djinn relic chests: the Djinn Sanctuary, the Flying Castle, Sylvia's Cave and the Hearth. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -62,7 +62,7 @@ The djinn keystones pull whoever opens them into a realm whose trial grants an i
 
 &#8203;<span class="thing">A palm-sized cube of matte black stone</span><br>Use: dream its mind realm (your body sleeps where you stand).
 
-**How to get it**: Found in djinn relic chests (dungeons and strongholds and deeper).
+**How to get it**: Found in djinn relic chests: the Djinn Sanctuary, the Flying Castle, Sylvia's Cave and the Hearth. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -74,7 +74,7 @@ The djinn keystones pull whoever opens them into a realm whose trial grants an i
 
 &#8203;<span class="thing">A palm-sized cube of matte black stone</span><br>Use: dream its mind realm (your body sleeps where you stand).
 
-**How to get it**: Found in phoenix roosts (dungeons and strongholds and deeper).
+**How to get it**: Found in phoenix roosts: the Hearth and Featherwalk Aerie. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -86,7 +86,7 @@ The djinn keystones pull whoever opens them into a realm whose trial grants an i
 
 &#8203;<span class="thing">A palm-sized cube of matte black stone</span><br>Use: dream its mind realm (your body sleeps where you stand).
 
-**How to get it**: Found in djinn relic chests (the clans of Epheotus and deeper); asuran treasuries (Castle Indrath).
+**How to get it**: Found in asuran treasuries: Castle Indrath. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -96,15 +96,21 @@ The djinn keystones pull whoever opens them into a realm whose trial grants an i
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/creepers_stone.png" alt="Creeper's Stone" title="Creeper's Stone" loading="lazy"><div>
 
-&#8203;<span class="thing">A milky crystal of many facets; it shows the far away</span><br>Use: everything living within 48 blocks shows through walls.
+&#8203;<span class="thing">A milky crystal of many facets; it shows the far away</span><br>Hold it to a beast of your own, or to a player: it thinks of them. Use: shows them for a moment, wherever they are. Healing magic wakes it, then it rests for days.
 
-**How to get it**: Found in libraries and mages' studies (dungeons and strongholds and deeper).
+**How to get it**: Found in libraries and mages' studies: the Djinn Sanctuary, the Flying Castle and the Hearth. Among the relics of the Relictombs' caches.
 
 </div></div>
 
-A 'dead' relic on top of Elder Cromely's obsidian cane: a plain, decrepit stone that Aroa's Requiem turned into a cloudy, milky-white crystal of many facets whose glassy edges glow dully. Think of someone and it shows them from afar; it then needs days to recharge. Arthur called it the Orb of Long-Ranged Stalking.
+A 'dead' relic on top of Elder Cromely's obsidian cane: a plain, decrepit stone that Aroa's Requiem turned into a cloudy, milky-white crystal of many facets whose glassy edges glow dully. Think of someone and it shows them from afar; it then needs days to recharge. Regis called it the Orb of Long-Ranged Stalking.
 
 **Worn**: in a charm slot, where it works as if carried; <kbd title="Use Worn Relic (sneak: choose)">U</kbd> uses it.
+
+## What the mist shows
+
+The one you see feels it. While you look you can do nothing else, and a blow brings you back. If nobody is near a beast, you see only its face and the sky it was last under.
+
+**Ours**: five seconds, three days of rest, and who may wake it. The server can change these.
 
 ## Djinn Memory Crystal
 
@@ -112,7 +118,7 @@ A 'dead' relic on top of Elder Cromely's obsidian cane: a plain, decrepit stone 
 
 &#8203;<span class="thing">Djinn faces shine in its facets</span><br>Use: a djinn's memory (5 levels of experience).
 
-**How to get it**: Found in djinn relic chests and elven archives (dungeons and strongholds and deeper).
+**How to get it**: Found in djinn relic chests: the Djinn Sanctuary, the Flying Castle, Sylvia's Cave and the Hearth. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -124,7 +130,7 @@ A many-faceted crystal with djinn faces in its facets, holding a djinn creator's
 
 &#8203;<span class="thing">A hammered lump of metal shaped like an anvil</span><br>Sneak and use: bind this place. Use: warp back to it..
 
-**How to get it**: Found in armouries (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by the Wraiths. Found in armouries and basilisk laboratories: the strongholds of Alacrya. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -134,9 +140,9 @@ A heavy chunk of hammered metal shaped vaguely like an anvil, glowing warmly whe
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/ancient_medallion.png" alt="Ancient Mage Medallion" title="Ancient Mage Medallion" loading="lazy"><div>
 
-&#8203;<span class="thing">A white pentagon etched by the ancient mages</span><br>Use: back to your bed or anchor.
+&#8203;<span class="thing">A white pentagon etched by the ancient mages</span><br>Use: back to your bed or anchor; whoever crouches under its dome comes too.
 
-**How to get it**: Found in elven archives (the towns and cities and deeper); djinn relic chests (dungeons and strongholds and deeper).
+**How to get it**: Found in djinn relic chests and elven archives: the towns and strongholds of Dicathen. Among the relics of the Relictombs' caches.
 
 </div></div>
 
@@ -150,7 +156,7 @@ White pentagonal medallions left by the ancient mages (the djinn) open hidden pa
 
 &#8203;<span class="thing">Dull yellow-white beads of carved djinn bone</span><br>Carried or worn: +10% spell damage, spells 8% cheaper.
 
-**How to get it**: Found in djinn relic chests and shrine offerings (dungeons and strongholds and deeper).
+**How to get it**: Sometimes dropped by Mawar, Bivrae and Oludari. Found in djinn relic chests and shrine offerings: Battle's End, the Djinn Sanctuary, the Flying Castle, Sylvia's Cave and the Hearth. Among the relics of the Relictombs' caches.
 
 </div></div>
 

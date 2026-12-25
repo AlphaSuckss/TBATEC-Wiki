@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/fire_salt_sword.png"
 
 &#8203;<span class="thing">A trigger in the guard; a bang in the blade</span><br>9 damage, 1.6 a second; x3 at a White core.
 
-**How to get it**: Forged: the recipe is on a following page. Found in artificers' workshops (the towns and cities and deeper).
+**How to get it**: Forged: the recipe is on a following page. Found in artificers' workshops: Vildorial and Xyrus. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
@@ -28,7 +28,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 20
 
 &#8203;<span class="thing">Half musket, half rocket, all runes</span><br>5 damage, 1.6 a second; x3 at a White core.
 
-**How to get it**: Forged: the recipe is on a following page. Found in artificers' workshops (the towns and cities and deeper).
+**How to get it**: Forged: the recipe is on a following page. Found in artificers' workshops: Vildorial and Xyrus.
 
 </div></div>
 

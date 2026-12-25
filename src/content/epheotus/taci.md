@@ -16,7 +16,7 @@ Taci of Clan Thyestes, Kezess's executioner.
 
 ## The Hunt
 
-A pantheon prodigy, Kordri's pupil: shaven, black-eyed, in scarlet training robes, with a long blood-red spear. He comes when you are in the Overworld near <span class="thing">home</span> (your bed or anchor there, else the world spawn); after three days of waiting he finds you anywhere in the Overworld.
+A pantheon prodigy, Kordri's pupil: shaven, black-eyed, in wine-red robes, with a long blood-red spear. He comes when you are in the Overworld near <span class="thing">home</span> (your bed or anchor there, else the world spawn); after three days of waiting he finds you anywhere in the Overworld.
 
 ## His Coming
 

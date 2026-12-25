@@ -20,9 +20,9 @@ Its art opens as it grows <code>\[invented\]</code>: a child shapes the first th
 
 ## How You Look
 
-Open the Character screen and press **Look** to choose which of your race's features show on you: horns, frills, crests, extra eyes and the rest, each on or off. Everyone sees what you chose. It changes nothing but looks.
+Open the Character screen and press **Look**: eyes, skin, hair and beard, marks, ornaments and what your people have of their own (horns, frills, crests, extra eyes), each shape and colour shown on your own head, and none among them. Three looks can be kept for later. Everyone sees what you chose. It changes nothing but looks, and every race has it.
 
-A dragon's wings never show on its human form: in the books the Indrath are winged only as dragons, and some have horns in human form and some do not.
+A dragon also picks the coat of its true form: pearl, black, bone, crystal, emerald, sunrise, or white and gold. A dragon's wings never show on its human form: in the books they are winged only as dragons. Horns are a style of ours: there only Sylvie has them in human form, from her Vritra father.
 
 ## Home
 

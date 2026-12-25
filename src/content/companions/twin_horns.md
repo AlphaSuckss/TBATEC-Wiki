@@ -1,7 +1,7 @@
 ---
 title: "The Twin Horns"
 description: "An adventuring party of the books: Reynolds Leywin led it before he settled down, and young Arthur travelled with it as the masked adventurer Note."
-order: "17"
+order: "18"
 icon: "/img/item/tbatec/helens_bow.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/chuls_jerkin_chestplate.png"
 
 &#8203;<span class="thing">Golden beast hide embroidered in red</span><br>Chul's Jerkin.
 
-**How to get it**: Found in phoenix roosts (dungeons and strongholds and deeper).
+**How to get it**: Found in phoenix roosts: the Hearth and Featherwalk Aerie.
 
 </div></div>
 
@@ -28,7 +28,7 @@ Unbreakable. 2 toughness a piece, growing with your core to +10 more at White.
 
 &#8203;<span class="thing">Stamped dark leather straps over pearl scale</span><br>Pearlscale Circlet, Pearlscale Leathers, Pearlscale Leggings, Pearlscale Boots.
 
-**How to get it**: Found in leviathan troves (the clans of Epheotus and deeper).
+**How to get it**: Found in leviathan troves: Ecclesia.
 
 </div></div>
 
@@ -44,7 +44,7 @@ Unbreakable. 3 toughness a piece, growing with your core to +12.5 more at White.
 
 &#8203;<span class="thing">Gold embroidered with feathers and flames</span><br>Mordain's Feathered Robe, Mordain's Skirts.
 
-**How to get it**: Found in phoenix roosts (the clans of Epheotus and deeper).
+**How to get it**: Found in phoenix roosts: Featherwalk Aerie.
 
 </div></div>
 
@@ -60,7 +60,7 @@ Unbreakable. 2 toughness a piece, growing with your core to +10 more at White.
 
 &#8203;<span class="thing">White-grey cloth like cloud</span><br>Cloudweave Robe, Cloudweave Slippers.
 
-**How to get it**: Found in sylphs' caches (the clans of Epheotus and deeper).
+**How to get it**: Found in sylphs' caches: the Aerind Pavilions.
 
 </div></div>
 
@@ -76,7 +76,7 @@ Unbreakable. 1 toughness a piece, growing with your core to +7.5 more at White.
 
 &#8203;<span class="thing">A grey golem's shell of living stone</span><br>Stoneshell Helm, Stoneshell Shell, Stoneshell Legs, Stoneshell Feet.
 
-**How to get it**: Found in titan hoards (the clans of Epheotus and deeper).
+**How to get it**: Found in titan hoards: Grandus Hold.
 
 </div></div>
 

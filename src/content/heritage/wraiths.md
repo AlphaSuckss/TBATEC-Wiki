@@ -8,6 +8,8 @@ icon: "/img/item/minecraft/wither_rose.png"
 
 Shadow given will. A wraith is cloaked in darkness from horn to heel, with two white eyes burning out of it and bone horns curving up from its temples.
 
+&#8203;<span class="thing">Ours</span>: the books tell of an asuran race of that name, long extinct, but not how it looked. Agrona's [Wraiths](/alacrya/wraiths) are something else.
+
 A wraith is never born from the heritage menu: it is made by command (<span class="thing">/tbatec origin &lt;player&gt; race wraith</span>), or by the server's list of wraith players.
 
 ## No Magic

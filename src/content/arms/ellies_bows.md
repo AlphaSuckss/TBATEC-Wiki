@@ -24,13 +24,13 @@ The short, flexible training bow the artificer Emily Watsken made for Eleanor Le
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/elven_bow.png" alt="Elven Bow" title="Elven Bow" loading="lazy"><div>
 
-&#8203;<span class="thing">Glowbark limbs, elven-made</span><br>arrows of 10.6 damage at full draw; x2.5 at a White core.
+&#8203;<span class="thing">Tessia's gift to Eleanor, elven-made</span><br>arrows of 10.6 damage at full draw; x2.5 at a White core.
 
-**How to get it**: Forged: the recipe is on a following page. Found in elven archives and the elves' royal rooms (the towns and cities and deeper).
+**How to get it**: Forged: the recipe is on a following page. Found in elven archives and the elves' royal rooms: the elven tree halls and Zestier. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
-An original of this mod: an elven bow of living glowbark, light-limbed, its veins glowing faintly cyan.
+The bow Tessia Eralith gave Eleanor Leywin, elven work: slim limbs of pale wood, a grip bound in green under silver, ends curled like young leaves.
 
 Every arrow roots foes for 1 s (+0.25 s per core colour).
 
@@ -42,7 +42,7 @@ Every arrow roots foes for 1 s (+0.25 s per core colour).
 
 &#8203;<span class="thing">Flat black metal, heavy draw</span><br>arrows of 12.8 damage at full draw; x3 at a White core.
 
-**How to get it**: Forged: the recipe is on a following page. Found in dwarven vaults (the towns and cities and deeper).
+**How to get it**: Forged: the recipe is on a following page. Found in dwarven vaults: Darv's holds and Vildorial. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 

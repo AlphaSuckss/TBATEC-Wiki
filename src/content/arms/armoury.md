@@ -10,7 +10,7 @@ The arms, armour and relics of the story, found where the story keeps them: lord
 
 ## How They Work
 
-**Launchers**: Gideon's Rune Cannon and Stannard's Mana Launcher fire their own shells: right click, no mana needed, then they rest<br>**Passives**: some weapons add something to every blow: fire, frost, lightning, aether, mana drain...<br>**Your core**: weapons and armour grow with your mana core: from their own numbers at Black to x2 (mana steel) up to x4 (asuran) at White<br>**Unbreakable**: no weapon or armour of the armoury wears out; relics that are used up still are<br>**Foci**: staves, wands and some relics strengthen your own spells and cheapen them while held; the magic is yours, a staff holds no spell<br>**Sets**: wear every piece of a set for its bonus<br>**Relics**: each has one power; some work just by being carried
+**Launchers**: Gideon's Rune Cannon fires its own shells and Stannard's Mana Launcher beast cores: right click, no mana needed, then they rest<br>**Passives**: some weapons add something to every blow: fire, frost, lightning, aether, mana drain...<br>**Your core**: weapons and armour grow with your mana core: from their own numbers at Black to x2 (mana steel) up to x4 (asuran) at White<br>**Unbreakable**: no weapon or armour of the armoury wears out; relics that are used up still are<br>**Foci**: staves, wands and some relics strengthen your own spells and cheapen them while held; the magic is yours, a staff holds no spell<br>**Sets**: wear every piece of a set for its bonus<br>**Relics**: each has one power; some work just by being carried
 
 ## Wearing Relics
 
@@ -24,4 +24,10 @@ Every weapon and armour piece grows with its holder's mana core, along the same 
 
 ## Making Them
 
-A few things can be made: Gideon's fire-salt inventions and his exoform, Ellie's bows, a dimension ring, runed leather, and a handful of beast-crafted arms. The rest must be found.
+A few things can be made: Gideon's inventions and his exoform, Ellie's bows, a dimension ring, runed leather, and a handful of beast-crafted arms. The rest must be found.
+
+## Notes
+
+**From the books**: the arms, their bearers and what each is told to do; the beast cores Stannard's launcher fires, Hell's Prison and its recoil; Silverlight as bow, rapier, kopis and longspear.
+
+**Invented**: every number, set bonus and resting time; how they grow with your core; where each is found and what it costs; which core gives which shot, and that anyone but Stannard can fire it; that Silverlight changes at your wish; the Medallion's few uses and that friends agree by crouching; that the Elixir Pearl only heals (in the book it lifts the core too).

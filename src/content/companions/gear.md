@@ -31,3 +31,9 @@ Diamond: +14 armour, +3 toughness and a little resistance to knockback.
 The moon ox, blood-red ox and aurochs carry a chest: use one on an adult for 27 slots of saddlebags, opened from its screen.
 
 If a companion dies, its saddle, harness, chest and everything in the bags drop where it fell. There is no bringing it back.
+
+## Bags for a Horse
+
+Use a chest on a tame, grown horse with a saddle: 9 slots. <kbd title="Sneak">Shift</kbd> + use opens them; saddle and armour are under <kbd title="Open/Close Inventory">E</kbd> while you ride. All of it drops when the horse dies. Donkeys and mules have their own.
+
+**From the books**: food pouches at the saddle. **Invented**: the slots.

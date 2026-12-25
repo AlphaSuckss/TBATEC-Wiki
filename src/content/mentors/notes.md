@@ -10,8 +10,6 @@ From the novels: who the four are and where they stood in the story; Virion's Sh
 
 ## Invented
 
-&#8203;<span class="thing">Invented</span>: every lesson, trial, reward and number; the mentor bonus needing discipleship; Rinia reading a will's phase count and finding places by map, her wait between readings and the stages of her eyes; all four mentors' clothes and colours except where the books describe them (Virion's robe, Rinia's whole look, Kordri's colours, Windsom's eyes).
-
-## Invented
+&#8203;<span class="thing">Invented</span>: every lesson, trial, reward and number; the mentor bonus needing discipleship; Rinia reading a will's phase count and finding places by map, her wait between readings and the stages of her eyes; all four mentors' clothes and colours except where the books describe them (Rinia's shawl, Windsom's eyes).
 
 &#8203;<span class="thing">Invented</span>, continued: Windsom carrying visitors about Epheotus, his wait, and his speaking for you to Kordri; Kordri's place in Lord Indrath's training cave (the novel's private training ground; where exactly is ours); the four lessons' names and effects; the orb's soul realm as a place of its own (its pale floors in violet mist, one arena for each pupil, a Kordri waiting in each), entering it bare-handed and how your body and its effects wait; every line they speak (their manner follows the books, the words are ours).

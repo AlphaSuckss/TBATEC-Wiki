@@ -10,4 +10,4 @@ icon: "/img/item/minecraft/potion.png"
 
 **Mirage Walk**: hostile creatures can't pick you out beyond a couple of blocks.<br>**Iron Skin, Body Augmentation, Mana-Infused Strike, Blade Shroud**: mark the Pure Mana arts that are up.<br>**Overdrive**: faster, quicker, immune to knockback and to harmful effects.<br>**Wind Ward**: parts the canopy haze, steadies you in tempests, lets gale streams carry you.
 
-**Sundered**: armour torn away, 3 points a level (an iron-bite bear's bite).<br>**Possessed**: a demon leech rides this creature: twice the health, harder blows, more armour, faster.
+**Sundered**: armour torn away, 3 points a level (a ten-thousand-legged crab's claws).<br>**Possessed**: a demon leech rides this creature: twice the health, harder blows, more armour, faster.

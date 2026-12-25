@@ -17,3 +17,5 @@ Ten frozen floors: the Glimmering Hall, the ice bridges, the frozen falls, the w
 ## Getting Back
 
 Snarlers, cave rats and giant spiders breed on the way down. Guild camps mark checkpoints, and a one-way stairway hall leads from the bottom back up to the first floor.
+
+Behind the Queen's Cavern a broken seal opens on a deeper level: [Uto](/alacrya/retainers)'s in the first crypt found, a corrupted serpent's in the others <code>\[ours\]</code>.

@@ -1,7 +1,7 @@
 ---
 title: "The Lances"
 description: "Dicathen's Lances are each bound to an asuran artifact, an engraved coin: it lifts a silver core to white and lets them fly."
-order: "21"
+order: "22"
 icon: "/img/item/tbatec/lance_seal_varay.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -76,13 +76,11 @@ Worn unbonded, an artifact still lends a Silver core White's mana and Mana Fligh
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/lance_olfred.png" alt="Olfred Warend" loading="lazy"><div>
 
-"Balrog": the traitor, in his Hell's Armour.
+"Balrog": the traitor. Pressed, he puts on rock and magma.
 
 </div></div>
 
-## Olfred Warend
-
-He waits in the hangar sealed under Vildorial (the stair inside the plaza's monument, behind the vault door). Magma Gauntlet blows, molten ground, Magma Knights; at half health his <span class="thing">Hell's Armour</span> closes and stays. Fire cannot hurt him.
+He waits in the hangar sealed under Vildorial (the stair inside the plaza's monument, behind the vault door). Magma Gauntlet blows, molten ground, Magma Knights; at half health his <span class="thing">Hell's Armour</span> closes: its slabs crack off and grow back, slower the harder you press him. Fire cannot hurt him.
 
 1,600 health. He drops <span class="thing">Olfred's Artifact</span> and a piece of Olfred's Magma Plate. Raised in Alacrya, he lets you pass.
 

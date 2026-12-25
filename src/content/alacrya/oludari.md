@@ -1,7 +1,7 @@
 ---
 title: "Oludari of Truacia"
 description: "Oludari Vritra, Sovereign of Truacia: reclusive, quick to panic, no fighter."
-order: "33"
+order: "34"
 icon: "/img/item/minecraft/chain.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -10,11 +10,9 @@ icon: "/img/item/minecraft/chain.png"
 
 &#8203;<span class="thing">Oludari Vritra</span>, Sovereign of Truacia: reclusive, quick to panic, no fighter. In the books he fled Agrona's wrath, claimed to be the last Sovereign left, begged for his life, and was taken alive by Agrona's Wraiths, then from them for what he knew.
 
-## Oludari Vritra
-
 <div class="portrait-row"><img class="portrait" src="/img/entity/sovereign_oludari.png" alt="Oludari Vritra" loading="lazy"><div>
 
-A runaway Sovereign in grey-teal and snow fox fur.
+A runaway Sovereign in black robes, his horns two long corkscrews.
 
 </div></div>
 
@@ -44,6 +42,6 @@ Strike him while he kneels and he dies: the hunt is failed. Leave him and he tea
 
 ## Lore
 
-**From the books**: his panic and reclusiveness, his begging and evasions, his flight, the Alacryans his blasts killed, his capture alive by the Wraiths.
+**From the books**: his corkscrew horns, pale lips and black robes, his panic and reclusiveness, his begging and evasions, his flight, the Alacryans his blasts killed, his capture alive by the Wraiths.
 
-**Invented**: his look (the books do not describe him), where he hides, the chase, the posts, the subduing and chains, every number.
+**Invented**: his hair and hunted face, where he hides, the chase, the posts, the subduing and chains, every number.

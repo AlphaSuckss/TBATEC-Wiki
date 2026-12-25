@@ -16,6 +16,6 @@ Layered hits disorient (Nausea), weaken and knock back.
 
 ## From the Books
 
-**Pulse Field** <span class="dim">Orange</span><br>A pulse of sound ripples out from you; small creatures drop dead and the rest are left reeling.<br>*Cynthia Goodsky, ch. 82.*
+**Pulse Field** <span class="dim">Orange</span><br>A pulse of sound ripples out from you; small creatures drop dead and the rest are left reeling.<br>*Cynthia Goodsky, ch. 80.*
 
-**Phantasm** <span class="dim">Silver</span><br>A haunted mist of sound and wind fills the aimed area: your enemies are lost in illusions while you vanish within it.<br>*Not named in the books: ours, after Aya Grephin, "the Phantasm", ch. 405.*
+**Phantasm** <span class="dim">Silver</span><br>A haunted mist of sound and wind fills the aimed area: your enemies are lost in illusions while you vanish within it.<br>*Not named in the books: ours, after Aya Grephin, "the Phantasm".*

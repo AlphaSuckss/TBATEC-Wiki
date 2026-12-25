@@ -1,7 +1,7 @@
 ---
 title: "Kiros of Vechor"
 description: "Kiros Vritra, Sovereign of Vechor and host of the Victoriad: golden-haired, decadent, a coward, and in love with a spectacle."
-order: "31"
+order: "32"
 icon: "/img/item/tbatec/kalons_spear.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -10,11 +10,9 @@ icon: "/img/item/tbatec/kalons_spear.png"
 
 &#8203;<span class="thing">Kiros Vritra</span>, Sovereign of Vechor and host of the [Victoriad](/alacrya/victoriad_tournament): golden-haired, decadent, a coward, and in love with a spectacle. He watches the tournament from the Sovereigns' box on the north stands, eating grapes.
 
-## Kiros Vritra
-
 <div class="portrait-row"><img class="portrait" src="/img/entity/sovereign_kiros.png" alt="Kiros Vritra" loading="lazy"><div>
 
-Broad and heavy, cropped golden hair, thick horns ringed in gold, red silk.
+Broad and soft, golden hair in a tail, thick horns ringed in gold, red silk.
 
 </div></div>
 
@@ -46,6 +44,6 @@ In his box half of every blow reaches him; four blows, or twelve seconds of the 
 
 ## Lore
 
-**From the books**: his golden hair, his decadence and grapes, his cowardice, his love of spectacle; the Victoriad he hosted; the beasts loosed on the field at its opening.
+**From the books**: his golden hair, ringed horns and red robes, his decadence and grapes, his cowardice, his love of spectacle; the Victoriad he hosted; the beasts loosed on the field at its opening.
 
-**Invented**: his look beyond his hair, his arts (the books never show him fight), the crowd's favour, his flight to the box, every number.
+**Invented**: his arts (the books show him strike only once, in chains' wake, before the Legacy drains him), the crowd's favour, his flight to the box, every number.

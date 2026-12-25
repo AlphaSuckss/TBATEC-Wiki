@@ -1,7 +1,7 @@
 ---
 title: "The Aether Arts"
 description: "What Arthur did with aether before his godrunes, on the arts key (B) in place of the mana arts: Tap: Aether Clad Hold, let go: Aetheric Strike Sneak + tap: Aether Burst Step…"
-order: "18"
+order: "20"
 icon: "/img/item/minecraft/amethyst_shard.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -16,7 +16,7 @@ What Arthur did with aether before his godrunes, on the arts key (<kbd title="Bo
 
 **Aether Clad**: he poured aether through his whole body, a purplish-red sheen, to strike harder and reach what could not be touched.
 
-Up: +14 attack, +35% speed, +16 armour, +8 toughness, +50% attack speed, higher jumps and softer falls, blows a quarter harder; 1.5 aether a second.
+Up: +22 attack, +45% speed, +24 armour, +12 toughness, +60% attack speed, higher jumps and softer falls; every blow lands 40% harder as aether. The sheath takes a third of each blow on itself, half an aether a point. 1.5 aether a second.
 
 ## Aetheric Strike
 
@@ -35,6 +35,12 @@ Here: 6-8 blocks along your look in an instant, untouchable while it lasts; 12 a
 **Aether Burst Strike**: Burst Step's trick in the arm, aether fired through its muscles for a near-instant punch that even Lances and Retainers can hardly see. Arthur worked it out in the Relictombs and tried it on Chul; it still strained him.
 
 Strike within half a second after an Aether Burst Step: 90 aetheric harm on top of the blow (112 in a fourth-layer core), 18 aether, every 2 s.
+
+## Flying Blades
+
+**Flying blades**: training by the sea Arthur shaped two aether blades, then four, then six, and stopped at eight, each led by a thought of its own; under King's Gambit he led a dozen.
+
+With an aether blade in hand, **hold** the blade key (<kbd title="Aether Blade: shape it or let it go; hold, the flying blades; with sneak, call or dismiss the relic armour (the reborn)">'</kbd>): two blades for each layer of your core hang behind your shoulders, twelve in a ring at your back under the crown. They strike what you look at within 16-24 blocks, and catch a missile now and then (3 aether; that blade is gone 6 s). The more there are, the harder they strike: together two add 40% of your hand blade's harm, four 50%, six 60%, eight 70%, twelve as much again as the hand itself, players no less than beasts. A quarter aether a blade each second. <span class="thing">Invented</span>: the key and the numbers.
 
 ## Aether Barrier
 

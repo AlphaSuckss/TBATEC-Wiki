@@ -1,7 +1,7 @@
 ---
 title: "The Asuran Body"
 description: "Arthur's new body sat between human and asura."
-order: "17"
+order: "19"
 icon: "/img/item/minecraft/dragon_breath.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -12,9 +12,17 @@ Arthur's new body sat between human and asura. His hair faded from sand to a gre
 
 ## Gifts
 
-Your body is your bond's race: its gifts at nine tenths of a grown asura's (health, strength, armour, footing, reach), plus 16 health, 4 attack, 4 armour and toughness, steadier footing and a little more speed. Your size does not change.
+Your body is your bond's race: its gifts at nine tenths of a grown asura's (health, strength, armour, footing, reach), plus 40 health, 4 attack, 8 armour and toughness, steadier footing and a little more speed. Your size does not change.
 
-It <span class="thing">mends on aether</span>: 1 health a second (3 with Aether Clad up), two points of aether each, while your core is more than a fifth full.
+The flesh itself takes a fifth off every blow. And a blow that should kill you closes on aether instead: it takes 40% of your core and leaves you 30% of your health, once in two minutes, if the core is a quarter full.
+
+## Mending
+
+Your body <span class="thing">mends on aether</span>. Sneak and press <kbd title="Meditate (sit / rise)">M</kbd> to set how hard:
+
+**Steady**: 3 health a second (8 with Aether Clad up), two aether a point, never below a fifth of your core<br>**Surge**: two and a half times as fast, three aether a point, down to a twentieth<br>**Off**: your aether is kept for the arts
+
+It never takes more than 2% of the core a second (5% in a surge), so a young core mends more slowly.
 
 ## By Race
 

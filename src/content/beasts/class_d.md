@@ -18,7 +18,7 @@ Beasts that carry a <span class="thing">D-class</span> core.
 
 ## In This Chapter
 
-[Skitter](/beasts/class_d#skitter)<br>[Batrunner](/beasts/class_d#batrunner)<br>[Deadly Shrew](/beasts/class_d#deadly_shrew)<br>[Clawed Equine](/beasts/class_d#clawed_equine)<br>[Fanged Hound](/beasts/class_d#fanged_hound)
+[Skitter](/beasts/class_d#skitter)<br>[Batrunner](/beasts/class_d#batrunner)<br>[Deadly Shrew](/beasts/class_d#deadly_shrew)<br>[Clawed Equine](/beasts/class_d#clawed_equine)<br>[Fanged Hound](/beasts/class_d#fanged_hound)<br>[Sand Shark](/beasts/class_d#sand_shark)
 
 <span id="skitter"></span>
 
@@ -26,11 +26,11 @@ Beasts that carry a <span class="thing">D-class</span> core.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/skitter.png" alt="Skitter" loading="lazy"><div>
 
-Sand-yellow, spiked lizards that pull carts up mountain roads and carry scouts.
+Spiked lizards, green-banded or sand-yellow, that haul carts up mountain roads.
 
 </div></div>
 
-40 health, bites for 5. Neutral, groups of 1-3. Steps up 1.5 blocks.<br>**Found**: savannas, badlands, Darv, deserts, windswept hills, the Beast Glades; Epheotus: Hamadryad Grove.<br>**Bond**: any meat, or a core. **Ride**: Lunge.<br>**Drops**: Skitter Scute; leather, bone.
+40 health, bites for 5. Neutral, groups of 1-3. Steps up 1.5 blocks, climbs walls, ridden too. Hisses at and flees far stronger beasts.<br>**Found**: savannas, badlands, Darv, deserts, windswept hills, the Beast Glades; Epheotus: Hamadryad Grove.<br>**Bond**: any meat, or a core. **Ride**: Lunge.<br>**Drops**: Skitter Scute; leather, bone.
 
 <span id="batrunner"></span>
 
@@ -38,11 +38,11 @@ Sand-yellow, spiked lizards that pull carts up mountain roads and carry scouts.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/batrunner.png" alt="Batrunner" loading="lazy"><div>
 
-Wingless undead bats of the Dire Tombs that rise again from their own ashes.
+Wingless undead bats of the Dire Tombs that dig themselves back out of the ground.
 
 </div></div>
 
-14 health, bites for 4. Hostile by night, groups of 3-6. **Pounce**. **Rise from Ash**: its first death leaves only ash; it rises at half health.<br>**Found**: forests, mountains and the Beast Glades, by night.<br>**Bond**: by force only.<br>**Drops**: Batrunner Wing; bone, flint.
+14 health, bites for 4. Hostile by night, groups of 3-6. **Pounce**. **Dig Out**: killed once, it digs itself back out at half health. A cracked rock sits where its core should be: it never drops one.<br>**Found**: forests, mountains and the Beast Glades, by night.<br>**Bond**: by force only.<br>**Drops**: Bone, flint.
 
 <span id="deadly_shrew"></span>
 
@@ -79,3 +79,11 @@ A drooling, pony-sized mastiff; in a border tavern, Mica took one for two people
 </div></div>
 
 40 health, bites for 7, 2 armour. Neutral, groups of 1-3. Its bite may slow. **Roar**: weakens.<br>**Found**: taiga and oak and birch forests.<br>**Bond**: meat or bones, or a core.<br>**Drops**: Hound Fang; bone, leather.<br>*(The novel never names it; the name is ours.)*
+
+<span id="sand_shark"></span>
+
+## Sand Shark
+
+They swim in the sand of Darv in swarms and churn up the ground.
+
+18 health, bites for 6, 2 armour. Neutral, groups of 3-5. **Tremor Sense**: feels steps on sand; not tiptoe, rock, planks or carpet. **Leap**: the sand bulges first; then it lies stranded.<br>**Found**: the sands of Darv, day and night.<br>**Bond**: never.<br>**Drops**: Sand Shark Tooth; leather.<br>*Only named in the novel; the look is ours.*

@@ -1,6 +1,6 @@
 ---
 title: "Glades Ravager"
-description: "A Glades Ravager's will (a beast of this mod, not the novel's): a blind burrower of the deep Glades that hunts great beasts with a poisoned sting."
+description: "A Glades Ravager's will: a blind burrower of the deep Glades that hunts great beasts with a poisoned sting."
 order: "12"
 icon: "/img/item/tbatec/glades_ravager_will.png"
 ---
@@ -10,7 +10,7 @@ icon: "/img/item/tbatec/glades_ravager_will.png"
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/glades_ravager_will.png" alt="Glades Ravager's Will" title="Glades Ravager's Will" loading="lazy"><div>
 
-A <span class="thing">Glades Ravager</span>'s will (a beast of this mod, not the novel's): a blind burrower of the deep Glades that hunts great beasts with a poisoned sting. One in three carries its will.
+A <span class="thing">Glades Ravager</span>'s will: a blind burrower of the deep Glades that hunts great beasts with a poisoned sting. One in three carries its will.
 
 </div></div>
 
@@ -26,4 +26,4 @@ A <span class="thing">Glades Ravager</span>'s will (a beast of this mod, not the
 
 &#8203;<span class="thing">Tremor sense</span>: on the ground, you see through walls whatever moves on it. Blindness and Darkness cannot touch you. <span class="thing">Burrow Lunge</span> (sneak and jump on the ground, a creature in your sights): you sink for 0.75 s, unseen and out of reach, then erupt under it and throw it up poisoned (II, 5 s); +12% Strain.
 
-Segmented chitin with amber edges, mandible hooks at the jaw, spines down the back and clouded milky eyes; grit falls off you as you move.
+A red plate over the head with two long feelers, pincers at the jaw, brown shell in rings with many legs down the back, ringed forearms and clouded milky eyes; grit falls off you as you move.

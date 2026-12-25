@@ -1,7 +1,7 @@
 ---
 title: "Aetheric Intent"
 description: "The asura's King's Force is an intent that presses on the mind until the weak submit; a strong enough foe resists it."
-order: "20"
+order: "22"
 icon: "/img/item/minecraft/echo_shard.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

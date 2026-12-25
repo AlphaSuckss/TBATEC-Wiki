@@ -32,8 +32,6 @@ Wardens guard their people against anything that threatens them.
 
 </div></div>
 
-## Elven Warden
-
 30 health. Zestier's city guard wear its black uniform with green trim and a golden guard on the left shoulder, and fight with the rapier; the mist wardens of the Elshire go hooded in grey-green with a longbow that fires every second or so at up to 16 blocks.
 
 Wardens are found in the forest, and kept at their posts in Zestier, the Elven Tree Halls, the Elshire Shrines, the Flying Castle and the elven gate shrines.

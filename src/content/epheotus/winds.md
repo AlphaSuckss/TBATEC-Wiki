@@ -8,9 +8,9 @@ icon: "/img/item/tbatec/gale_current.png"
 
 The air of Epheotus moves.
 
-**Updraft vents**: in Featherwalk Aerie throw you up to 32 blocks.<br>**Wind runes**: in the Pavilions of Aerind (and Xyrus Academy) lift you up to 18.
+**Updraft vents**: in Featherwalk Aerie throw you up to 32 blocks.<br>**Wind runes**: in the Pavilions of Aerind (and Xyrus Academy) lift you up to 18.<br>**The wind stair**: at the end of the road to Aerind: stones hanging in the air, a vent in each, up to the sylphs' island. Fall, and the wind brings you down softly.
 
-Sneak on either to sink gently back down.
+Sneak on any of them to sink gently back down.
 
 ## Gale Streams
 

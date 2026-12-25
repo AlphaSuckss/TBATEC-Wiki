@@ -26,7 +26,7 @@ The beasts of <span class="thing">Epheotus</span>, steeped in aether. Spells hit
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/silver_panther.png" alt="Silver Panther" loading="lazy"><div>
 
-Windsom's trophy: a lone grey cat whose instincts read a blow before it lands.
+Windsom's trophy: a lone white cat whose instincts read a blow before it lands.
 
 </div></div>
 

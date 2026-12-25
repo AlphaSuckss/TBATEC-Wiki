@@ -1,12 +1,12 @@
 ---
 title: "Epheotus"
-description: "The hidden realm of the asura, sealed away from Dicathen: a floating continent over an endless sea of clouds, with Mount Geolus at its heart and Castle Indrath on its peak."
+description: "The hidden realm of the asura, sealed away from Dicathen: one wide land, the Boundary Sea along its east, with Mount Geolus at its heart and Castle Indrath on its peak."
 order: "1"
 icon: "/img/item/tbatec/asura_sigil.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-The hidden realm of the asura, sealed away from Dicathen: a floating continent over an endless sea of clouds, with Mount Geolus at its heart and Castle Indrath on its peak.
+The hidden realm of the asura, sealed away from Dicathen: one wide land, the Boundary Sea along its east, with Mount Geolus at its heart and Castle Indrath on its peak.
 
 Its shape never changes: every world has the same Epheotus, so the places in this book are always where it says.
 
@@ -30,4 +30,4 @@ By default anyone may pass, core or not; server owners can demand a stronger cor
 
 An [asura](/heritage/asura) is born on its own clan's ground, which stays its respawn point: dragons at Everburn's gate, pantheons at Battle's End, leviathans in Ecclesia, hamadryads at Mapellia, titans before Grandus Hold, basilisks before the Kothan Halls, phoenixes below Featherwalk, sylphs at the Aerind pavilions.
 
-Beds work in Epheotus; respawn anchors don't. The asuran clans live in its sites, though none will speak to you, and monsters still come out in the dark.
+Beds work in Epheotus; respawn anchors don't. The asuran [clans](/peoples/clans) live in its sites and trade with a peaceful guest, and monsters still come out in the dark.

@@ -12,9 +12,9 @@ On top of White's body (+6 attack, +4 armour, 10% speed, 15% attack speed):<br>*
 
 ## Flow
 
-**Flow**: 54,000 mana (a half-blood's half again) that no longer grows by use, recovered at twice White's rate (136 a second, 204 with Mana Rotation). A fifth of every spell comes from the air round you (less in the Relictombs, where aether hangs thick). Spells already cast at once from White; integrated, they still do.
+**Flow**: 54,000 mana (a half-blood's half again) that no longer grows by use, recovered at twice White's rate (136 a second, 204 with Mana Rotation). A fifth of every spell comes from the air round you: more in rich air (30% in Epheotus), less in thin (15% in the Relictombs), and what you draw thins the air there for some minutes. Spells already cast at once from White; integrated, they still do.
 
-**No backlash**: an integrated core never backlashes or overfills.
+**No backlash**: an integrated core never backlashes or overfills. But under 5% of its pool the body is spent, weak and slow, until mana returns. Body Augmentation draws half of what it did.
 
 <span id="scale"></span>
 

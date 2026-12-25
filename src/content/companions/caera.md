@@ -1,7 +1,7 @@
 ---
 title: "Caera Denoir"
 description: "A Vritra-blooded ascender of Highblood Denoir."
-order: "18"
+order: "19"
 icon: "/img/item/tbatec/caeras_pendant.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -20,8 +20,12 @@ You find her at <span class="thing">Blood Denoir Manor</span> in Alacrya. Her br
 
 Her scarlet blade is longer than she is tall. Every few seconds she sends out a wave of black <span class="thing">soulfire</span> that withers what it burns; as she does, the glamour slips and her horns show.
 
+## Haedrig
+
+Among ascenders she goes as <span class="thing">Haedrig</span>, a green-haired swordsman. Once she travels with you, talk to her and ask her to put the disguise on or off. Her soulfire slips it.
+
 ## Notes
 
-**From the books**: her blood, foster house, brother, the pendant over her horns, her blade and soulfire, her meeting Arthur as an ascender.
+**From the books**: her blood, foster house, brother, the pendant over her horns, her blade and soulfire, her meeting Arthur as an ascender under another face and name.
 
-**Invented**: where she waits, the dagger as her price, her eyes and coat, the numbers.
+**Invented**: where she waits, the dagger as her price, the numbers.

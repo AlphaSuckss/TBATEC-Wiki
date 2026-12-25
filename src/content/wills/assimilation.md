@@ -20,6 +20,6 @@ From 90% comes the <span class="thing">final struggle</span>: the will fights yo
 
 ## How Long
 
-Meditation alone, start to finish:<br>**Shadow Panther**: 2 hours<br>**S-class wills**: 3 hours<br>**Tainted wills**: 4 hours (Guardian, Lion Mutant)<br>**A dragon's**: 6 hours
+Meditation alone, start to finish:<br>**Shadow Panther**: 2 hours<br>**S-class wills**: 3 hours<br>**Tainted wills**: 4 hours (Guardian, Black-horned Mutant)<br>**A dragon's**: 6 hours
 
 A will's own beast teaches it best: near <span class="thing">Sylvia</span> her will assimilates half again as fast. Your core's colour changes nothing here. Arthur's took him three years.

@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/sylvias_feather.png"
 
 &#8203;<span class="thing">Long, pure white, sharp as a master's blade</span><br>Use: hide yourself for a while.
 
-**How to get it**: Found in dragon hoards (dungeons and strongholds and deeper).
+**How to get it**: Found in dragon hoards: Sylvia's Cave.
 
 </div></div>
 
@@ -26,7 +26,7 @@ The long, silky white feather Sylvia left with her egg, sharp enough to rival a 
 
 &#8203;<span class="thing">A rough white sphere with a purple glow within</span><br>Carried or worn: Regeneration I and Fire Resistance.
 
-**How to get it**: Found in dragon hoards (dungeons and strongholds and deeper).
+**How to get it**: Found in dragon hoards: Sylvia's Cave.
 
 </div></div>
 

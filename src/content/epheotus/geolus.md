@@ -1,12 +1,12 @@
 ---
 title: "The Ascent of Geolus"
-description: "The arrival peak of Mount Geolus, from its summit (Y 372) down to Y 57 in the mountain's root."
+description: "The arrival peak of Mount Geolus, from its summit (Y 372) down to Y 57 deep inside the mountain."
 order: "7"
 icon: "/img/item/minecraft/cherry_log.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
 
-The arrival peak of Mount Geolus, from its summit (Y 372) down to Y 57 in the mountain's root.
+The arrival peak of Mount Geolus, from its summit (Y 372) down to Y 57 deep inside the mountain.
 
 On the summit, the <span class="thing">arrival shrine</span>: an open rotunda over a golden glass landing pad, a beacon throwing Windsom's column of light up through its eye, amid a blossom avenue, a grove and a tea pavilion.
 
@@ -18,6 +18,6 @@ Another path follows the ravine to the saddle between the peaks, past nests, a c
 
 ## The Hidden Way Down
 
-From the saddle a crevice stair drops into a spiral well, then the root rift, crossed on rope bridges through a band of cloud, down to the Grey: dead brush, rotting logs, pale wisps.
+From the saddle a crevice stair drops into a spiral well, then a rift, crossed on rope bridges through a band of cloud, down to grey stone, dead brush, rotting logs and pale wisps.
 
 A great dead root marks the hidden cave: <span class="thing">Lord Indrath's training cave</span>, with the sapphire aether pool, an aether wellspring and the Aether Orb.

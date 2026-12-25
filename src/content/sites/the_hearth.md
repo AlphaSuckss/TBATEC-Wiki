@@ -8,7 +8,7 @@ icon: "/img/item/minecraft/fire_charge.png"
 
 Mordain Asclepius's hidden phoenix sanctuary in a cleared dungeon under the Glades. A ravine and winding passages strewn with beast corpses lead to the corpse hall, and the black charwood <span class="thing">Phoenix Doors</span>.
 
-**Where**: the Beast Glades and its Depths<br>**Rarity**: ~1 per 2,240 blocks<br>**Height**: underground, entered from the surface
+**Where**: the Beast Glades and its Depths<br>**Rarity**: ~1 per 2,080 blocks<br>**Height**: underground, entered from the surface
 
 ## Inside
 

@@ -18,7 +18,23 @@ Beasts that carry a <span class="thing">B-class</span> core.
 
 ## In This Chapter
 
-[Sonic Hawk](/beasts/class_b#sonic_hawk)<br>[Widow Queen](/beasts/class_b#widow_queen)<br>[Black-fanged Wolf](/beasts/class_b#black_fanged_wolf)<br>[Flare Hawk](/beasts/class_b#flare_hawk)<br>[Bladewing](/beasts/class_b#bladewing)<br>[Iron-bite Bear](/beasts/class_b#iron_bite_bear)<br>[Lava Salamander](/beasts/class_b#lava_salamander)<br>[Maerin Maw-bear](/beasts/class_b#maerin_bear)<br>[Arachnoid](/beasts/class_b#arachnoid)<br>[Shadow Claw](/beasts/class_b#shadow_claw)<br>[Four Fists](/beasts/class_b#four_fists)<br>[Grizzly Wolf](/beasts/class_b#grizzly_wolf)<br>[Serpentine Ghoul](/beasts/class_b#serpentine_ghoul)<br>[Shadow Sentinel](/beasts/class_b#shadow_sentinel)
+[Void Horror](/beasts/class_b#void_horror)<br>[Terror Leech](/beasts/class_b#terror_leech)<br>[Sonic Hawk](/beasts/class_b#sonic_hawk)<br>[Widow Queen](/beasts/class_b#widow_queen)<br>[Black-fanged Wolf](/beasts/class_b#black_fanged_wolf)<br>[Flare Hawk](/beasts/class_b#flare_hawk)<br>[Bladewing](/beasts/class_b#bladewing)<br>[Maerin Maw-bear](/beasts/class_b#maerin_bear)<br>[Arachnoid](/beasts/class_b#arachnoid)<br>[Shadow Claw](/beasts/class_b#shadow_claw)<br>[Four Fists](/beasts/class_b#four_fists)<br>[Grizzly Wolf](/beasts/class_b#grizzly_wolf)<br>[Serpentine Ghoul](/beasts/class_b#serpentine_ghoul)
+
+<span id="void_horror"></span>
+
+## Void Horror
+
+Seven feet of bone under tight black skin, no two alike.
+
+44 health, claws for 8, fireproof. Hostile, alone. Climbs the rim: strike its fingers and it falls. Claws cut mana walls and steel.<br>**Found**: the Black Doors only.<br>**Bond**: by force only.
+
+<span id="terror_leech"></span>
+
+## Terror Leech
+
+A slug as big as a horse, blacker than tar, with dozens of snapping mouths.
+
+60 health, snaps for 11, 2 armour, slow. Hostile, alone or in pairs. Bubbles, then a black back, then a leap over the bank: step aside. It holds whom it catches until two blows land; stranded on its back it takes x1.5.<br>**Found**: the Acid Pools of the Relictombs only.<br>**Bond**: never.<br>**Drops**: Slimeball.
 
 <span id="sonic_hawk"></span>
 
@@ -80,30 +96,6 @@ A rare flying mount: only a few mages are bonded to blade wings.
 
 64 health, strikes for 8, 6 armour, flies. Neutral, alone. Missiles do half.<br>**Found**: mountains, the Beast Glades.<br>**Bond**: fish, or a core. **Ride**: Surge.<br>**Drops**: Bladewing Quill; feather, flint.<br>*The look is ours.*
 
-<span id="iron_bite_bear"></span>
-
-## Iron-bite Bear
-
-<div class="portrait-row"><img class="portrait" src="/img/entity/iron_bite_bear.png" alt="Iron-bite Bear" loading="lazy"><div>
-
-Not in the novel: a heavy bear of ours whose jaws crack plate.
-
-</div></div>
-
-70 health, bites for 10, 8 armour. Neutral, alone or in pairs. **Iron Bite**: -3 armour a bite, to -9. **Charge**: breaks shields.<br>**Found**: mountains, the Beast Glades; caged in the Adventurers' Camp.<br>**Bond**: a cub with sweet berries, honey or salmon, or a core. **Ride**: Charge, Lunge.<br>**Drops**: Iron-bite Fang; leather, iron nugget, iron ingot (25%).
-
-<span id="lava_salamander"></span>
-
-## Lava Salamander
-
-<div class="portrait-row"><img class="portrait" src="/img/entity/lava_salamander.png" alt="Lava Salamander" loading="lazy"><div>
-
-Not in the novel: a lizard of ours that lurks in magma and spits it.
-
-</div></div>
-
-60 health, bites for 9, 6 armour, fireproof. Hostile, alone or in pairs. **Lava Lurk**: leaps out of lava at you. **Magma Spit**. Its bite burns.<br>**Found**: deep caves; the Darv Abyss.<br>**Bond**: by force only.<br>**Drops**: Salamander Scale; magma cream, leather, blaze powder (30%).
-
 <span id="maerin_bear"></span>
 
 ## Maerin Maw-bear
@@ -138,7 +130,7 @@ Snow-leopard folk of the Relictombs' caldera with aether claws: a people.
 
 </div></div>
 
-48 health, claws for 9, 2 armour. Hostile, groups of 2-3. **Shadow Step**: steps out of the shadows behind you. **Stalk**, **Pounce**.<br>**Found**: the Relictombs only.<br>**Bond**: by force only.<br>**Drops**: Aether Mote (50%), Shadow Claw Pelt (60%); leather, string.
+48 health, claws for 9, 2 armour. Neutral, groups of 2-3. **Shadow Step**: steps out of the shadows behind you. **Pounce**.<br>**Found**: the Relictombs only.<br>**Bond**: never.<br>**Drops**: Aether Mote (50%); cooked rabbit, lead, nether quartz.
 
 <span id="four_fists"></span>
 
@@ -150,7 +142,7 @@ Four-armed, tusked ape-folk of the Relictombs' caldera who hurl aether.
 
 </div></div>
 
-80 health, pounds for 11, 6 armour. Hostile, alone or in pairs. **Slam**: launches all around. **Aether Ball**: ignores armour. **Charge**.<br>**Found**: the Relictombs only.<br>**Bond**: by force only.<br>**Drops**: Aether Mote (50%), Four Fists Tusk (60%); leather, bone, feather.
+80 health, pounds for 11, 6 armour. Neutral, alone or in pairs. **Slam**: launches all around. **Aether Ball**: ignores armour. **Charge**.<br>**Found**: the Relictombs only.<br>**Bond**: never.<br>**Drops**: Aether Mote (50%), Four Fists Tusk (60%); leather, bone, feather.
 
 <span id="grizzly_wolf"></span>
 
@@ -175,15 +167,3 @@ Snake-bodied ghouls with long, putrid claws, climbing out of the chasm.
 </div></div>
 
 60 health, claws for 10, 4 armour, climbs. Hostile, groups of 3-6. **Long-arm Lunge**: 2.5-6.5 blocks. Climbs walls; packs of 3-6.<br>**Found**: the Relictombs only. Bridge of faces.<br>**Bond**: by force only.<br>**Drops**: Aether Mote (30%); rotten flesh, bone.<br>*Heads and colours are ours.*
-
-<span id="shadow_sentinel"></span>
-
-## Shadow Sentinel
-
-<div class="portrait-row"><img class="portrait" src="/img/entity/shadow_sentinel.png" alt="Shadow Sentinel" loading="lazy"><div>
-
-Shadows that melt into the floor and stand up again behind you.
-
-</div></div>
-
-55 health, strikes for 9, 2 armour. Hostile, alone or in pairs. **Sink and Rise**: behind you. **Lightless Touch**: Darkness, Slowness.<br>**Found**: the Relictombs only. Black platforms, lightless vault.<br>**Bond**: by force only.<br>**Drops**: Aether Mote (40%); black dye.<br>*The hooded form is ours.*

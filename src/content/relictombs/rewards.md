@@ -20,7 +20,7 @@ A cleared zone's <span class="thing">reliquary caches</span> wake: carved stone 
 
 ## Djinn Relics
 
-&#8203;<span class="item">Djinn relics</span> are the prize: the relics of the armoury (Silverlight only from depth 4). A convergence gives each member one for sure, and the ruins and the maze's shrine give their own.
+&#8203;<span class="item">Djinn relics</span> are the prize: the djinn's own things, and for the reborn their keystones. A convergence gives each member one for sure, and the ruins and the maze's shrine give their own.
 
 Three relics in ten come out as a <span class="item">Dead Relic</span>: grey, cold and inert. Aroa's Requiem can wake one into a relic of its tier.
 

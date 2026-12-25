@@ -26,4 +26,4 @@ A <span class="thing">Midnight Grizzly</span>'s will: a six-limbed bear of the G
 
 Bulk adds to Night Hunter. Knockback resistance +0.4. <span class="thing">Brings the dark</span>: every 10 s of a fight, your foes within 12 blocks are plunged into Darkness for 4 s. <span class="thing">Roar</span> (sneak and attack): foes are thrown back and weakened (Weakness II, 4 s); +10% Strain.
 
-Spiked blue-black fur flecked with gold, iron and diamond, round bear ears, a fur ruff and heavy claws; a low dark mist about your feet.
+Midnight-blue spikes of metal fur down back and shoulders, small ears, furred forearms and heavy pale claws; a low dark mist about your feet.

@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/lucas_staff.png"
 
 &#8203;<span class="thing">White wood crowned with a great ruby</span><br>5.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in academy classrooms and mages' studies (the towns and cities and deeper).
+**How to get it**: Dropped by Lucas Wykes. Found in academy classrooms and mages' studies: Vildorial, Xyrus, Zestier and the Flying Castle.
 
 </div></div>
 
@@ -26,7 +26,7 @@ In either hand: +12% spell damage, -8% mana cost.
 
 &#8203;<span class="thing">Sky blue, a princess's focus for ice</span><br>5.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in Sapin's royal rooms and mages' studies (the towns and cities and deeper).
+**How to get it**: Found in Sapin's royal rooms and mages' studies: Etistin, Sapin's keeps, Xyrus, Zestier and the Flying Castle.
 
 </div></div>
 
@@ -40,7 +40,7 @@ In either hand: +12% spell damage, -8% mana cost.
 
 &#8203;<span class="thing">Looks a staff; cuts like a sword</span><br>8 damage, 1.4 a second; x2.5 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in elven archives and the elves' royal rooms (the towns and cities and deeper).
+**How to get it**: Found in elven archives and the elves' royal rooms: the elven tree halls and Zestier.
 
 </div></div>
 
@@ -52,13 +52,13 @@ In either hand: +8% spell damage, -5% mana cost.
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/tessias_swordstaff.png" alt="Tessia's Swordstaff" title="Tessia's Swordstaff" loading="lazy"><div>
 
-&#8203;<span class="thing">A pale blade with a mana-drinking gem</span><br>9.5 damage, 1.5 a second; x3 at a White core.<br>Reach +0.5.
+&#8203;<span class="thing">A pale blade, a crystal that drinks mana in its pommel</span><br>9.5 damage, 1.5 a second; x3 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in the elves' royal rooms (the towns and cities and deeper); armouries (dungeons and strongholds and deeper).
+**How to get it**: Found in the elves' royal rooms: Zestier.
 
 </div></div>
 
-Tessia's later weapon: a thin pale blade with a mana-amplifying gem in the hilt, firing jets of wind and emerald strikes.
+Tessia's later weapon: a thin pale blade with a mana-amplifying crystal in the pommel, firing jets of wind and emerald strikes.
 
 In either hand: +14% spell damage, -8% mana cost.
 
@@ -68,7 +68,7 @@ In either hand: +14% spell damage, -8% mana cost.
 
 &#8203;<span class="thing">Two black rings joined by a fine chain</span><br>4 damage, 1.6 a second; x2.5 at a White core.
 
-**How to get it**: Found in academy dormitories and scholars' studies (the towns and cities and deeper).
+**How to get it**: Found in academy dormitories and scholars' studies: the towns and strongholds of Dicathen.
 
 </div></div>
 
@@ -82,13 +82,15 @@ In either hand: +15% spell damage, -10% mana cost. Worn in a ring slot it focuse
 
 &#8203;<span class="thing">A narrow crossbow that needs no bolts</span><br>4 damage, 1.6 a second; x2.5 at a White core.
 
-**How to get it**: Found in academy dormitories and artificers' workshops (the towns and cities and deeper).
+**How to get it**: Found in academy dormitories and artificers' workshops: Vildorial and Xyrus. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 
-Stannard Berwick's narrow crossbow with no bolts and a gem at the tip: it fires beast cores loaded with spells.
+Stannard Berwick's narrow crossbow with no bolts and a gem at the tip: it fires beast cores.
 
-**Right click**: Hell's Prison, a cage of fire round where it lands (power 6 at a Red core, growing with yours; rests 15 s).
+Right click fires a beast core, one a shot: the one in your other hand, else the weakest you carry. No mana needed.
+
+The core's class is its strength. Up to AA it is a bolt of fire that goes through the first body it strikes; from S on it is **Hell's Prison**, a great ball of fire that bursts and throws you back. It rests 4 to 15 seconds, longer the stronger the core.
 
 ## Glowbark Staff
 
@@ -96,7 +98,7 @@ Stannard Berwick's narrow crossbow with no bolts and a gem at the tip: it fires 
 
 &#8203;<span class="thing">A first focus of living elven wood</span><br>4.5 damage, 1.2 a second; x2 at a White core.<br>Reach +0.5.
 
-**How to get it**: Forged: the recipe is on a following page.
+**How to get it**: Forged: the recipe is on a following page. Now and then a lot at the Helstea Auction House in Xyrus.
 
 </div></div>
 

@@ -1,7 +1,7 @@
 ---
 title: "Orlaeth of Sehz-Clar"
 description: "Orlaeth Vritra, Sovereign of Sehz-Clar, has two heads, each under a mop of dark hair with two horns on its outer side; the left is the elder, with two stubs on its inner side."
-order: "32"
+order: "33"
 icon: "/img/item/minecraft/amethyst_shard.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -9,8 +9,6 @@ icon: "/img/item/minecraft/amethyst_shard.png"
 ## Orlaeth Vritra
 
 &#8203;<span class="thing">Orlaeth Vritra</span>, Sovereign of Sehz-Clar, has two heads, each under a mop of dark hair with two horns on its outer side; the left is the elder, with two stubs on its inner side. He runs two minds at once, feels what others feel, reads their minds and bends their will through the fear they bear him, and he flies. Seris took him to power her barrier.
-
-## Orlaeth Vritra
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/sovereign_orlaeth.png" alt="Orlaeth Vritra" loading="lazy"><div>
 
@@ -20,7 +18,7 @@ Two heads, pearl and violet robes.
 
 ## The Vault
 
-He waits in the <span class="thing">barrier vault</span>, hollowed in the rock under Seris's seat: a tunnel leads in from the foot of the rock's west face.
+He waits in the <span class="thing">barrier vault</span>, hollowed in the rock under the seat of Sehz-Clar's Scythe: a tunnel leads in from the foot of the rock's west face.
 
 **Two heads, two bars**: aim at a head to hurt it (strike or shoot toward that side of him). Bring one to nothing and it hangs slack and its arts stop.
 

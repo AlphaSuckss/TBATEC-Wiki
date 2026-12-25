@@ -1,7 +1,7 @@
 ---
 title: "Alacrya's People"
 description: "Etril's farm folk and townspeople: they trade for gold."
-order: "15"
+order: "16"
 icon: "/img/item/tbatec/alacryan_villager_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

@@ -10,7 +10,7 @@ A hamadryad's will, given willingly. The <span class="thing">hamadryads</span> a
 
 ## Its Gift
 
-It never drops from anything. A hamadryad child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">ask wheel</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
+It never drops from anything. A hamadryad child you have bonded, once <span class="thing">grown</span>, passes you its will when you ask it from its <span class="thing">page</span>: once per bond. Given willingly, it makes you a <span class="thing">legacy</span> tamer. Asura and wraiths cannot take it.
 
 It binds dormant: five hours of meditation. <code>\[the gift is invented\]</code>
 
@@ -30,7 +30,7 @@ It binds dormant: five hours of meditation. <code>\[the gift is invented\]</code
 
 ## Lore
 
-Silver-brown bark grows over your forearms and hands, grained along the arm, with leaves and now and then a blossom sprouting from it; faint bark lines mark your cheeks; your eyes turn butter-yellow; a leaf drifts down off you now and then.
+A crown of silver boughs in leaf, tipped with gold, leaves over your shoulders and a mantle of them down your back; faint bark lines mark your cheeks; your eyes turn butter-yellow; a leaf drifts down off you now and then.
 
 **From the books**: the hamadryads of Clan Mapellia and their plants, Morwenna's wooden features, bark lines and butter-yellow eyes.
 

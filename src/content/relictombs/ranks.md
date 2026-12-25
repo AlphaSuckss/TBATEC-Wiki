@@ -1,7 +1,7 @@
 ---
 title: "Ascender Ranks"
 description: "Green ascenders are wogarts, as the slang has it."
-order: "13"
+order: "15"
 icon: "/img/item/tbatec/principals_badge.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

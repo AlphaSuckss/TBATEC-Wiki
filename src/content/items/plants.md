@@ -39,3 +39,11 @@ A violet flower that glows in Epheotus's Geolus, Wildwood, Hamadryad Grove and S
 The glowing bark of the Hamadryad Grove's trees: a light-giving log, cut with an axe.
 
 </div></div>
+
+## Elshire Fruit
+
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/elshire_fruit.png" alt="Elshire Fruit" title="Elshire Fruit" loading="lazy"><div>
+
+Small and pink, from the great tree in [Vildorial's](/sites/vildorial) Elshire Grove. Eat it, or hang it under leaves or a log; it drops when what it hangs from goes.
+
+</div></div>

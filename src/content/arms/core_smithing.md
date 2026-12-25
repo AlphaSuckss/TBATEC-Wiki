@@ -44,7 +44,7 @@ Cores of one kind in one piece stack: the strongest counts whole, the next half,
 
 Slain by you, a beast drops its core with its attribute. Bought, looted or paid as a bounty, a core is raw.
 
-**Fire**: Batrunner, Black-fanged Wolf, Charwood Glider, Flare Hawk, Hades Serpent, Phoenix Wyrm, Wyvern; Lightning: Thunder Hawk, Thunder Wolf; Magma: Emperor Scourge, Lava Salamander<br>**Water**: Flutter Drake, Glitterfish, Ten-thousand-legged Crab, Venator; Ice: Frost Snail, Frost-claw Bear, Snarler, Widow Queen; Plant: Bladegrass Cat, Elderwood Guardian, Thorned Growler, Tree Golem, Wood Wight<br>**Wind**: Bladewing, Griffon, Mountain Wing, Raptor Squirrel, Sky Swimmer, Skyray; Sound: Scarlet Harpy, Sonic Hawk, World Lion<br>**Earth**: Chimera, Ebon Scourge, Giant Red Worm, Guardian Bear, Mountain Golem, Skitter, Titan Bear, Tunnelworm; Metal: Iron Hyrax, Iron-bite Bear, Ironhide Mammoth, Midnight Grizzly, Steelbeak
+**Fire**: Black-fanged Wolf, Charwood Glider, Flare Hawk, Hades Serpent, Phoenix Wyrm, Wyvern; Lightning: Thunder Hawk, Thunder Wolf; Magma: Emperor Scourge<br>**Water**: Flutter Drake, Glitterfish, Ten-thousand-legged Crab, Venator; Ice: Frost Snail, Snarler, Widow Queen; Plant: Bladegrass Cat, Elderwood Guardian, Thorned Growler, Tree Golem, Wood Wight<br>**Wind**: Bladewing, Griffon, Mountain Wing, Raptor Squirrel, Sky Swimmer, Skyray; Sound: Scarlet Harpy, Sonic Hawk, World Lion<br>**Earth**: Chimera, Ebon Scourge, Giant Red Worm, Guardian Bear, Mountain Golem, Sand Shark, Skitter, Titan Bear, Tunnelworm; Metal: Iron Hyrax, Ironhide Mammoth, Midnight Grizzly, Steelbeak
 
 The rest, from bears and oxen to the creatures of the Relictombs, carry raw mana.
 

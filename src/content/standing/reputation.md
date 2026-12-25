@@ -16,7 +16,7 @@ See yours on the character sheet (<kbd title="Character Screen">I</kbd>) or with
 
 ## What It Changes
 
-**Prices**: Unfriendly x1.2, Neutral x1, Friendly x0.95, Honoured x0.9, Revered x0.8, at their traders and services.<br>**Hostile**: they will not trade with you or serve you, and their guards attack on sight.<br>**Guards**: eye you when Unfriendly, salute you when Honoured.<br>**Work**: requests from Friendly, better ones from Honoured.
+**Prices**: Unfriendly x1.2, Neutral x1, Friendly x0.95, Honoured x0.9, Revered x0.8, at their traders and services.<br>**Hostile**: they will not trade with you or serve you, and their guards attack on sight. Sneak and use a guard to yield and pay the fine, 16 to 86 emeralds: you are Unfriendly again. A Hated name is past a fine.<br>**Guards**: eye you when Unfriendly, salute you when Honoured. A brawl with one ends 40 blocks away or 45 seconds after your last blow.<br>**Work**: requests from Friendly, better ones from Honoured.
 
 ## Where You Start
 
@@ -32,7 +32,7 @@ See yours on the character sheet (<kbd title="Character Screen">I</kbd>) or with
 
 ## The Scorn
 
-A [half-blood](/heritage/half_bloods) pays the asura a <span class="thing">scorn</span> on top of every price: half again at first. Every point of standing you earn with any clan wears it down, to +10% after 1,000 points; it never goes. And no clan will ever revere a half-blood (Honoured at most).
+A [half-blood](/heritage/half_bloods) pays the asura a <span class="thing">scorn</span> on top of every price: half again at first. Every point of standing you earn with any clan wears it down, to +10% after 1,000 points; it never goes. The blood's own clan shows half of it, the Indrath a quarter more, and every clan half again as much toward Vritra blood (the basilisks a quarter more). And no clan will ever revere a half-blood (Honoured at most).
 
 **Lore**: the scorn is the book's; the numbers are the mod's.
 

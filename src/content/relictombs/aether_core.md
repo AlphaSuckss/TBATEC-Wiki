@@ -1,7 +1,7 @@
 ---
 title: "The Core's Layers"
 description: "In the books Arthur's aether core was the only one there ever was, and it grew four layers."
-order: "19"
+order: "21"
 icon: "/img/item/minecraft/amethyst_cluster.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->
@@ -36,7 +36,7 @@ The character screen shows your layer, the bar toward the next and what it still
 
 ## Older Cores
 
-A core reborn before 1.28.0 keeps every layer it had (a fourth without Fate too), and settles deep enough for every godrune it had already attuned.
+A core reborn in an older world keeps every layer it had (a fourth without Fate too), and settles deep enough for every godrune it had already attuned.
 
 Operators: <span class="thing">/tbatec rebirth &lt;players&gt; layer &lt;1-4&gt;</span>.
 

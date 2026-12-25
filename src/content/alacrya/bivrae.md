@@ -1,7 +1,7 @@
 ---
 title: "Bivrae"
 description: "The last Retainer of Truacia, one of the Dead Three: three children found alone after a blast destroyed their home, whom Viessa raised."
-order: "24"
+order: "25"
 icon: "/img/item/tbatec/retainer_bivrae_spawn_egg.png"
 ---
 <!-- Generated from the in-game Codex by the TBATEC tools; edit the Codex, not this file. -->

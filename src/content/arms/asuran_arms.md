@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/suncrusher.png"
 
 &#8203;<span class="thing">An iron sun on a haft, cracked with fire</span><br>15 damage, 0.8 a second; x4 at a White core.
 
-**How to get it**: Found in phoenix roosts (dungeons and strongholds and deeper).
+**How to get it**: Found in phoenix roosts: the Hearth and Featherwalk Aerie.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow sets foes alight for 5 s (+1 s per core colour) and sears them for 30
 
 &#8203;<span class="thing">Gleaming gold; it turns magic aside</span><br>12.5 damage, 1.6 a second; x4 at a White core.
 
-**How to get it**: Found in Kezess's sanctuary and asuran treasuries (Castle Indrath).
+**How to get it**: Dropped by Kezess Indrath. Found in Kezess's sanctuary and asuran treasuries: Castle Indrath.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Every blow adds 50% of the hit again as aether, which armour, Protection and shi
 
 &#8203;<span class="thing">A black blade that splits into a thousand</span><br>10.5 damage, 2.2 a second; x4 at a White core.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Agrona Vritra. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -54,7 +54,7 @@ Every blow withers: Wither II (one more at an Orange core, two more at Yellow or
 
 &#8203;<span class="thing">Long silver; it lengthens mid-thrust</span><br>12.5 damage, 1.2 a second; x4 at a White core.<br>Reach +2.5.
 
-**How to get it**: Found in dragons' homes (the clans of Epheotus and deeper); armouries (Castle Indrath).
+**How to get it**: Found in dragons' homes: Everburn, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -68,7 +68,7 @@ Every blow hurls foes back and crushes them for 17.5% of the hit.
 
 &#8203;<span class="thing">Black-purple, it drinks the light</span><br>14.5 damage, 0.9 a second; x4 at a White core.<br>Reach +0.8.
 
-**How to get it**: Found in armouries and barracks (Castle Indrath).
+**How to get it**: Found in armouries and barracks: Castle Indrath.
 
 </div></div>
 
@@ -82,7 +82,7 @@ Every blow adds 45% of the hit again as aether, which armour, Protection and shi
 
 &#8203;<span class="thing">A dragon guard's spear with a blurred silver edge</span><br>11 damage, 1.2 a second; x3.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in dragons' homes (the clans of Epheotus and deeper); armouries (Castle Indrath).
+**How to get it**: Found in armouries and dragons' homes: Everburn, the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -96,7 +96,7 @@ Every blow adds 30% of the hit again as pure mana, which armour does not stop.
 
 &#8203;<span class="thing">Three lengths chained together, burning yellow</span><br>11 damage, 1.2 a second; x3.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in phoenix roosts (the clans of Epheotus and deeper).
+**How to get it**: Found in phoenix roosts: Featherwalk Aerie.
 
 </div></div>
 
@@ -110,7 +110,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 25
 
 &#8203;<span class="thing">Its cuts ripple the air like water</span><br>9.5 damage, 2.2 a second; x3.5 at a White core.
 
-**How to get it**: Found in leviathan troves (the clans of Epheotus and deeper).
+**How to get it**: Found in leviathan troves: Ecclesia.
 
 </div></div>
 
@@ -124,7 +124,7 @@ Every blow brings Slowness II (one more at an Orange or Yellow core, two more at
 
 &#8203;<span class="thing">Kept in a belt-buckle of folded space</span><br>12 damage, 1 a second; x3.5 at a White core.<br>Reach +1.2.
 
-**How to get it**: Found in asuran treasuries (the clans of Epheotus and deeper).
+**How to get it**: Found in asuran treasuries: the ascent of Mount Geolus and Castle Indrath.
 
 </div></div>
 
@@ -138,7 +138,7 @@ Every blow hurls foes back and crushes them for 17.5% of the hit.
 
 &#8203;<span class="thing">Reddish stone; knock it and doors open</span><br>8 damage, 1.2 a second; x3.5 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in titan hoards (the clans of Epheotus and deeper).
+**How to get it**: Found in titan hoards: Grandus Hold.
 
 </div></div>
 

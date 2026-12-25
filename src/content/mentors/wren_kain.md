@@ -1,6 +1,6 @@
 ---
 title: "Wren Kain IV"
-description: "Clan Grandus's artificer: greasy hair, a shabby white coat, an orange feather."
+description: "Clan Grandus's artificer: greasy black hair, a big purple coat, an orange feather."
 order: "6"
 icon: "/img/item/tbatec/wren_kain_spawn_egg.png"
 ---
@@ -10,13 +10,13 @@ icon: "/img/item/tbatec/wren_kain_spawn_egg.png"
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/wren_kain.png" alt="Wren Kain IV" loading="lazy"><div>
 
-Clan Grandus's artificer: greasy hair, a shabby white coat, an orange feather.
+Clan Grandus's artificer: greasy black hair, a big purple coat, an orange feather.
 
 </div></div>
 
 ## Where
 
-In his barren <span class="thing">crater</span> on the second summit of [Grandus Hold](/epheotus/grandus), by a throne of rough stone. Anyone who reaches Epheotus may talk to him; he trains those through Kordri's first lesson or with Lord Indrath's leave.
+In his barren <span class="thing">crater</span>, on top of a mountain of [the Barrens](/epheotus/shape) at (-1296, 229, 1296), by the throne he conjured. Anyone who reaches Epheotus may talk to him; he trains those through Kordri's first lesson or with Lord Indrath's leave.
 
 Blunt and rumpled, he cares more for his work than for you.
 

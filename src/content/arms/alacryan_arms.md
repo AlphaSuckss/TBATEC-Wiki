@@ -12,7 +12,7 @@ icon: "/img/item/tbatec/cadells_blade.png"
 
 &#8203;<span class="thing">Void-black, like a night sky; it stretches</span><br>10.5 damage, 1.6 a second; x3.5 at a White core.
 
-**How to get it**: Found in armouries and basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Cadell. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -26,7 +26,7 @@ Every blow withers: Wither I (one more at an Orange core, two more at Yellow or 
 
 &#8203;<span class="thing">Pitch black, nearly his height</span><br>13 damage, 0.9 a second; x3.5 at a White core.<br>Reach +0.8.
 
-**How to get it**: Found in armouries (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Cylrit. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -40,7 +40,7 @@ Every blow drains 3% of a mage's greatest mana into you (from anything else, res
 
 &#8203;<span class="thing">One of a pair: black wind and dark fire</span><br>10.5 damage, 1.7 a second; x3.5 at a White core.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Melzri. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -54,7 +54,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 20
 
 &#8203;<span class="thing">Jagged black, wrapped in void wind</span><br>13.5 damage, 0.8 a second; x3.5 at a White core.
 
-**How to get it**: Found in armouries and basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Dragoth. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
@@ -62,13 +62,23 @@ Scythe Dragoth's jagged black warhammer, wrapped in void wind, made for smashing
 
 Every blow adds 35% of the hit again as aether, which armour, Protection and shields cannot stop; no shield holds against its blows, and a raised one is torn down.
 
+## Dragoth's Shield
+
+<div class="spotlight"><img class="icon big" src="/img/item/tbatec/dragoths_shield.png" alt="Dragoth's Shield" title="Dragoth's Shield" loading="lazy"><div>
+
+&#8203;<span class="thing">Scythe Dragoth's black shield</span><br>It blocks as any shield does and never breaks.
+
+**How to get it**: Dropped by Dragoth, about one time in three. \[invented: in the books it is gone before his fight ends\]
+
+</div></div>
+
 ## Burning Glaive
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/burning_glaive.png" alt="Burning Glaive" title="Burning Glaive" loading="lazy"><div>
 
 &#8203;<span class="thing">Runes down the haft; black fire on the blade</span><br>12 damage, 1 a second; x3.5 at a White core.<br>Reach +1.2.
 
-**How to get it**: Found in armouries (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Echeron. Found in armouries and basilisk laboratories: the strongholds of Alacrya.
 
 </div></div>
 
@@ -82,7 +92,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 25
 
 &#8203;<span class="thing">Thin, curved, scarlet, longer than she is tall</span><br>11.5 damage, 1.7 a second; x3.5 at a White core.<br>Reach +0.8.
 
-**How to get it**: Found in armouries (dungeons and strongholds and deeper); basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Found in nobles' chambers: the strongholds of Alacrya.
 
 </div></div>
 
@@ -96,7 +106,7 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 20
 
 &#8203;<span class="thing">Gold and ruby; a blade in disguise</span><br>6 damage, 2.4 a second; x2.5 at a White core.
 
-**How to get it**: Found in nobles' chambers (dungeons and strongholds and deeper).
+**How to get it**: Found in nobles' chambers: the strongholds of Alacrya.
 
 </div></div>
 
@@ -110,7 +120,7 @@ Every blow marks foes for 4 s (+1 s per core colour): they glow, are weakened (W
 
 &#8203;<span class="thing">Crimson with faint gold runes</span><br>8.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Sold by Blood Granbehl to those it trusts (120 gold). Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -122,9 +132,9 @@ Every blow sets foes alight for 4 s (+1 s per core colour) and sears them for 15
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/kalons_spear.png" alt="Kalon's Spear" title="Kalon's Spear" loading="lazy"><div>
 
-&#8203;<span class="thing">A pitch-black blade from a highblood line</span><br>8.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +1.5.
+&#8203;<span class="thing">A pitch-black blade from a line of famed ascenders</span><br>8.5 damage, 1.2 a second; x2.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Sold by Blood Granbehl to those it trusts (140 gold); a prize of the Victoriad. Sometimes dropped by Kiros. Found in crypts: Viessa's seat.
 
 </div></div>
 
@@ -138,7 +148,7 @@ Every blow adds lightning for 25% of the hit, arcing for half to the nearest oth
 
 &#8203;<span class="thing">A wide fan of a blade on a jewelled grip</span><br>6.5 damage, 2.2 a second; x2.5 at a White core.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Found in treasuries: the Granbehl estate, Melzri's bastion, the Scythe's bastion in Sehz-Clar, Viessa's seat and Taegrin Caelum.
 
 </div></div>
 
@@ -152,7 +162,7 @@ Every blow hurls foes back and crushes them for 12.5% of the hit.
 
 &#8203;<span class="thing">A ring on every finger, chained to a bracelet</span><br>4 damage, 1.6 a second; x2.5 at a White core.
 
-**How to get it**: Found in crypts and ruin caches (dungeons and strongholds and deeper).
+**How to get it**: Found in nobles' chambers: the strongholds of Alacrya.
 
 </div></div>
 
@@ -166,7 +176,7 @@ In either hand: +12% spell damage, -10% mana cost. Worn in a ring slot it focuse
 
 &#8203;<span class="thing">Obsidian; its gem flashes all four colours</span><br>6.5 damage, 1.2 a second; x3 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in libraries and shrine offerings (dungeons and strongholds and deeper).
+**How to get it**: Found in libraries: Aramoor, Central Academy, Maerin and the Scythe's bastion in Sehz-Clar.
 
 </div></div>
 
@@ -178,13 +188,13 @@ In either hand: +16% spell damage, -10% mana cost.
 
 <div class="spotlight"><img class="icon big" src="/img/item/tbatec/nicos_staff.png" alt="Nico's Charwood Staff" title="Nico's Charwood Staff" loading="lazy"><div>
 
-&#8203;<span class="thing">Twisted charwood set with four gems</span><br>8 damage, 1.2 a second; x3.5 at a White core.<br>Reach +0.5.
+&#8203;<span class="thing">Polished black charwood set with four gems</span><br>8 damage, 1.2 a second; x3.5 at a White core.<br>Reach +0.5.
 
-**How to get it**: Found in basilisk laboratories (the clans of Epheotus and deeper).
+**How to get it**: Dropped by Nico Sever. Found in basilisk laboratories: Taegrin Caelum.
 
 </div></div>
 
-Six feet of twisted black charwood flaring at the head, set with emerald, sapphire, topaz and ruby over inlaid silver circuitry. Nico built it from Agrona's stores of Epheotan charwood; a hidden mana crystal stores ambient mana and casts all four elements.
+Smooth, polished charwood of the purest black, flaring a little at the head, where an emerald, a sapphire, a topaz and a ruby sit in the wood; a web of runes, all but unseen, is carved over it. Nico built it from Agrona's stores of Epheotan charwood; a hidden mana crystal stores ambient mana and casts all four elements.
 
 In either hand: +25% spell damage, -15% mana cost.
 
@@ -194,7 +204,7 @@ In either hand: +25% spell damage, -15% mana cost.
 
 &#8203;<span class="thing">Black iron with knuckle claws</span><br>9.5 damage, 2.2 a second; x3.5 at a White core.
 
-**How to get it**: Found in armouries and pantheon spoils (dungeons and strongholds and deeper).
+**How to get it**: Found in pantheon spoils: Battle's End.
 
 </div></div>
 
@@ -208,7 +218,7 @@ Every blow drains 3% of a mage's greatest mana into you (from anything else, res
 
 &#8203;<span class="thing">A thin silver spear that runs with the wind</span><br>11 damage, 1.2 a second; x3.5 at a White core.<br>Reach +1.5.
 
-**How to get it**: Found in armouries and pantheon spoils (dungeons and strongholds and deeper).
+**How to get it**: Found in pantheon spoils: Battle's End.
 
 </div></div>
 

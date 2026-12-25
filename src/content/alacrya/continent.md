@@ -20,9 +20,9 @@ Five dominions, each under a Vritra <span class="thing">Sovereign</span>:
 
 ## The Map and the Roads
 
-You are handed a <span class="item">Map of Alacrya</span> the first time you stand there (the outfitters sell it too). Use it: the dominions, the mountains, the roads, every place that is built, and in grey the cities the books name that this book does not build (Cargidan, Aedelgard, Nirmala and the rest), so nobody rides out for them.
+You are handed a <span class="item">Map of Alacrya</span> the first time you stand there (the outfitters sell it too). Use it: the dominions, the mountains, the roads, every place you can visit, and in grey the cities known only by name (Nirmala and the rest): nothing stands there, so don't ride out for them.
 
-&#8203;<span class="thing">Roads</span> join every built place; <span class="thing">guideposts</span> along them give both ends with distance and bearing. Roads appear in land made from 1.29 on. The roads are the mod's own.
+&#8203;<span class="thing">Roads</span> join every place you can visit; <span class="thing">guideposts</span> along them give both ends with distance and bearing. In an older world they appear only in land not yet explored. The roads are the mod's own.
 
 ## The Lands
 
@@ -42,7 +42,7 @@ Beds work in Alacrya; respawn anchors don't. Monsters come out in the dark as th
 
 **Raised in Alacrya**: you wake in [Maerin](/alacrya/maerin) when you choose the path, and Maerin stays where you wake again until you sleep elsewhere (and if that bed is lost, Maerin takes you back).
 
-**Raised in Dicathen**: Alacrya's armies hold <span class="thing">beachheads</span> on Dicathen's beaches, war camps round an Alacryan <span class="thing">war-gate</span>. A Quest Master sells a map to the nearest.
+**Raised in Dicathen**: Alacrya's armies hold <span class="thing">beachheads</span> on Dicathen's beaches, war camps round an Alacryan <span class="thing">war-gate</span>; one always stands on Sapin's coast (a flat world has none). A Quest Master sells a map to the nearest.
 
 ## The War-Gate
 
@@ -52,4 +52,4 @@ Etril Landing's gate takes you back to the beachhead you came through (or, if yo
 
 The camp round a beachhead is Alacrya's army: it fights anyone raised in Dicathen. Fight your way to the gate, or suppress your core and slip through.
 
-Inside Alacrya, gates join its cities as they do Dicathen's: tempus warps in Maerin, at Etril Landing, in Aramoor's Ascenders Association and at Stormcove Academy. They lead only to gates in Alacrya.
+Inside Alacrya, gates join its cities as they do Dicathen's: tempus warps on the road north of Maerin, at Etril Landing, in Aramoor's Ascenders Association and at Stormcove Academy. They lead only to gates in Alacrya, and bring no gate sickness.

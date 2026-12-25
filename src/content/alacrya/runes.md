@@ -16,21 +16,21 @@ Every Alacryan mage's magic is written on their back. A rune burns into the skin
 
 ## Tiers
 
-Four tiers, weakest first: **Mark**, **Crest**, **Emblem**, **Regalia**. The tier can be told at a glance: a mark is a single stroke, a crest has a crown-like top, an emblem is enclosed, a regalia is ornate.
+Four tiers, weakest first: **Mark**, **Crest**, **Emblem**, **Regalia**. Each is a group of small signs. The stronger the rune, the more signs it has and the finer they are; a regalia is the most intricate.
 
 Ordinary runes are black and glow when their spell is cast. Anyone who has studied runes can read a bare back: sneak and look at an Alacryan from behind or the side, within 6 blocks (a Sentry reads from 12). Some ascenders cover theirs to hide their strength; on the Spine you choose to bare or cover yours (covered at first). A covered back, or one under armour, shows only a band of light along the spine as a rune fires, and cannot be read.
 
 ## The Spine
 
-The first rune sits just above the tailbone and the rest climb the spine: marks lowest, then crests, emblems, and the regalia between the shoulder blades.
+The first rune sits just above the tailbone and the rest climb the spine in the order they were bestowed, whatever their tier.
 
-**Every spine**: 4 marks, 2 crests, 1 emblem, 1 regalia<br>**Orange core**: +1 mark<br>**Silver core**: +1 crest<br>**White core**: +1 emblem<br>**Named standing**: +1 mark<br>**Highblood standing**: +1 crest<br>At most 6 / 4 / 2 / 1: thirteen runes.
+Room for runes:<br>**Every spine**: 4 marks, 2 crests, 1 emblem, 1 regalia<br>**Orange core**: +1 mark<br>**Silver core**: +1 crest<br>**White core**: +1 emblem<br>**Named standing**: +1 mark<br>**Highblood standing**: +1 crest<br>**White, a Highblood, and rites in the Obsidian Vault**: the first and the second open an emblem each, the third a regalia<br>At most 6 / 4 / 4 / 2: sixteen runes.
 
 ## Standing
 
 Standing comes from the bloods: your own blood Named (or Allied with a Named Blood) is Named standing; a Highblood likewise.
 
-Slots are only room: runes come from bestowals. Open the Spine (the Workshop key) to see your runes, pick one and **Put on bar**; right-click a bar slot to clear it. Rune spells cannot be edited, copied or deleted.
+Slots are only room: runes come from bestowals. Open the Spine (in the Character screen) to see your runes, pick one and **Put on bar**; right-click a bar slot to clear it. Rune spells cannot be edited, copied or deleted.
 
 ## Numbers
 

@@ -18,7 +18,15 @@ Beasts that carry an <span class="thing">E-class</span> core.
 
 ## In This Chapter
 
-[Forest Hound](/beasts/class_e#forest_hound)<br>[Snarler](/beasts/class_e#snarler)<br>[Cave Rat](/beasts/class_e#cave_rat)<br>[Moon Ox](/beasts/class_e#moon_ox)<br>[Wogart](/beasts/class_e#wogart)<br>[Blood-red Ox](/beasts/class_e#blood_ox)<br>[Mountain Wing](/beasts/class_e#mountain_wing)<br>[Fanged Bull](/beasts/class_e#fanged_bull)<br>[Aurochs](/beasts/class_e#aurochs)<br>[Glitterfish](/beasts/class_e#glitterfish)<br>[Frost Snail](/beasts/class_e#frost_snail)<br>[Two-tailed Monkey](/beasts/class_e#two_tailed_monkey)
+[Blood Slug](/beasts/class_e#blood_slug)<br>[Forest Hound](/beasts/class_e#forest_hound)<br>[Snarler](/beasts/class_e#snarler)<br>[Cave Rat](/beasts/class_e#cave_rat)<br>[Moon Ox](/beasts/class_e#moon_ox)<br>[Wogart](/beasts/class_e#wogart)<br>[Blood-red Ox](/beasts/class_e#blood_ox)<br>[Mountain Wing](/beasts/class_e#mountain_wing)<br>[Fanged Bull](/beasts/class_e#fanged_bull)<br>[Aurochs](/beasts/class_e#aurochs)<br>[Glitterfish](/beasts/class_e#glitterfish)<br>[Frost Snail](/beasts/class_e#frost_snail)<br>[Two-tailed Monkey](/beasts/class_e#two_tailed_monkey)
+
+<span id="blood_slug"></span>
+
+## Blood Slug
+
+A red lump that creeps up the back of a leg and swells as it drinks.
+
+2 health, drinks for 1, slow. Hostile, alone or in pairs. Sneak to squeeze it: it bursts.<br>**Found**: the Acid Pools of the Relictombs only.<br>**Bond**: never.
 
 <span id="forest_hound"></span>
 
@@ -30,7 +38,7 @@ Elshire's antlered deer-dogs: slavers' trackers, fit for a cart but never ridden
 
 </div></div>
 
-18 health, bites for 4. Neutral, groups of 3-5. **Pounce**: 3-7 blocks. Hunts rabbits and chickens.<br>**Found**: forests, Elshire, the Beast Glades; Epheotus: Hamadryad Grove.<br>**Bond**: sweet or glow berries, or a core.<br>**Drops**: Forest Hound Pelt; leather, raw mutton.
+18 health, bites for 4. Neutral, groups of 3-5. **Pounce**: 3-7 blocks. Barks at noises. Bonded or on a lead beside you, it lifts Elshire's mist.<br>**Found**: forests, Elshire, the Beast Glades; Epheotus: Hamadryad Grove.<br>**Bond**: sweet or glow berries, or a core.<br>**Drops**: Forest Hound Pelt; leather, raw mutton.
 
 <span id="snarler"></span>
 
@@ -62,11 +70,11 @@ Wolf-sized rats with red eyeshine, the ruling predators of Darv's tunnels.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/moon_ox.png" alt="Moon Ox" loading="lazy"><div>
 
-Alacrya's cart-sized draft ox: pale blue hide shimmering, silver eyes, a mournful call.
+Draft ox of Elenoir and the Alacryan camps beyond the Wall: pale blue, silver-eyed.
 
 </div></div>
 
-34 health. Never fights, groups of 2-4.<br>**Found**: meadows, birch and flower forests, the outer Glades; Epheotus: Cerulean Savanna.<br>**Bond**: wheat or hay, or a core. **Ride**: Lunge; takes a chest.<br>**Drops**: Raw Moon Ox Steak; raw beef, leather.
+34 health. Never fights, groups of 2-4. Gives milk (cheese: with a brown mushroom); trumpets when a hostile beast nears.<br>**Found**: meadows, birch and flower forests, the outer Glades; Epheotus: Cerulean Savanna.<br>**Bond**: wheat or hay, or a core. **Ride**: Lunge; takes a chest.<br>**Drops**: Raw Moon Ox Steak; raw beef, leather.
 
 <span id="wogart"></span>
 
@@ -78,7 +86,7 @@ A meek, doe-eyed Alacryan herd beast; a clumsy novice is called a wogart.
 
 </div></div>
 
-16 health. Never fights, groups of 4-8. **Fleece**: shear it; it regrows in 3 minutes.<br>**Found**: plains, meadows and the Kingdom of Sapin.<br>**Bond**: wheat, or a core.<br>**Drops**: Wogart Fleece; raw mutton, white wool.<br>*Only named in the novel; the look is ours.*
+16 health. Never fights, groups of 4-8. **Fleece**: shear it; it regrows in 3 minutes. Three of its meat with a string dry well.<br>**Found**: plains, meadows and the Kingdom of Sapin.<br>**Bond**: wheat, or a core.<br>**Drops**: Wogart Fleece; raw mutton, white wool.<br>*The novel tells of its farms and its dried meat; the look is ours.*
 
 <span id="blood_ox"></span>
 
@@ -126,7 +134,7 @@ Shaggy wild cattle that haul the refugees' great wagons through northern Sapin.
 
 </div></div>
 
-40 health, 2 armour. Never fights, groups of 2-4.<br>**Found**: Sapin, plains, meadows, taiga and the snowy north.<br>**Bond**: wheat or hay, or a core. **Ride**: Lunge; takes a chest.<br>**Drops**: Aurochs Shag, Aurochs Horn (30%); raw beef, leather.<br>*The look is ours.*
+40 health, 2 armour. Never fights, groups of 2-4. Struck, the herd bolts and rams what is before it.<br>**Found**: Sapin, plains, meadows, taiga and the snowy north.<br>**Bond**: wheat or hay, or a core. **Ride**: Lunge; takes a chest.<br>**Drops**: Aurochs Shag, Aurochs Horn (30%); raw beef, leather.<br>*The look is ours.*
 
 <span id="glitterfish"></span>
 
@@ -142,7 +150,7 @@ A trout-sized fish that glitters in Darv's dark streams. Boo gorges on them.
 
 <div class="portrait-row"><img class="portrait" src="/img/entity/frost_snail.png" alt="Frost Snail" loading="lazy"><div>
 
-A big cave snail of Darv, rime on its shell. Its icy blue blubber soothes burns.
+A big, rimed cave snail of Darv. Eaten, its icy blubber ends burns and poison.
 
 </div></div>
 

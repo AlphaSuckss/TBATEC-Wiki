@@ -26,4 +26,4 @@ A <span class="thing">Venator</span>'s will: a towering, bipedal alligator of th
 
 Missiles hurt you 40% less, and the quarry's mark cuts twice as deep. <span class="thing">Tail Sweep</span> (sneak and attack): everything within 3.6 blocks all round is struck and thrown; +8% Strain.
 
-Olive leathery hide in bands, three small amber eyes glowing along each temple, a heavy tail and claws; now and then water drips from your jaw.
+Thorns at the temples and down the spine, green plates on shoulders and back, scaled forearms, small amber eyes at the cheeks, a heavy tail and claws; now and then water drips from your jaw.

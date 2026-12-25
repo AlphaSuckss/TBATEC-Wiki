@@ -19,3 +19,7 @@ Everything gets stronger the deeper you go: ordinary creatures [awaken](/beasts/
 Hostile beasts hunt here by day as well as by night. See [Where Beasts Roam](/beasts/roaming).
 
 Places: [The Wall](/sites/the_wall), [the Flying Castle](/sites/flying_castle), [the Hearth](/sites/the_hearth), [Widow's Crypt](/sites/widows_crypt), the [Dire Tombs](/sites/dire_tombs), [adventurers' camps](/sites/adventurer_camp) and [beast lairs](/sites/beast_lair).
+
+## Nests
+
+Rarely, on the crown of a tall tree or at the brink of a cliff, lies a <span class="thing">thunder hawks' nest</span> with four young. One parent keeps the rim while the other circles, and they carry home the hounds they snatch. They fly at whoever climbs up; crouching gets you nearer. Hurt a young one and they come at once. <span class="thing">\[the nest and its four young: the books; where it stands: ours\]</span>
