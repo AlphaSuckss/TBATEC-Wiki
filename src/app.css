@@ -158,9 +158,8 @@ button {
 }
 
 .brand img {
-	width: 65px;
-	height: 24px;
-	image-rendering: pixelated;
+	width: 28px;
+	height: 28px;
 }
 
 .navbar-link {
@@ -1005,9 +1004,8 @@ kbd {
 }
 
 .home-hero img {
-	width: 5rem;
-	height: 5rem;
-	image-rendering: pixelated;
+	width: 6rem;
+	height: 6rem;
 }
 
 @media (max-width: 62rem) {
